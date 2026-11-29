@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:34:49.161617+00:00",
+  "generated_at": "2026-11-29T16:19:09.461607+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -367,6 +367,17 @@
           "language": "en",
           "summary": "SS United States, which set transatlantic speed record during maiden voyage in 1952, is sunk off coast of DestinThe historic SS United States has reac",
           "image": "https://i.guim.co.uk/img/media/8fd60b61479519c751873c078dc512af7092ed65/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9c566e41195cc25e767c4ccf33bd91b5",
+          "other_news": false
+        },
+        {
+          "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+          "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T15:53:06+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
           "other_news": false
         },
         {

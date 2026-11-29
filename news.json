@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:58:13.232489+00:00",
+  "generated_at": "2026-11-29T06:01:06.950312+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -755,6 +755,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-28T21:24:22+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+          "other_news": true
+        },
         {
           "title": "Floating nature islands installed in parks as Glasgow Games legacy",
           "link": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo?at_medium=RSS&at_campaign=rss",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:01:07.149662+00:00",
+  "generated_at": "2026-11-30T19:15:04.045259+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -28,19 +28,6 @@
           "other_news": false
         }
       ],
-      "Species Migration & Habitat Change": [
-        {
-          "title": "How the UK’s net migration figure hit its target after years of government promises",
-          "link": "https://theconversation.com/how-the-uks-net-migration-figure-hit-its-target-after-years-of-government-promises-297787",
-          "published": "2026-11-27T16:38:50+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "The latest figures are down to the tens of thousands.",
-          "image": null,
-          "other_news": false
-        }
-      ],
       "Marine Protected Areas & Policy": [
         {
           "title": "Carbon dioxide could be up to 65% higher by 2100 without marine life, policy brief warns",
@@ -55,6 +42,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+          "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+          "published": "2026-11-30T16:53:56+00:00",
+          "source": "Carbonbrief",
+          "type": "news",
+          "language": "en",
+          "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does",
+          "image": null,
+          "other_news": false
+        },
         {
           "title": "Q&A: What is the Belém-Antalya mechanism for a ‘just transition’?",
           "link": "https://www.carbonbrief.org/qa-what-is-the-belem-antalya-mechanism-for-a-just-transition",
@@ -129,14 +127,14 @@
           "other_news": false
         },
         {
-          "title": "Great Barrier Reef on alert as strong El Niño raises bleaching risk",
-          "link": "https://oceanographicmagazine.com/news/great-barrier-reef-on-alert-as-strong-el-nino-raises-bleaching-risk/",
-          "published": "2026-11-25T09:49:46+00:00",
-          "source": "Oceanographic",
+          "title": "New-to-science deep-sea shark species found in Indian Ocean",
+          "link": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
+          "published": "2026-11-30T11:15:08+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Australia's Reef Authority is stepping up monitoring and protection work as forecasters warn of a high chance of marine heatwaves and widespread coral",
-          "image": null,
+          "summary": "Scientists have formally described a new-to-science species of deep-sea shark inhabiting the waters of the Indian Ocean. According to a scientific rep",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30111435/4_20261111151427_e32142-768x512.png",
           "other_news": false
         },
         {
@@ -160,17 +158,6 @@
           "summary": "Whales are coming back to Argentina’s coast. Decades after commercial hunting decimated their populations, different species of cetaceans are once aga",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/26224021/001-Banner-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Nations hail new shark finning rules in the Atlantic. Conservationists say Japan blocked better ones",
-          "link": "https://news.mongabay.com/2026/11/nations-hail-new-shark-finning-rules-in-the-atlantic-conservationists-say-japan-blocked-better-ones/",
-          "published": "2026-11-25T17:52:18+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "VILAMOURA, Portugal — Shark finning entails slashing fins off sharks and dumping the bodies into the sea, often while they’re still alive. In the Atla",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25134732/7-1-768x512.jpg",
-          "other_news": false
         }
       ],
       "Sustainable Fisheries": [
@@ -186,6 +173,17 @@
           "other_news": false
         },
         {
+          "title": "One in ten Caribbean manta rays bear human-caused injuries",
+          "link": "https://oceanographicmagazine.com/news/one-in-ten-caribbean-manta-rays-bear-human-caused-injuries/",
+          "published": "2026-11-30T10:44:06+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A 12-year photo study off Mexico's Yucatán Peninsula found one in ten manta rays bear human-caused injuries, mostly from fishing gear, suggesting mari",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Warming seas could steer trawlers onto the cables that carry the internet",
           "link": "https://oceanographicmagazine.com/news/warming-seas-could-steer-trawlers-onto-the-cables-that-carry-the-internet/",
           "published": "2026-11-25T12:00:18+00:00",
@@ -197,20 +195,18 @@
           "other_news": false
         }
       ],
-      "Blue Carbon & Carbon Cycling": [
+      "Nature-Based Solutions & Restoration": [
         {
-          "title": "First guidelines on attempts to manipulate the ocean put spotlight on geoengineering industry",
-          "link": "https://www.theguardian.com/environment/2026/nov/12/canada-climate-geoengineering-marine-carbon-credits-biology-ocean-alkalinity-enhancement",
-          "published": "2026-11-12T11:00:47+00:00",
-          "source": "The Guardian Ocean & Marine",
+          "title": "From sky to seabed: Thai scientists harness drones and satellites to help save dugong population",
+          "link": "https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/",
+          "published": "2026-11-30T09:14:38+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Proponents argue ocean carbon removal is necessary to counteract the effects of the climate crisis but critics say more research is needed A cluster o",
-          "image": "https://i.guim.co.uk/img/media/3c561805685030208ac5f4bb8e73a9cc273ad328/1034_0_6251_5000/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=1eb17a5695d4a9d96236985c9f534ec6",
+          "summary": "BANGKOK — A recent study has found that Thailand’s dugongs consistently concentrate their feeding activity within stable and unfragmented seagrass mea",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30083510/dugong-in-the-sea-cropped-768x512.jpg",
           "other_news": false
-        }
-      ],
-      "Nature-Based Solutions & Restoration": [
+        },
         {
           "title": "Aerial photos show recovery of Florida Bay, US, as restoration sends Everglades water",
           "link": "https://news.mongabay.com/custom-story/2026/11/aerial-photos-show-recovery-of-florida-bay-us-as-restoration-sends-everglades-water/",
@@ -236,7 +232,31 @@
           "other_news": false
         }
       ],
+      "Polar & Reef Ecosystems & Resilience": [
+        {
+          "title": "Antarctic sea ice loss threatens wildlife as October records fall",
+          "link": "https://oceanographicmagazine.com/news/antarctic-sea-ice-loss-threatens-wildlife-as-october-records-fall/",
+          "published": "2026-11-30T12:05:41+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Antarctic sea ice fell to record daily lows in October 2026, beating 2023's extremes, as scientists warn shrinking ice seasons signal a regime shift t",
+          "image": null,
+          "other_news": false
+        }
+      ],
       "Other Marine News": [
+        {
+          "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
+          "link": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+          "published": "2026-11-30T12:00:54+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Four women have become the first to be granted pwo in Hawaii, a sacred role that involves steering much more than a canoeSqualls roiled the dark sea a",
+          "image": "https://i.guim.co.uk/img/media/19d956bd09b736753d2f37a108d919f333f21826/0_21_4570_3656/master/4570.jpg?width=140&quality=85&auto=format&fit=max&s=fd49fdb9ec3e3d9db73e26f942b8b69b",
+          "other_news": false
+        },
         {
           "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
           "link": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
@@ -359,28 +379,6 @@
           "other_news": false
         },
         {
-          "title": "Historic US ocean liner sinks near Florida to become world’s largest artificial reef",
-          "link": "https://www.theguardian.com/us-news/2026/nov/11/ss-united-states-sinks-florida-reef",
-          "published": "2026-11-12T03:07:16+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "SS United States, which set transatlantic speed record during maiden voyage in 1952, is sunk off coast of DestinThe historic SS United States has reac",
-          "image": "https://i.guim.co.uk/img/media/8fd60b61479519c751873c078dc512af7092ed65/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9c566e41195cc25e767c4ccf33bd91b5",
-          "other_news": false
-        },
-        {
-          "title": "Flood risk and travel warning as heavy rain to hit Scotland",
-          "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-11-29T15:53:06+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
-          "other_news": false
-        },
-        {
           "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
           "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
           "published": "2026-11-28T01:55:33+00:00",
@@ -458,6 +456,17 @@
           "other_news": false
         },
         {
+          "title": "Vortex polaire : une perturbation inédite qui pourrait rendre l'hiver glacial",
+          "link": "https://reporterre.net/Vortex-polaire-une-perturbation-inedite-qui-pourrait-rendre-l-hiver-glacial",
+          "published": "2026-11-30T14:00:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le vortex polaire, un tourbillon de vents froids au-dessus de l'Arctique, a connu une perturbation majeure début novembre. Un ph",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/levortexdupolenordbientotcheznousenfinpeutetre-637c8.jpg?1796047202",
+          "other_news": false
+        },
+        {
           "title": "PFAS : poissons, lait infantile et crustacés sont particulièrement contaminés",
           "link": "https://reporterre.net/PFAS-poissons-lait-infantile-et-crustaces-sont-particulierement-contamines",
           "published": "2026-11-26T10:54:43+00:00",
@@ -502,25 +511,14 @@
           "other_news": false
         },
         {
-          "title": "« On voit une tortue, un dauphin… et tout est mort » : les filets dérivants font un carnage en Méditerranée",
-          "link": "https://reporterre.net/Personne-n-a-envie-de-prendre-un-bebe-dauphin-dans-ses-filets-ils-tentent-de-stopper-le",
-          "published": "2026-11-21T05:00:00+00:00",
-          "source": "Reporterre",
+          "title": "Ocean education opens to UK schools after reaching 1,000 pupils",
+          "link": "https://oceanographicmagazine.com/news/ocean-education-opens-to-uk-schools-after-reaching-1000-pupils/",
+          "published": "2026-11-30T15:00:26+00:00",
+          "source": "Oceanographic",
           "type": "news",
-          "language": "fr",
-          "summary": "Des milliers d'animaux marins meurent dans les filets dérivants utilisés en Méditerranée. L'équipage d'Alexis Rosenfeld document",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/_dsc4385-42cdc.jpg?1795341903",
-          "other_news": false
-        },
-        {
-          "title": "Les tortues marines, victimes collatérales de l'explosion d'un propulseur SpaceX",
-          "link": "https://reporterre.net/Les-tortues-marines-victimes-collaterales-de-l-explosion-d-un-propulseur-SpaceX",
-          "published": "2026-11-20T15:36:41+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Dans sa course vers l'espace, le milliardaire Elon Musk mine l'océan. Le 13 novembre, lors d'un vol d'essai, le propulseur de la",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/seax-e44d2.png?1795189002",
+          "language": "en",
+          "summary": "Blue Marine Foundation has opened its free Ocean Education Hub to UK schools after a pilot reached over 1,000 pupils, and is urging 20,000 schools in",
+          "image": null,
           "other_news": false
         },
         {
@@ -546,17 +544,6 @@
           "other_news": false
         },
         {
-          "title": "King tides, El Niño and rising seas leave California’s coastal communities facing record floods",
-          "link": "https://oceanographicmagazine.com/news/king-tides-el-nino-and-rising-seas-leave-californias-coastal-communities-facing-record-floods/",
-          "published": "2026-11-24T13:38:49+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Record-threatening floods on the US West Coast this week show how a warming ocean turns predictable natural events into serious risks for coastal comm",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "En Guadeloupe, des toxines identifiées dans l’algue rouge qui a empoisonné la pêche locale en 2026",
           "link": "https://www.lemonde.fr/planete/article/2026/11/29/en-guadeloupe-des-toxines-identifiees-dans-l-algue-rouge-qui-a-empoisonne-la-peche-locale-en-2026_6816336_3244.html",
           "published": "2026-11-29T12:45:07+01:00",
@@ -565,17 +552,6 @@
           "language": "fr",
           "summary": "La prolifération de cette algue avait éloigné les poissons et provoqué des malaises et des nausées chez des professionnels de la pêche.",
           "image": "https://img.lemde.fr/2026/11/27/128/0/4000/2000/644/322/60/0/88f8172_upload-1-tbb0rj1hrqec-p5020039.JPG",
-          "other_news": false
-        },
-        {
-          "title": "Après le naufrage d’un pétrolier-chimiquier au large d’Ibiza, course contre la montre en Espagne pour éviter une marée noire",
-          "link": "https://www.lemonde.fr/planete/article/2026/11/27/apres-le-naufrage-d-un-petrolier-chimiquier-au-large-d-ibiza-course-contre-la-montre-en-espagne-pour-eviter-une-maree-noire_6815870_3244.html",
-          "published": "2026-11-27T15:04:59+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le navire « Med Emre », battant pavillon maltais et qui transportait 7 000 tonnes de gazole, s’est retourné près des Baléares, dans la nuit de mercred",
-          "image": "https://img.lemde.fr/2026/11/27/368/0/4032/2016/644/322/60/0/a51e310_ftp-1-16hou3nyskob-afp-d8tn7nq.jpg",
           "other_news": false
         },
         {
@@ -597,17 +573,6 @@
           "type": "news",
           "language": "fr",
           "summary": "En plus du procès retentissant qui a conduit à la condamnation de Marine Le Pen et de plusieurs membres du Rassemblement national pour détournement de",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Conservation as colonization: How power plays into who gets to fish for salmon",
-          "link": "https://theconversation.com/conservation-as-colonization-how-power-plays-into-who-gets-to-fish-for-salmon-295053",
-          "published": "2026-11-29T14:25:49+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "In Canada, conservation was often used to marginalize Indigenous Peoples for settlers’ benefit. In Pacific salmon management, it sometimes still is.",
           "image": null,
           "other_news": false
         },
@@ -658,19 +623,6 @@
       ]
     },
     "To Watch / Read / Listen": {
-      "Sustainable Fisheries": [
-        {
-          "title": "Report exposes “injustice” in UK fishing as Defra defends quota",
-          "link": "https://oceanographicmagazine.com/news/report-exposes-injustice-in-uk-fishing-as-defra-defends-quota-reforms/",
-          "published": "2026-11-24T14:22:39+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "The post Report exposes &#8220;injustice&#8221; in UK fishing as Defra defends quota appeared first on Oceanographic.",
-          "image": null,
-          "other_news": false
-        }
-      ],
       "Other Marine News": [
         {
           "title": "How the war in Iran turned the Gulf into a climate catastrophe – video explainer",
@@ -767,23 +719,12 @@
         {
           "title": "A New Delhi, « capitale la plus polluée au monde », le coût exorbitant de l’inaction",
           "link": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
-          "published": "2026-11-30T06:00:07+01:00",
+          "published": "2026-11-30T06:00:05+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
           "summary": "Chaque hiver, les 30 millions d’habitants de la capitale indienne sont plongés dans une intense pollution atmosphérique aux conséquences sanitaires et",
           "image": "https://img.lemde.fr/2026/11/10/280/0/3528/1764/644/322/60/0/b5a2a21_ftp-1-ybubmvc4br1b-2026-11-10t053842z-159541333-rc2rkoany7qq-rtrmadp-3-asia-weather-southasia-pollution.JPG",
-          "other_news": true
-        },
-        {
-          "title": "Espagne : le navire naufragé au large d’Ibiza va être « remorqué », annonce le premier ministre, Pedro Sanchez",
-          "link": "https://www.lemonde.fr/international/article/2026/11/27/espagne-le-navire-naufrage-au-large-d-ibiza-va-etre-remorque-annonce-le-premier-ministre-pedro-sanchez_6815846_3210.html",
-          "published": "2026-11-27T11:57:11+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le chef du gouvernement espagnol ainsi que l’entreprise propriétaire du navire-citerne assurent qu’il n’y a pas de fuite de carburant ni de pollution.",
-          "image": "https://img.lemde.fr/2026/11/26/121/0/3824/1912/644/322/60/0/332c0f5_ftp-1-02cosxuc6qjo-2026-11-26t140449z-1584069850-rc2pvoatup20-rtrmadp-3-spain-accident.JPG",
           "other_news": true
         },
         {
@@ -806,19 +747,6 @@
           "language": "en",
           "summary": "Zambia’s top court has postponed for the fourth time an appeal by copper miner Sino Metals, which is trying to block a lawsuit against it from proceed",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27102318/PHOTO-2026-10-09-22-07-08-3-768x512.jpg",
-          "other_news": true
-        }
-      ],
-      "Marine Biodiversity & Conservation": [
-        {
-          "title": "Climate change could dramatically alter habitats for Britain’s birds of prey – new research",
-          "link": "https://theconversation.com/climate-change-could-dramatically-alter-habitats-for-britains-birds-of-prey-new-research-297611",
-          "published": "2026-11-27T10:29:28+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "There could be winners and losers among Britain’s raptors as temperatures rise.",
-          "image": null,
           "other_news": true
         }
       ],
@@ -868,35 +796,13 @@
           "other_news": true
         },
         {
-          "title": "When a CEO becomes too big to fire, who holds them accountable?",
-          "link": "https://theconversation.com/when-a-ceo-becomes-too-big-to-fire-who-holds-them-accountable-297793",
-          "published": "2026-11-29T14:33:06+00:00",
+          "title": "How a Democratic Congress can reshape US health policy without passing new laws",
+          "link": "https://theconversation.com/how-a-democratic-congress-can-reshape-us-health-policy-without-passing-new-laws-296278",
+          "published": "2026-11-30T13:37:12+00:00",
           "source": "The Conversation",
           "type": "news",
           "language": "en",
-          "summary": "When CEOs become synonymous with their companies, boards can lose their ability to hold them accountable. This is a fundamental governance risk.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Who is Jess Wilson, Victoria’s new premier?",
-          "link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287",
-          "published": "2026-11-28T08:53:59+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Deeply entrenched in the Liberal Party her whole life, the 36 year old has sometimes been hard to pin down on policy positions and political beliefs.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Australia’s new gas reservation policy aims to keep supply secure and prices low. Will it work?",
-          "link": "https://theconversation.com/australias-new-gas-reservation-policy-aims-to-keep-supply-secure-and-prices-low-will-it-work-297736",
-          "published": "2026-11-27T04:29:46+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Gas exporters will have to keep up to 20% of their production for domestic markets in a bid to secure supply and bring down prices.",
+          "summary": "Congressional hearings can bring transparency to healthcare policies enacted outside of established procedures under the Trump administration.",
           "image": null,
           "other_news": true
         }
@@ -922,6 +828,17 @@
           "language": "en",
           "summary": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e53f/live/7d190c10-e8ee-11f1-8808-1d4222955d7e.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Nature chiefs to 'remove barriers' for jobseekers",
+          "link": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-30T06:05:48+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b79/live/b1b0f6f0-ea64-11f1-ad88-915444d789fa.jpg",
           "other_news": true
         },
         {
@@ -955,6 +872,17 @@
           "language": "en",
           "summary": "China: climate saviour or global villain?",
           "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Les technologies de captage du CO₂, un levier de décarbonation intéressant pour l’industrie, mais de dernier recours",
+          "link": "https://theconversation.com/les-technologies-de-captage-du-co-un-levier-de-decarbonation-interessant-pour-lindustrie-mais-de-dernier-recours-294509",
+          "published": "2026-11-30T15:03:41+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Même si les technologies de captage du CO₂ sont prometteuses, la priorité demeure la réduction à la source des émissions de gaz à effet de serre.",
+          "image": null,
           "other_news": true
         },
         {
@@ -1064,6 +992,17 @@
           "type": "news",
           "language": "fr",
           "summary": "Alors que la conférence des Nations unies sur le climat se tient en Turquie, une étude portant sur 134 pays montre que les centrales électriques déten",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Carbon footprints go beyond food labels – cutting emissions needs to involve entire supply chains",
+          "link": "https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875",
+          "published": "2026-11-30T13:34:43+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Knowing where emissions occur and having the means to reduce them within complex supply chains are separate achievements.",
           "image": null,
           "other_news": true
         },
@@ -1189,24 +1128,13 @@
           "other_news": true
         },
         {
-          "title": "What Scotland is getting wrong on recycling – and Wales is getting right",
-          "link": "https://theconversation.com/what-scotland-is-getting-wrong-on-recycling-and-wales-is-getting-right-295633",
-          "published": "2026-11-16T10:11:20+00:00",
-          "source": "The Conversation UK",
+          "title": "Why grid-scale battery storage locations explode and burn",
+          "link": "https://theconversation.com/why-grid-scale-battery-storage-locations-explode-and-burn-295696",
+          "published": "2026-11-30T13:37:33+00:00",
+          "source": "The Conversation US",
           "type": "news",
           "language": "en",
-          "summary": "As leaders talk about reducing climate change at Cop31, it’s important to address what nations do with waste is not just about recycling.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "In a world of anti-environment backlash, Andy Burnham walks a line between popular and green",
-          "link": "https://theconversation.com/in-a-world-of-anti-environment-backlash-andy-burnham-walks-a-line-between-popular-and-green-296538",
-          "published": "2026-11-13T15:07:46+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Andy Burnham’s consumer focus might cut fossil fuel use in the long-term, if policies force prices of climate friendly options down.",
+          "summary": "Without meaningful oversight or transparency, the dangers of high-energy chemical fires remain as large-scale batteries are installed across the US.",
           "image": null,
           "other_news": true
         },
@@ -1222,8 +1150,8 @@
           "other_news": true
         },
         {
-          "title": "Army’s plan to blow up aging explosives in Iowa will spread lead for miles – here’s what you need to know about the risks",
-          "link": "https://theconversation.com/armys-plan-to-blow-up-aging-explosives-in-iowa-will-spread-lead-for-miles-heres-what-you-need-to-know-about-the-risks-297225",
+          "title": "Army’s plan to blow up aging explosives in Iowa risks spreading lead for miles – here’s what you need to know about the risks",
+          "link": "https://theconversation.com/armys-plan-to-blow-up-aging-explosives-in-iowa-risks-spreading-lead-for-miles-heres-what-you-need-to-know-about-the-risks-297225",
           "published": "2026-11-21T13:14:31+00:00",
           "source": "The Conversation US",
           "type": "news",
@@ -1376,6 +1304,17 @@
           "other_news": true
         },
         {
+          "title": "« Combien de temps avons-nous avant une catastrophe nucléaire militaire ? »",
+          "link": "https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours",
+          "published": "2026-11-30T08:22:02+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "La première conférence d'examen du Traité sur l'interdiction des armes nucléaires s'ouvre le 30 novembre avec l'objectif d'élimi",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20170913__sd87n__v1__highres__germanynuclearprotest_1_-85bb2.jpg?1796026923",
+          "other_news": true
+        },
+        {
           "title": "Comment la colère contre le mal-logement s'est transformée en force politique à Marseille",
           "link": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement",
           "published": "2026-11-29T07:00:00+00:00",
@@ -1442,13 +1381,24 @@
           "other_news": true
         },
         {
-          "title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
-          "link": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
-          "published": "2026-11-30T05:00:12+01:00",
+          "title": "En Turquie, les lendemains amers de la COP31 sur le climat ; l’opposition dénonce « un fiasco complet »",
+          "link": "https://www.lemonde.fr/planete/article/2026/11/30/en-turquie-les-lendemains-amers-de-la-cop31-sur-le-climat-l-opposition-denonce-un-fiasco-complet_6816629_3244.html",
+          "published": "2026-11-30T12:45:08+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par 300 chercheurs",
+          "summary": "Une semaine après la fin de la conférence internationale sur le climat d’Antalya, qui s’est conclue sans accord, les critiques d’ONG turques et de par",
+          "image": "https://img.lemde.fr/2026/11/22/228/0/3719/1859/644/322/60/0/992592d_ftp-1-j9vmburm9m63-2026-11-22t154414z-66204843-rc23toaezafr-rtrmadp-3-climate-cop31.JPG",
+          "other_news": true
+        },
+        {
+          "title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
+          "link": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
+          "published": "2026-11-30T05:00:09+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par plus de 300 che",
           "image": "https://img.lemde.fr/2026/11/29/657/0/2480/1240/644/322/60/0/6cd838c_upload-1-iza6ywwgjo33-alimentation2def-1.jpg",
           "other_news": true
         },
@@ -1461,17 +1411,6 @@
           "language": "fr",
           "summary": "En dehors des solutions de court terme que sont le stockage de l’eau et l’assurance-récolte, la France n’a pas impulsé de transformation de son agricu",
           "image": "https://img.lemde.fr/2026/11/27/437/0/5906/2953/644/322/60/0/50310bf_upload-1-5kwfrujlp69m-bartoli-lm-secheresse-2024-010.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Pourquoi la rougeole, maladie humaine la plus contagieuse connue, flambe de nouveau dans de nombreux pays",
-          "link": "https://www.lemonde.fr/planete/article/2026/11/27/pourquoi-la-rougeole-maladie-humaine-la-plus-contagieuse-connue-flambe-de-nouveau-dans-de-nombreux-pays_6815908_3244.html",
-          "published": "2026-11-27T18:00:05+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "A la suite d’un affaiblissement de la couverture vaccinale sous l’effet des discours et politiques antivax, la rougeole s’étend notamment en Amérique",
-          "image": "https://img.lemde.fr/2026/11/25/655/0/7859/3929/644/322/60/0/31ad98f_ftp-1-pkjesejbdd7o-afp-d8lr8be.jpg",
           "other_news": true
         },
         {
@@ -1493,6 +1432,28 @@
           "type": "news",
           "language": "fr",
           "summary": "Mardi après-midi, un millier de personnes ont manifesté à Strasbourg contre l’Omnibus X, ce projet de réglementation européenne qui pourrait assouplir",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
+          "link": "https://theconversation.com/reliable-electricity-reduces-deaths-in-health-facilities-drc-study-shows-how-much-is-enough-to-save-lives-292961",
+          "published": "2026-11-30T13:30:32+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Simply having electricity is not necessarily enough. A hospital can be connected to the grid but still lose electricity for hours at a time.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "The woman who almost hibernated: could we awaken nature’s sleeping survival machinery?",
+          "link": "https://theconversation.com/the-woman-who-almost-hibernated-could-we-awaken-natures-sleeping-survival-machinery-297327",
+          "published": "2026-11-30T09:57:52+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Could understanding human hibernation help doctors protect the body during serious illness?",
           "image": null,
           "other_news": true
         },
@@ -1519,47 +1480,14 @@
           "other_news": true
         },
         {
-          "title": "We’ve documented almost 1,000 years lost to wrongful convictions across Europe – and we’re still counting",
-          "link": "https://theconversation.com/weve-documented-almost-1-000-years-lost-to-wrongful-convictions-across-europe-and-were-still-counting-294759",
-          "published": "2026-11-27T10:43:39+00:00",
-          "source": "The Conversation",
+          "title": "In Myanmar’s Kachin state, local red panda conservation faces trials and tribulations",
+          "link": "https://news.mongabay.com/2026/11/in-myanmars-kachin-state-local-red-panda-conservation-faces-trials-and-tribulations/",
+          "published": "2026-11-30T06:00:01+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "The European Registry of Exonerations has so far documented 150 cases in 20 countries since 1981.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "What Cop31 tells us about small island states’ leadership in the global climate debate",
-          "link": "https://theconversation.com/what-cop31-tells-us-about-small-island-states-leadership-in-the-global-climate-debate-297568",
-          "published": "2026-11-27T07:39:37+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "A look at the power dynamics at the Cop31 talks. Where do island states fit in, specifically those in the Pacific – a primary climate driver and one o",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Has Australia been rigged for the rich?",
-          "link": "https://theconversation.com/has-australia-been-rigged-for-the-rich-291461",
-          "published": "2026-11-27T04:22:18+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Why are Australia’s billionaires getting wealthier and wealthier when the rest of us aren’t? We’ve mapped the tactics the ultra-rich use to amass thei",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "The world’s ice is in real peril from climate change – and will keep melting even if we reach net zero",
-          "link": "https://theconversation.com/the-worlds-ice-is-in-real-peril-from-climate-change-and-will-keep-melting-even-if-we-reach-net-zero-297062",
-          "published": "2026-11-27T04:21:12+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "As temperatures overshoot 1.5°C, some ice loss may be irreversible. Rapid emissions cuts can still preserve parts of the cryosphere and limit future s",
-          "image": null,
+          "summary": "Ma Khin, a student representative of the community-based environmental organization Mindful Burma, has found almost no formal research or reports abou",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2022/11/29054653/red-panda-768x512.jpg",
           "other_news": true
         },
         {
@@ -1604,17 +1532,6 @@
           "language": "en",
           "summary": "On Nov. 19, the U.S. Senate passed a bill that aims to speed up permitting for energy infrastructure projects. The 62-33 vote on the Bipartisan Americ",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/26175019/samoa-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "A ‘stunning,’ colorful bird losing ground to deforestation and climate change: Study",
-          "link": "https://news.mongabay.com/2026/11/a-stunning-colorful-bird-losing-ground-to-deforestation-and-climate-change-study/",
-          "published": "2026-11-25T16:00:59+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Resplendent quetzals — a strikingly beautiful bird — are iconic denizens of cloud forests from Panama to Mexico. Held in high regard and considered sa",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24170132/resplendent1-768x512.jpg",
           "other_news": true
         }
       ]

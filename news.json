@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:18:23.858884+00:00",
+  "generated_at": "2026-12-01T02:01:38.870858+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -557,7 +557,7 @@
         {
           "title": "En Guadeloupe, des toxines identifiées dans l’algue rouge qui a empoisonné la pêche locale en 2026",
           "link": "https://www.lemonde.fr/planete/article/2026/11/29/en-guadeloupe-des-toxines-identifiees-dans-l-algue-rouge-qui-a-empoisonne-la-peche-locale-en-2026_6816336_3244.html",
-          "published": "2026-11-29T12:45:07+01:00",
+          "published": "2026-11-29T12:45:06+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -618,17 +618,6 @@
           "language": "en",
           "summary": "Kenya’s Cabinet Secretary for Mining and Blue Economy has announced that the mining ministry has issued a “notice of intention” to award the tender fo",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/26102652/1920px-Nb-Niobium-768x512.jpeg",
-          "other_news": false
-        },
-        {
-          "title": "Kenyan communities take on Nigerian billionaire’s $16 billion refinery project as court adjourns hearing",
-          "link": "https://news.mongabay.com/short-article/2026/11/kenyan-communities-take-on-nigerian-billionaires-16-billion-refinery-project-as-court-adjourns-hearing/",
-          "published": "2026-11-25T20:16:51+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Around 40 community representatives gathered early in the morning on Nov. 24 at a county assembly hall in Lamu, a town on an island off Kenya’s coast,",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25201116/IMG_1286-768x512.jpg",
           "other_news": false
         }
       ]
@@ -758,6 +747,19 @@
           "language": "en",
           "summary": "Zambia’s top court has postponed for the fourth time an appeal by copper miner Sino Metals, which is trying to block a lawsuit against it from proceed",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27102318/PHOTO-2026-10-09-22-07-08-3-768x512.jpg",
+          "other_news": true
+        }
+      ],
+      "Marine Biodiversity & Conservation": [
+        {
+          "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
+          "link": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+          "published": "2026-11-30T21:57:19+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "There’s a reason they’re called “cryptic.” While visibly indistinguishable from known and named animals, mysterious cryptic species have unique genome",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30075953/NKV_4360-Mesoamerican-common-mustached-bat-768x512.jpg",
           "other_news": true
         }
       ],
@@ -1389,17 +1391,6 @@
           "language": "fr",
           "summary": "Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par plus de 300 che",
           "image": "https://img.lemde.fr/2026/11/29/657/0/2480/1240/644/322/60/0/6cd838c_upload-1-iza6ywwgjo33-alimentation2def-1.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Pourquoi l’agriculture française tarde à s’adapter au changement climatique : « On le voyait arriver, mais pas aussi brutalement »",
-          "link": "https://www.lemonde.fr/economie/article/2026/11/28/pourquoi-l-agriculture-francaise-tarde-a-s-adapter-au-changement-climatique-on-le-voyait-arriver-mais-pas-aussi-brutalement_6816070_3234.html",
-          "published": "2026-11-28T06:00:20+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "En dehors des solutions de court terme que sont le stockage de l’eau et l’assurance-récolte, la France n’a pas impulsé de transformation de son agricu",
-          "image": "https://img.lemde.fr/2026/11/27/437/0/5906/2953/644/322/60/0/50310bf_upload-1-5kwfrujlp69m-bartoli-lm-secheresse-2024-010.jpg",
           "other_news": true
         },
         {

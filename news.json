@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:01:38.870858+00:00",
+  "generated_at": "2026-12-01T03:54:31.949690+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -123,6 +123,17 @@
           "type": "news",
           "language": "en",
           "summary": "Two newly described deep-sea species - a clam living inside a sea urchin's throat and the first salp found only in the deep - reveal how much ocean li",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Fire in a precious NZ wetland has been contained. What now for its unique ecosystems?",
+          "link": "https://theconversation.com/fire-in-a-precious-nz-wetland-has-been-contained-what-now-for-its-unique-ecosystems-297837",
+          "published": "2026-12-01T03:11:12+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Fire fighters now focus on deep-seated fire spots and immediate risks to ecosystems. But for aquatic species, the danger persists even after the flame",
           "image": null,
           "other_news": false
         },
@@ -1412,6 +1423,17 @@
           "type": "news",
           "language": "fr",
           "summary": "Mardi après-midi, un millier de personnes ont manifesté à Strasbourg contre l’Omnibus X, ce projet de réglementation européenne qui pourrait assouplir",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
+          "link": "https://theconversation.com/the-new-victorian-government-has-vowed-to-repeal-the-first-nations-treaty-but-how-would-this-actually-work-297832",
+          "published": "2026-12-01T02:09:01+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The Wilson government has long promised to repeal Australia’s first-ever Treaty between First Nations people and the state, but doing so might be mess",
           "image": null,
           "other_news": true
         },

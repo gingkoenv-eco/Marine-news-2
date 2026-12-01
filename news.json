@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:54:31.949690+00:00",
+  "generated_at": "2026-12-01T06:01:16.026457+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -566,6 +566,17 @@
           "other_news": false
         },
         {
+          "title": "Comment on a renoncé aux cocotiers pour sauver notre plage de rêve",
+          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/01/comment-on-a-renonce-aux-cocotiers-pour-sauver-notre-plage-de-reve_6817013_6125299.html",
+          "published": "2026-12-01T05:45:11+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Guadeloup",
+          "image": "https://img.lemde.fr/2026/10/07/250/0/3000/1500/644/322/60/0/a60c87f_upload-1-tgkalaetgxxi-lutte-contre-l-e-rosion-plage-guadeloupe-56-2.jpg",
+          "other_news": false
+        },
+        {
           "title": "En Guadeloupe, des toxines identifiées dans l’algue rouge qui a empoisonné la pêche locale en 2026",
           "link": "https://www.lemonde.fr/planete/article/2026/11/29/en-guadeloupe-des-toxines-identifiees-dans-l-algue-rouge-qui-a-empoisonne-la-peche-locale-en-2026_6816336_3244.html",
           "published": "2026-11-29T12:45:06+01:00",
@@ -783,6 +794,17 @@
           "type": "news",
           "language": "en",
           "summary": "The collapse of Cop31 may become a historical opportunity for global climate governance to tackle its structural problems.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Why the US ranks 17th in human development but 124th in its relationship with nature",
+          "link": "https://theconversation.com/why-the-us-ranks-17th-in-human-development-but-124th-in-its-relationship-with-nature-297278",
+          "published": "2026-12-01T05:00:27+00:00",
+          "source": "The Conversation US",
+          "type": "news",
+          "language": "en",
+          "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
           "image": null,
           "other_news": true
         },
@@ -1445,17 +1467,6 @@
           "type": "news",
           "language": "en",
           "summary": "Simply having electricity is not necessarily enough. A hospital can be connected to the grid but still lose electricity for hours at a time.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "The woman who almost hibernated: could we awaken nature’s sleeping survival machinery?",
-          "link": "https://theconversation.com/the-woman-who-almost-hibernated-could-we-awaken-natures-sleeping-survival-machinery-297327",
-          "published": "2026-11-30T09:57:52+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Could understanding human hibernation help doctors protect the body during serious illness?",
           "image": null,
           "other_news": true
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:01:08.592612+00:00",
+  "generated_at": "2026-12-02T10:51:52.608952+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -92,6 +92,17 @@
           "other_news": false
         },
         {
+          "title": "Finding sharks unknown to science but familiar to fishers",
+          "link": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
+          "published": "2026-12-02T08:24:38+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11090839/1-Ebert-2017_Shark-Week-with-Frilled-Shark-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "From whale deaths to national security, misinformation buffets offshore wind development",
           "link": "https://news.mongabay.com/2026/12/from-whale-deaths-to-national-security-misinformation-buffets-offshore-wind-development/",
           "published": "2026-12-01T16:19:20+00:00",
@@ -111,17 +122,6 @@
           "language": "en",
           "summary": "Scientists have formally described a new-to-science species of deep-sea shark inhabiting the waters of the Indian Ocean. According to a scientific rep",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30111435/4_20261111151427_e32142-768x512.png",
-          "other_news": false
-        },
-        {
-          "title": "A tiny deep-sea fish eaten 42 years ago has now been named a new species",
-          "link": "https://news.mongabay.com/short-article/2026/11/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/",
-          "published": "2026-11-27T12:40:25+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A new-to-science species of deep-sea fish has been described from a single specimen found in the stomach contents of a predatory fish that ate it in 1",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27123836/Web%E7%94%A8_%E3%83%9E%E3%82%B5%E3%83%A0%E3%83%8D%E3%83%A4%E3%82%BB%E3%83%A0%E3%83%84_Fig.1_cut2-768x512.jpg",
           "other_news": false
         }
       ],
@@ -192,17 +192,6 @@
           "language": "en",
           "summary": "BANGKOK — A recent study has found that Thailand’s dugongs consistently concentrate their feeding activity within stable and unfragmented seagrass mea",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30083510/dugong-in-the-sea-cropped-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Aerial photos show recovery of Florida Bay, US, as restoration sends Everglades water",
-          "link": "https://news.mongabay.com/custom-story/2026/11/aerial-photos-show-recovery-of-florida-bay-us-as-restoration-sends-everglades-water/",
-          "published": "2026-11-27T14:04:23+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Freshwater flows into Florida Bay, significantly reduced by decades of Everglades drainage, are slowly increasing under the Comprehensive Everglades R",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27120854/20240510untitled250-Enhanced-NR-768x512.jpg",
           "other_news": false
         }
       ],
@@ -500,17 +489,6 @@
           "other_news": false
         },
         {
-          "title": "« La mer du Nord telle qu'on l'a connue a disparu » : le changement climatique bouleverse le milieu marin",
-          "link": "https://reporterre.net/La-mer-du-Nord-telle-qu-on-l-a-connue-a-disparu-le-changement-climatique-bouleverse-le",
-          "published": "2026-11-24T05:00:00+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Avec le réchauffement de la mer du Nord, la nourriture des poissons se raréfie, et l'aire de répartition des animaux change. Les",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/hl_swassenaar_1587167_bd-bfcfa.jpg?1795496400",
-          "other_news": false
-        },
-        {
           "title": "US court rules Marianas deep-sea mining lease approval broke the law",
           "link": "https://oceanographicmagazine.com/news/us-court-rules-marianas-deep-sea-mining-lease-approval-broke-the-law/",
           "published": "2026-12-01T11:29:46+00:00",
@@ -773,6 +751,17 @@
         }
       ],
       "Marine Biodiversity & Conservation": [
+        {
+          "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
+          "link": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+          "published": "2026-12-02T10:15:17+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program t",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02101447/Jamaican_Iguana_Robin_Moore_Rewild_globalwildlife_46957194_2_optimized_4000-768x512.jpg",
+          "other_news": true
+        },
         {
           "title": "Nepal seeks better lives for captive elephants and tigers through new partnerships",
           "link": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
@@ -1339,6 +1328,17 @@
           "other_news": true
         },
         {
+          "title": "L'alimentation ultratransformée est aussi mauvaise pour l'environnement",
+          "link": "https://reporterre.net/L-alimentation-ultratransformee-est-aussi-mauvaise-pour-l-environnement",
+          "published": "2026-12-02T08:51:54+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Des pesticides et du plastique : le modèle de production en masse des aliments ultratransformés nuit à la santé mais aussi à l'e",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/pixnio-3693x2462-940ab.jpg?1796201517",
+          "other_news": true
+        },
+        {
           "title": "« Combien de temps avons-nous avant une catastrophe nucléaire militaire ? »",
           "link": "https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours",
           "published": "2026-11-30T08:22:02+00:00",
@@ -1394,6 +1394,28 @@
           "other_news": true
         },
         {
+          "title": "Electricité : les scénarios de RTE prévoient un boom de la consommation et confortent la relance du nucléaire",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
+          "published": "2026-12-02T11:00:10+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050 dont trois impliquent d’ambitieu",
+          "image": "https://img.lemde.fr/2026/12/02/447/0/5741/2870/644/322/60/0/a953bf3_upload-1-yc5yce9z3ua0-2022-12-12t164454z-2108796770-rc2f4y92hn8y-rtrmadp-3-france-energy.JPG",
+          "other_news": true
+        },
+        {
+          "title": "TotalEnergies se renforce dans les énergies renouvelables en Allemagne en achetant la firme solaire Enerparc",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/02/totalenergies-se-renforce-dans-les-energies-renouvelables-en-allemagne-en-achetant-la-firme-solaire-enerparc_6817507_3234.html",
+          "published": "2026-12-02T09:00:53+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "L’acquisition de la firme allemande devrait permettre au groupe français de doubler ses capacités renouvelables installées en Europe.",
+          "image": "https://img.lemde.fr/2026/04/02/1000/0/6000/3000/644/322/60/0/20915cf_upload-1-sgdwkpfauigu-000-34tu6c2.jpg",
+          "other_news": true
+        },
+        {
           "title": "L’Amazonie brésilienne a subi un nombre record d’incendies pour un mois de novembre en vingt-deux ans",
           "link": "https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html",
           "published": "2026-12-02T05:58:56+01:00",
@@ -1435,17 +1457,6 @@
           "language": "fr",
           "summary": "Après la canicule de l’été 2026, Arnaud Deslandes, Grégory Doucet, Emmanuel Grégoire, Michèle Rubirola et Laurence Ruffin rappellent que 90 % des effo",
           "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc0e248_upload-1-6oyyppysqvd6-frame-807.jpg",
-          "other_news": true
-        },
-        {
-          "title": "En Turquie, les lendemains amers de la COP31 sur le climat ; l’opposition dénonce « un fiasco complet »",
-          "link": "https://www.lemonde.fr/planete/article/2026/11/30/en-turquie-les-lendemains-amers-de-la-cop31-sur-le-climat-l-opposition-denonce-un-fiasco-complet_6816629_3244.html",
-          "published": "2026-11-30T12:45:08+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une semaine après la fin de la conférence internationale sur le climat d’Antalya, qui s’est conclue sans accord, les critiques d’ONG turques et de par",
-          "image": "https://img.lemde.fr/2026/11/22/228/0/3719/1859/644/322/60/0/992592d_ftp-1-j9vmburm9m63-2026-11-22t154414z-66204843-rc23toaezafr-rtrmadp-3-climate-cop31.JPG",
           "other_news": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:34:30.777463+00:00",
+  "generated_at": "2026-12-02T06:01:08.592612+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -122,17 +122,6 @@
           "language": "en",
           "summary": "A new-to-science species of deep-sea fish has been described from a single specimen found in the stomach contents of a predatory fish that ate it in 1",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27123836/Web%E7%94%A8_%E3%83%9E%E3%82%B5%E3%83%A0%E3%83%8D%E3%83%A4%E3%82%BB%E3%83%A0%E3%83%84_Fig.1_cut2-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Whales return to Patagonia, but face new threats in Argentina",
-          "link": "https://news.mongabay.com/2026/11/whales-return-to-patagonia-but-face-new-threats-in-argentina/",
-          "published": "2026-11-27T11:07:04+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Whales are coming back to Argentina’s coast. Decades after commercial hunting decimated their populations, different species of cetaceans are once aga",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/26224021/001-Banner-768x512.jpg",
           "other_news": false
         }
       ],
@@ -1402,6 +1391,17 @@
           "language": "fr",
           "summary": "Le sénateur Yannick Jadot, ainsi que quatre autres membres du parti Les Écologistes, ont annoncé le 23 novembre quitter ce mouve",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/arton23446-2-2623d.jpg?1795519011",
+          "other_news": true
+        },
+        {
+          "title": "L’Amazonie brésilienne a subi un nombre record d’incendies pour un mois de novembre en vingt-deux ans",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html",
+          "published": "2026-12-02T05:58:56+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le ministre de l’environnement, Joao Paulo Capobianco, qui a survolé, mardi, des zones touchées, a décrit une situation « extrêmement grave », alors q",
+          "image": "https://img.lemde.fr/2026/12/01/79/0/4732/2366/644/322/60/0/49b00d4_ftp-1-3cu0ics3fgtx-afp-d97f89p.jpg",
           "other_news": true
         },
         {

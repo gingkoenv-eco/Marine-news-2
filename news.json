@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:32:24.074378+00:00",
+  "generated_at": "2026-12-02T04:34:30.777463+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -401,17 +401,6 @@
           "other_news": false
         },
         {
-          "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-          "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-11-28T01:55:33+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058e/live/011ab230-eaab-11f1-9d2d-dd9286f639a6.jpg",
-          "other_news": false
-        },
-        {
           "title": "Surveiller l’état de santé de poissons exposés à des agents chimiques et biologiques grâce à des outils moléculaires non invasifs",
           "link": "https://theconversation.com/surveiller-letat-de-sante-de-poissons-exposes-a-des-agents-chimiques-et-biologiques-grace-a-des-outils-moleculaires-non-invasifs-295925",
           "published": "2026-11-12T15:36:40+00:00",
@@ -780,17 +769,6 @@
           "language": "en",
           "summary": "A new study found nitrate hot spots in some unexpected places, including the Rocky Mountains and the Sahara Desert.",
           "image": null,
-          "other_news": true
-        },
-        {
-          "title": "A New Delhi, « capitale la plus polluée au monde », le coût exorbitant de l’inaction",
-          "link": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
-          "published": "2026-11-30T06:00:05+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Chaque hiver, les 30 millions d’habitants de la capitale indienne sont plongés dans une intense pollution atmosphérique aux conséquences sanitaires et",
-          "image": "https://img.lemde.fr/2026/11/10/280/0/3528/1764/644/322/60/0/b5a2a21_ftp-1-ybubmvc4br1b-2026-11-10t053842z-159541333-rc2rkoany7qq-rtrmadp-3-asia-weather-southasia-pollution.JPG",
           "other_news": true
         },
         {
@@ -1424,6 +1402,17 @@
           "language": "fr",
           "summary": "Le sénateur Yannick Jadot, ainsi que quatre autres membres du parti Les Écologistes, ont annoncé le 23 novembre quitter ce mouve",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/arton23446-2-2623d.jpg?1795519011",
+          "other_news": true
+        },
+        {
+          "title": "La population des Etats-Unis pourrait connaître un recul historique en 2026, sous l’effet de la politique migratoire de Donald Trump",
+          "link": "https://www.lemonde.fr/international/article/2026/12/02/la-population-des-etats-unis-pourrait-connaitre-un-recul-historique-en-2026-sous-l-effet-de-la-politique-migratoire-de-donald-trump_6817482_3210.html",
+          "published": "2026-12-02T05:30:39+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Selon un rapport de la Brookings Institution, un centre de réflexion américain qui s’est appuyé sur des chiffres officiels et des estimations, le pays",
+          "image": "https://img.lemde.fr/2026/11/24/457/0/5487/2743/644/322/60/0/869fa44_ftp-1-t42nbbdo3w0m-d4e1be939b6840678619994c95835e67-0-cc69eac560854affb3f04174fb2da323.jpg",
           "other_news": true
         },
         {

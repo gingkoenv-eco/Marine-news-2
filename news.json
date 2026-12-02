@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:51:52.608952+00:00",
+  "generated_at": "2026-12-02T11:50:04.142548+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -522,17 +522,6 @@
           "other_news": false
         },
         {
-          "title": "Arsenic from Myanmar’s mines is poisoning rivers that feed the Mekong",
-          "link": "https://oceanographicmagazine.com/news/arsenic-from-myanmars-mines-is-poisoning-rivers-that-feed-the-mekong/",
-          "published": "2026-11-26T10:19:57+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Thai tests show dangerous arsenic in the Kok, Sai and Mekong, cutting off tap water and raising fears for fish, as China offers to help investigate\nTh",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "L’impact des débris des fusées d’Elon Musk dans le golfe du Mexique inquiète les défenseurs de l’environnement",
           "link": "https://www.lemonde.fr/planete/article/2026/12/01/dechets-spatiaux-et-boules-de-feu-dans-le-golfe-du-mexique-l-impact-des-fusees-d-elon-musk-inquiete-les-defenseurs-de-l-environnement_6817211_3244.html",
           "published": "2026-12-01T14:30:06+01:00",
@@ -656,22 +645,22 @@
           "summary": "A large wave knocked down at least one onlooker on a beach in northern California on 14 November as heavy tides battered the west coast over the weeke",
           "image": "https://i.guim.co.uk/img/media/d85ab83c0a0fb3d3576a26193944f98fc45e4614/67_68_1238_990/master/1238.jpg?width=140&quality=85&auto=format&fit=max&s=d830dc1867c437b17733fb78d2bf81be",
           "other_news": false
-        },
-        {
-          "title": "Historic ocean liner sunk off the coast of Florida to become artificial reef – video",
-          "link": "https://www.theguardian.com/global/video/2026/nov/12/historic-ocean-liner-sunk-off-the-coast-of-florida-to-become-artificial-reef-video",
-          "published": "2026-11-12T15:45:09+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The historic SS United States ocean liner has marked the end of its journey at sea, as it was sunk off the coast of Florida to become the 'world's lar",
-          "image": "https://i.guim.co.uk/img/media/57e2ef9468fe2164b111342fd96abb875e35d8ae/570_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=86e579e49a8bb93c2b770c3a7f7e5193",
-          "other_news": false
         }
       ]
     },
     "Other News": {
       "Plastic & Ocean Pollution": [
+        {
+          "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+          "link": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+          "published": "2026-12-02T11:26:53+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’A treaty document released ahead",
+          "image": "https://i.guim.co.uk/img/media/4b3541f798e09dc81923055c26e86717a5abe124/0_70_2828_2263/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=f3f9aff2ecfa3b10c56cc30a8f5f9da6",
+          "other_news": true
+        },
         {
           "title": "Réguler les pollutions de l’eau : pourquoi est-ce si complexe de fixer un seuil à ne pas dépasser pour les PFAS ?",
           "link": "https://theconversation.com/reguler-les-pollutions-de-leau-pourquoi-est-ce-si-complexe-de-fixer-un-seuil-a-ne-pas-depasser-pour-les-pfas-294703",
@@ -702,17 +691,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Pollution de l’air, blessures, stress des animaux et coûts de santé… une partie de la facture des feux d’artifice est supportée par la collectivité.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Cop31 climate summit debates how fossil fuel subsidies have hidden costs on nature",
-          "link": "https://theconversation.com/cop31-climate-summit-debates-how-fossil-fuel-subsidies-have-hidden-costs-on-nature-296622",
-          "published": "2026-11-17T11:55:02+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Pollution, ecological degradation and ill health can result from an economic system in which market prices exclude many of the real costs of productio",
           "image": null,
           "other_news": true
         },
@@ -838,17 +816,6 @@
           "type": "news",
           "language": "en",
           "summary": "I have followed the talks for years as a policy expert and former climate envoy for Germany, and I’m seeing growing concern about the rising costs and",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Brazil’s new national policy on care and caregivers charts a course for possible reforms in other countries",
-          "link": "https://theconversation.com/brazils-new-national-policy-on-care-and-caregivers-charts-a-course-for-possible-reforms-in-other-countries-297593",
-          "published": "2026-12-01T13:39:51+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Approval of the National Judicial Care Policy breaks a long-standing silence in Brazilian law regarding who provides care, who receives care and who p",
           "image": null,
           "other_news": true
         }
@@ -1031,13 +998,13 @@
           "other_news": true
         },
         {
-          "title": "COP31 : les États peinent à freiner les émissions de leurs propres centrales électriques",
-          "link": "https://theconversation.com/cop31-les-etats-peinent-a-freiner-les-emissions-de-leurs-propres-centrales-electriques-296515",
-          "published": "2026-11-12T09:40:51+00:00",
-          "source": "The Conversation FR",
+          "title": "Wildfires as big as 230 football pitches – and other confusing analogies for climate reporting",
+          "link": "https://theconversation.com/wildfires-as-big-as-230-football-pitches-and-other-confusing-analogies-for-climate-reporting-296619",
+          "published": "2026-12-02T11:02:46+00:00",
+          "source": "The Conversation UK",
           "type": "news",
-          "language": "fr",
-          "summary": "Alors que la conférence des Nations unies sur le climat se tient en Turquie, une étude portant sur 134 pays montre que les centrales électriques déten",
+          "language": "en",
+          "summary": "A familiar unit of measurement ceases to be imaginable when it is multiplied beyond the scale of people’s experience.",
           "image": null,
           "other_news": true
         },
@@ -1394,13 +1361,24 @@
           "other_news": true
         },
         {
-          "title": "Electricité : les scénarios de RTE prévoient un boom de la consommation et confortent la relance du nucléaire",
+          "title": "Shipping’s net-zero rules shelved again as countries fail to agree",
+          "link": "https://oceanographicmagazine.com/news/shippings-net-zero-rules-shelved-again-as-countries-fail-to-agree/",
+          "published": "2026-12-02T11:24:00+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A further delay to the world’s first global carbon price for shipping, an industry that produces about 3% of global greenhouse gas emissions, leaves i",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Les scénarios de RTE prévoient un boom de la consommation d’électricité en France et confortent la relance du nucléaire",
           "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
           "published": "2026-12-02T11:00:10+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050 dont trois impliquent d’ambitieu",
+          "summary": "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050, dont trois impliquent d’ambitie",
           "image": "https://img.lemde.fr/2026/12/02/447/0/5741/2870/644/322/60/0/a953bf3_upload-1-yc5yce9z3ua0-2022-12-12t164454z-2108796770-rc2f4y92hn8y-rtrmadp-3-france-energy.JPG",
           "other_news": true
         },

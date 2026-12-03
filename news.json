@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:02:07.673395+00:00",
+  "generated_at": "2026-12-03T07:23:10.211806+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -682,6 +682,17 @@
           "other_news": true
         },
         {
+          "title": "Call for water pollution plan to be approved",
+          "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T06:19:53+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/b22bb590-eee0-11f1-8dc5-e9f9fd173bba.jpg",
+          "other_news": true
+        },
+        {
           "title": "Réguler les pollutions de l’eau : pourquoi est-ce si complexe de fixer un seuil à ne pas dépasser pour les PFAS ?",
           "link": "https://theconversation.com/reguler-les-pollutions-de-leau-pourquoi-est-ce-si-complexe-de-fixer-un-seuil-a-ne-pas-depasser-pour-les-pfas-294703",
           "published": "2026-12-01T14:49:38+00:00",
@@ -864,6 +875,17 @@
       ],
       "Other Marine News": [
         {
+          "title": "Record-breaking El Niño pushes global temperatures to new heights",
+          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T07:01:13+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg",
+          "other_news": true
+        },
+        {
           "title": "Public inquiry call after toxic waste documentary",
           "link": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-02T20:27:07+00:00",
@@ -883,17 +905,6 @@
           "language": "en",
           "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1549/live/94577880-eccc-11f1-99b6-a35a62fa4264.jpg",
-          "other_news": true
-        },
-        {
-          "title": "What failure of COP31 reveals about a divided world",
-          "link": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-11-23T17:24:25+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c650/live/3a868c20-e767-11f1-99a1-253766e7ad8b.jpg",
           "other_news": true
         },
         {
@@ -1569,8 +1580,8 @@
         },
         {
           "title": "Data centers : sept questions sur ces infrastructures qui se multiplient en France",
-          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/data-centers-sept-questions-sur-ces-infrastructures-qui-se-multiplient-en-france_6817820_4355770.html",
-          "published": "2026-12-03T06:00:31+01:00",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/data-centers-sept-questions-sur-ces-infrastructures-qui-se-multiplient-en-france_6817820_4355771.html",
+          "published": "2026-12-03T07:13:25+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1620,28 +1631,6 @@
           "language": "fr",
           "summary": "L’acquisition de la firme allemande devrait permettre au groupe français de doubler ses capacités renouvelables installées en Europe.",
           "image": "https://img.lemde.fr/2026/04/02/1000/0/6000/3000/644/322/60/0/20915cf_upload-1-sgdwkpfauigu-000-34tu6c2.jpg",
-          "other_news": true
-        },
-        {
-          "title": "L’Amazonie brésilienne a subi un nombre record d’incendies pour un mois de novembre en vingt-deux ans",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html",
-          "published": "2026-12-02T05:58:56+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le ministre de l’environnement, Joao Paulo Capobianco, qui a survolé, mardi, des zones touchées, a décrit une situation « extrêmement grave », alors q",
-          "image": "https://img.lemde.fr/2026/12/01/79/0/4732/2366/644/322/60/0/49b00d4_ftp-1-3cu0ics3fgtx-afp-d97f89p.jpg",
-          "other_news": true
-        },
-        {
-          "title": "La population des Etats-Unis pourrait connaître un recul historique en 2026, sous l’effet de la politique migratoire de Donald Trump",
-          "link": "https://www.lemonde.fr/international/article/2026/12/02/la-population-des-etats-unis-pourrait-connaitre-un-recul-historique-en-2026-sous-l-effet-de-la-politique-migratoire-de-donald-trump_6817482_3210.html",
-          "published": "2026-12-02T05:30:39+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Selon un rapport de la Brookings Institution, un centre de réflexion américain qui s’est appuyé sur des chiffres officiels et des estimations, le pays",
-          "image": "https://img.lemde.fr/2026/11/24/457/0/5487/2743/644/322/60/0/869fa44_ftp-1-t42nbbdo3w0m-d4e1be939b6840678619994c95835e67-0-cc69eac560854affb3f04174fb2da323.jpg",
           "other_news": true
         },
         {

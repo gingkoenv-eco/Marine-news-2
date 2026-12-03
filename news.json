@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:03:20.828577+00:00",
+  "generated_at": "2026-12-03T15:54:33.898717+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -71,17 +71,6 @@
           "language": "en",
           "summary": "Recognition of the ocean's importance must go beyond speeches and start shaping national climate commitments and the allocation of international finan",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Antarctica Day 2026: Celebrating a wild place with many conservation challenges",
-          "link": "https://news.mongabay.com/short-article/2026/12/antarctica-day-2026-celebrating-a-wild-place-with-many-conservation-challenges/",
-          "published": "2026-12-01T09:58:46+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Antarctica Day on Dec. 1 is a celebration of the 1959 Antarctic Treaty which seeks to protect Antarctica as a natural reserve managed by the nations o",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01095324/pl23_corp2417-emperor-penguins-768x512.jpeg",
           "other_news": false
         }
       ]
@@ -204,6 +193,17 @@
           "other_news": false
         },
         {
+          "title": "Young fur seals are attracted to fishing gear: A Namibian NGO is racing to save them from deadly entanglements",
+          "link": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
+          "published": "2026-12-03T15:41:05+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "WALVIS BAY, Namibia — The Cape fur seal makes a break for the shore. It flaps and flops across the sand, revealing a gleaming band of debris fastened",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03124836/Copy-of-ND-and-DS-disentangle-a-Cape-fur-seal-at-Pelican-Point_Image-by-Carolyn-Cowan-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "Antarctic krill fishery receives sustainability certification despite concerns",
           "link": "https://news.mongabay.com/short-article/2026/12/antarctic-krill-fishery-receives-sustainability-certification-despite-concerns/",
           "published": "2026-12-02T23:34:29+00:00",
@@ -223,17 +223,6 @@
           "language": "en",
           "summary": "The world’s oceans are in trouble, and that’s bad news not just for marine life, but for the billions of people who depend on it. Overfishing is impac",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/11/11175848/Fishing-boats-in-Grenada-by-Hugh-Whyte-Ocean-Image-Bank-768x512.png",
-          "other_news": false
-        },
-        {
-          "title": "Small community projects are helping bring the world’s lost oyster reefs back",
-          "link": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
-          "published": "2026-12-01T09:30:50+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "NEW ORLEANS, U.S. — For generations, families in Pointe-au-Chien, a coastal fishing community in the U.S. state of Louisiana, crushed oyster shells an",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072143/Cover_PAC_CRCL-768x512.png",
           "other_news": false
         }
       ],
@@ -420,6 +409,17 @@
           "language": "en",
           "summary": "The unfamiliar mollusk first turned up in this harvester’s haul in 2023. He asked a scientist to identify it, and together they realized they were see",
           "image": "https://i.guim.co.uk/img/media/5b7af4a1b5ce6d9e9debba2925dc978baaa60329/3597_1776_4659_3728/master/4659.jpg?width=140&quality=85&auto=format&fit=max&s=b935360ab1683b4e600f2ff37f0d6f6c",
+          "other_news": false
+        },
+        {
+          "title": "The project mapping out NI's coastlines for future generations",
+          "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T15:32:30+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5547/live/8d6f4610-ef2e-11f1-99b6-a35a62fa4264.jpg",
           "other_news": false
         },
         {
@@ -1064,8 +1064,8 @@
           "other_news": true
         },
         {
-          "title": "Wildfires as big as 230 football pitches – and other confusing analogies for climate reporting",
-          "link": "https://theconversation.com/wildfires-as-big-as-230-football-pitches-and-other-confusing-analogies-for-climate-reporting-296619",
+          "title": "Wildfires as big as 230 football pitches? How confusing analogies can harm climate reporting",
+          "link": "https://theconversation.com/wildfires-as-big-as-230-football-pitches-how-confusing-analogies-can-harm-climate-reporting-296619",
           "published": "2026-12-02T11:02:46+00:00",
           "source": "The Conversation UK",
           "type": "news",
@@ -1754,17 +1754,6 @@
           "language": "en",
           "summary": "The Peace Parks Foundation, a nonprofit working to protect conservation landscapes across Southern Africa, has secured a $29.2 million grant to streng",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01101756/04_Field-operations-in-Zinave-National-Park-Landscape_GLTFCA-%C2%A9Peace-Parks-Foundation-1-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Chile’s Darwin’s rheas make a comeback through a women-led rewilding effort",
-          "link": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
-          "published": "2026-12-01T08:41:24+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A women-led conservation team successfully reintroduced more than a dozen Darwin’s rheas, Chile’s iconic flightless birds, into the country’s Patagoni",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01084055/Rhea_pennata_-Patagonia_-Chile-8-768x512.jpg",
           "other_news": true
         }
       ]

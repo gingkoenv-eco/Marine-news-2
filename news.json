@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:07:31.504229+00:00",
+  "generated_at": "2026-12-03T15:03:20.828577+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -99,6 +99,17 @@
           "summary": "From air pollution and invasive species to genes and ecosystems, indicators help track what drives the ups and downs happening in nature.",
           "image": null,
           "other_news": false
+        },
+        {
+          "title": "Près de la moitié des mollusques d’eau douce sont menacés d’extinction dans le monde : « L’ampleur du recul en quinze ans a été un choc »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/03/pres-de-la-moitie-des-mollusques-d-eau-douce-sont-menaces-d-extinction-dans-le-monde-l-ampleur-du-recul-en-quinze-ans-a-ete-un-choc_6817879_3244.html",
+          "published": "2026-12-03T14:00:09+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "L’impact dévastateur des sécheresses et la pression des espèces invasives, mais aussi la pollution des milieux, fragilisent gravement moules, palourde",
+          "image": "https://img.lemde.fr/2026/12/03/688/0/8256/4128/644/322/60/0/65a9149_upload-1-ifilmbwrxmsg-afp-20230907-33ug69q-v1-highres-britainenvironmentwildlifebiodiversitymussels.jpg",
+          "other_news": false
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -114,14 +125,25 @@
           "other_news": false
         },
         {
-          "title": "Culling seals and sea lions unlikely to help salmon, study finds",
-          "link": "https://oceanographicmagazine.com/news/culling-seals-and-sea-lions-unlikely-to-help-salmon-study-finds/",
-          "published": "2026-11-27T11:25:25+00:00",
+          "title": "Mesoamerican Reef loses almost half its living coral in two years",
+          "link": "https://oceanographicmagazine.com/news/mesoamerican-reef-loses-almost-half-its-living-coral-in-two-years/",
+          "published": "2026-12-03T10:11:45+00:00",
           "source": "Oceanographic",
           "type": "news",
           "language": "en",
-          "summary": "A new food-web model suggests that removing marine predators off the US West Coast would let other species fill the gap, leaving struggling salmon lit",
+          "summary": "The reef running along Mexico, Belize, Guatemala and Honduras has fallen back to its lowest recorded health score after the marine heatwaves of 2023 a",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
+          "link": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
+          "published": "2026-12-03T11:47:29+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "RIO DE JANEIRO, Brazil — &#8220;It fluked, it fluked!,&#8221; members of the crew shout while researcher Liliane Lodi chases the &#8220;perfect&#8221;",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-768x512.jpg",
           "other_news": false
         },
         {
@@ -226,17 +248,6 @@
           "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days whe",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01114640/smoked-fish-cameroon-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "We met a Vodun priestess while reporting in Benin",
-          "link": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
-          "published": "2026-12-01T07:23:29+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In Benin, environmental activists are turning to West Africa’s Vodun religion to help protect the region’s fragile mangrove forests. Practitioners in",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072257/Mongabay_Thumbnail_Vodun_Featured-338x512.jpg",
-          "other_news": false
         }
       ],
       "Deep Ocean & Mesophotic Ecosystems": [
@@ -272,6 +283,19 @@
           "type": "news",
           "language": "en",
           "summary": "Antarctic sea ice fell to record daily lows in October 2026, beating 2023's extremes, as scientists warn shrinking ice seasons signal a regime shift t",
+          "image": null,
+          "other_news": false
+        }
+      ],
+      "Species Migration & Habitat Change": [
+        {
+          "title": "Canadian snowbirds are rethinking their longstanding winter migration to the U.S.",
+          "link": "https://theconversation.com/canadian-snowbirds-are-rethinking-their-longstanding-winter-migration-to-the-u-s-296816",
+          "published": "2026-12-03T12:17:09+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Political tensions, border restrictions and rising costs are testing retirees’ attachments to the American communities they have called home for decad",
           "image": null,
           "other_news": false
         }
@@ -401,12 +425,12 @@
         {
           "title": "Meet the people working to save NI's coastline from climate change",
           "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T00:01:49+00:00",
+          "published": "2026-12-03T11:26:27+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
           "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74d5/live/89426240-ecde-11f1-bea7-dbdff43ac2cf.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b035/live/5acdaa70-ef0c-11f1-a094-5fdc692f3e33.jpg",
           "other_news": false
         },
         {
@@ -462,6 +486,17 @@
           "language": "en",
           "summary": "Climate adaptation projects that focus on ocean and coastal management could provide useful case studies for negotiators at COP31\nThe post Building co",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Les députés adoptent un test sur les embryons afin d'éviter les arrêts de grossesse",
+          "link": "https://reporterre.net/Les-deputes-adoptent-un-test-sur-les-embryons-afin-d-eviter-les-arrets-de-grossesse",
+          "published": "2026-12-03T10:16:21+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "C'est un premier pas vers la légalisation de l'« examen interdit » que Marine Tondelier, cheffe de file des Écologistes, avait a",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/brian-j-tromp-o0np0lcvi1o-unsplash_1_-40469.jpg?1796292985",
           "other_news": false
         },
         {
@@ -542,17 +577,6 @@
           "other_news": false
         },
         {
-          "title": "Seabird ‘spies’ reveal the vessels hidden from official tracking",
-          "link": "https://oceanographicmagazine.com/news/seabird-spies-reveal-the-vessels-hidden-from-official-tracking/",
-          "published": "2026-11-26T12:57:02+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Audio recorders carried by northern gannets and Balearic shearwaters reveal many vessels they encounter are missing from official tracking records, su",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
           "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
           "published": "2026-12-02T15:08:01+01:00",
@@ -619,6 +643,28 @@
           "other_news": false
         },
         {
+          "title": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
+          "link": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+          "published": "2026-12-03T09:53:11+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Seabirds often conjure images of large birds like seagulls, penguins and albatross with their record wingspans. But not all seabirds are big. Meet the",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2-768x512.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Often overlooked, oyster reefs offer $12 trillion in ecosystem benefits, study says",
+          "link": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/",
+          "published": "2026-12-03T09:36:12+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Think of a reef, and you probably won’t picture an oyster reef. Yet these clusters of mollusks that grow on rocks, piers, and piles of old oyster shel",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03092053/750x500-restored-oyster-reef-credit-oyster-recovery-partnership.jpg",
+          "other_news": false
+        },
+        {
           "title": "Bajau return to traditional freediving",
           "link": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
           "published": "2026-12-02T11:54:16+00:00",
@@ -671,14 +717,14 @@
           "other_news": true
         },
         {
-          "title": "Farmers face 'acute implications' unless new regulations approved",
+          "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
           "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T06:19:53+00:00",
+          "published": "2026-12-03T11:53:08+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
           "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/b22bb590-eee0-11f1-8dc5-e9f9fd173bba.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4687/live/fb477c30-ef0f-11f1-bd44-5519a705eaf5.jpg",
           "other_news": true
         },
         {
@@ -781,17 +827,6 @@
           "summary": "KATHMANDU — In southern Nepal&#8217;s key tiger habitats, conservation officials rely on working elephants for a range of functions, including capturi",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01133912/tiger-nepal-zoo-768x512.jpg",
           "other_news": true
-        },
-        {
-          "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
-          "link": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
-          "published": "2026-11-30T21:57:19+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "There’s a reason they’re called “cryptic.” While visibly indistinguishable from known and named animals, mysterious cryptic species have unique genome",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30075953/NKV_4360-Mesoamerican-common-mustached-bat-768x512.jpg",
-          "other_news": true
         }
       ],
       "Marine Protected Areas & Policy": [
@@ -866,12 +901,12 @@
         {
           "title": "Record-breaking El Niño pushes global temperatures to new heights",
           "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T07:01:13+00:00",
+          "published": "2026-12-03T09:49:12+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
           "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
           "other_news": true
         },
         {
@@ -1227,17 +1262,6 @@
           "other_news": true
         },
         {
-          "title": "5 ways countries stymie climate negotiations without actually saying ‘no’",
-          "link": "https://theconversation.com/5-ways-countries-stymie-climate-negotiations-without-actually-saying-no-295589",
-          "published": "2026-11-09T13:43:27+00:00",
-          "source": "The Conversation US",
-          "type": "news",
-          "language": "en",
-          "summary": "The methods can be subtle but effective at slowing progress, particularly when fossil fuels are involved. Here’s what to watch for as the latest globa",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
           "link": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
           "published": "2026-11-24T17:06:20+00:00",
@@ -1311,6 +1335,17 @@
           "type": "news",
           "language": "en",
           "summary": "Carbon dioxide (CO2) emissions from fossil fuels and cement are projected to fall by around 0.4% in 2026 to 38.2bn&#8230;\nThe post Analysis: Fossil-fu",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "What’s on the climate calendar for December 2026?",
+          "link": "https://www.climatechangenews.com/2026/12/03/whats-on-the-climate-calendar-for-december-2026/",
+          "published": "2026-12-03T12:12:45+00:00",
+          "source": "Climate change news",
+          "type": "news",
+          "language": "en",
+          "summary": "In the wake of a disappointing COP31, key talks on green shipping and the IPCC's next set of science reports may not make much progress, while the G20",
           "image": null,
           "other_news": true
         },
@@ -1491,7 +1526,7 @@
           "other_news": true
         },
         {
-          "title": "Feu vert pour le nucléaire : Macron avait pris sa décision avant même que les scénarios de RTE sortent",
+          "title": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
           "link": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
           "published": "2026-12-02T16:51:25+00:00",
           "source": "Reporterre",
@@ -1612,17 +1647,6 @@
           "other_news": true
         },
         {
-          "title": "TotalEnergies se renforce dans les énergies renouvelables en Allemagne en achetant la firme solaire Enerparc",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/02/totalenergies-se-renforce-dans-les-energies-renouvelables-en-allemagne-en-achetant-la-firme-solaire-enerparc_6817507_3234.html",
-          "published": "2026-12-02T09:00:53+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "L’acquisition de la firme allemande devrait permettre au groupe français de doubler ses capacités renouvelables installées en Europe.",
-          "image": "https://img.lemde.fr/2026/04/02/1000/0/6000/3000/644/322/60/0/20915cf_upload-1-sgdwkpfauigu-000-34tu6c2.jpg",
-          "other_news": true
-        },
-        {
           "title": "La neutralité carbone en 2050, c’est encore possible, selon deux rapports d’experts : avec ou sans nucléaire",
           "link": "https://vert.eco/energie/la-neutralite-carbone-en-2050-cest-encore-possible-selon-deux-rapports-dexperts-avec-ou-sans-nucleaire/",
           "published": "2026-12-02T17:04:06+00:00",
@@ -1700,25 +1724,14 @@
           "other_news": true
         },
         {
-          "title": "South Africa’s insects are under threat, but conservation is being held back by knowledge gaps",
-          "link": "https://theconversation.com/south-africas-insects-are-under-threat-but-conservation-is-being-held-back-by-knowledge-gaps-293047",
-          "published": "2026-12-02T13:20:18+00:00",
-          "source": "The Conversation",
+          "title": "Focus on fossil fuels a ‘diversionary tactic’ at COP 31, Climate Action Network’s Janet Milongo",
+          "link": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/",
+          "published": "2026-12-03T10:30:40+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Insect conservation research in South Africa is patchy, making it harder to tell what’s working.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Kigali’s taxi passengers are ready for electric bikes. What’s holding drivers back in Rwanda’s capital",
-          "link": "https://theconversation.com/kigalis-taxi-passengers-are-ready-for-electric-bikes-whats-holding-drivers-back-in-rwandas-capital-292952",
-          "published": "2026-12-02T13:20:07+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Kigali’s passengers are keen on electric motorcycle taxis. But drivers need affordable loans and more places to swap batteries before they can switch.",
-          "image": null,
+          "summary": "Janet Milongo, a senior manager for Energy Transition at Climate Action Network International, a coalition of civil society organizations, spoke to Mo",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094148/DSC08565-1-768x512.jpg",
           "other_news": true
         },
         {

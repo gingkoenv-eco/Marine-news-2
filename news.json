@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:52:29.609999+00:00",
+  "generated_at": "2026-12-04T16:01:49.792927+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -132,6 +132,17 @@
           "type": "news",
           "language": "en",
           "summary": "The reef running along Mexico, Belize, Guatemala and Honduras has fallen back to its lowest recorded health score after the marine heatwaves of 2023 a",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Four shark myths Hollywood keeps swimming back to",
+          "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
+          "published": "2026-12-04T14:45:32+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real s",
           "image": null,
           "other_news": false
         },
@@ -375,17 +386,6 @@
           "other_news": false
         },
         {
-          "title": "Meet the people working to save NI's coastline from climate change",
-          "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T11:26:27+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b035/live/5acdaa70-ef0c-11f1-a094-5fdc692f3e33.jpg",
-          "other_news": false
-        },
-        {
           "title": "Dolphin sightings off west coast of Scotland reach record levels",
           "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T11:56:19+00:00",
@@ -405,6 +405,17 @@
           "language": "en",
           "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a18/live/1fe68580-efbb-11f1-a716-1bf9cf1a0445.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Meet the people working to save NI's coastline from climate change",
+          "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T11:26:27+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b035/live/5acdaa70-ef0c-11f1-a094-5fdc692f3e33.jpg",
           "other_news": false
         },
         {
@@ -670,17 +681,6 @@
           "summary": "Think of a reef, and you probably won’t picture an oyster reef. Yet these clusters of mollusks that grow on rocks, piers, and piles of old oyster shel",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03092053/750x500-restored-oyster-reef-credit-oyster-recovery-partnership.jpg",
           "other_news": false
-        },
-        {
-          "title": "Bajau return to traditional freediving",
-          "link": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
-          "published": "2026-12-02T11:54:16+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The sea is at the heart of life for the Bajau people, who have developed remarkable freediving skills to make a living from the ocean. However a recen",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02115343/Mongabay_Thumbnail_FreeDriving_Featured-338x512.jpg",
-          "other_news": false
         }
       ]
     },
@@ -822,17 +822,6 @@
           "language": "en",
           "summary": "“Back then, they were regular visitors in the sky,” Williams, now a researcher and endangered species conservation coordinator with Nigerian NGO Biota",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03162821/Image_5-768x512.jpeg",
-          "other_news": true
-        },
-        {
-          "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
-          "link": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
-          "published": "2026-12-02T10:15:17+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program t",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02101447/Jamaican_Iguana_Robin_Moore_Rewild_globalwildlife_46957194_2_optimized_4000-768x512.jpg",
           "other_news": true
         }
       ],
@@ -1333,17 +1322,6 @@
           "type": "news",
           "language": "en",
           "summary": "More than 92,000 people have registered to attend the COP31 climate summit in Antalya, Turkey, potentially making it the largest&#8230;\nThe post Analy",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use",
-          "link": "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use",
-          "published": "2026-11-10T01:01:00+00:00",
-          "source": "Carbonbrief",
-          "type": "news",
-          "language": "en",
-          "summary": "Carbon dioxide (CO2) emissions from fossil fuels and cement are projected to fall by around 0.4% in 2026 to 38.2bn&#8230;\nThe post Analysis: Fossil-fu",
           "image": null,
           "other_news": true
         },

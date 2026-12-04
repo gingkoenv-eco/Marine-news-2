@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:01:49.792927+00:00",
+  "generated_at": "2026-12-04T20:49:38.848140+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -99,6 +99,17 @@
           "summary": "L’impact dévastateur des sécheresses et la pression des espèces invasives, mais aussi la pollution des milieux, fragilisent gravement moules, palourde",
           "image": "https://img.lemde.fr/2026/12/03/688/0/8256/4128/644/322/60/0/65a9149_upload-1-ifilmbwrxmsg-afp-20230907-33ug69q-v1-highres-britainenvironmentwildlifebiodiversitymussels.jpg",
           "other_news": false
+        },
+        {
+          "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+          "link": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+          "published": "2026-12-04T16:53:20+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "AUSTRALIA — Roughly 44,000 sable shearwaters breed on Lord Howe Island in Australia’s Tasman Sea, a protected white-sand tropical paradise. The female",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
+          "other_news": false
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -125,6 +136,17 @@
           "other_news": false
         },
         {
+          "title": "Four shark myths Hollywood keeps swimming back to",
+          "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
+          "published": "2026-12-04T14:45:32+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real s",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Mesoamerican Reef loses almost half its living coral in two years",
           "link": "https://oceanographicmagazine.com/news/mesoamerican-reef-loses-almost-half-its-living-coral-in-two-years/",
           "published": "2026-12-03T10:11:45+00:00",
@@ -136,13 +158,13 @@
           "other_news": false
         },
         {
-          "title": "Four shark myths Hollywood keeps swimming back to",
-          "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
-          "published": "2026-12-04T14:45:32+00:00",
-          "source": "The Conversation",
+          "title": "What We Learned About the Ocean in 2026",
+          "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
+          "published": "2026-12-04T18:51:53+00:00",
+          "source": "Ocean Conservancy",
           "type": "news",
           "language": "en",
-          "summary": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real s",
+          "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
           "other_news": false
         },
@@ -155,17 +177,6 @@
           "language": "en",
           "summary": "RIO DE JANEIRO, Brazil — &#8220;It fluked, it fluked!,&#8221; members of the crew shout while researcher Liliane Lodi chases the &#8220;perfect&#8221;",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "El Niño threatens the Galápagos with flooding and coral die-off",
-          "link": "https://news.mongabay.com/short-article/2026/12/el-nino-threatens-the-galapagos-with-flooding-and-coral-die-off/",
-          "published": "2026-12-02T21:48:14+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "This year’s El Niño climate phenomenon has brought damages to the Galápagos archipelago, in Ecuador. Heavy rains on Nov. 21 caused new flooding and si",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02214639/01_Trabajadores-y-maquinaria-pesada-Santa-Cruz-foto-Gobierno-Galapagos-768x512.jpg",
           "other_news": false
         }
       ],
@@ -201,17 +212,6 @@
           "language": "en",
           "summary": "The independent conformity assessment body, LRQA, recently reported that the Antarctic krill fishery meets the sustainability standards established by",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02232910/OceanImageBank_KimNesbitt_29-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "To reduce illegal fishing, get small scale fishers on board (commentary)",
-          "link": "https://news.mongabay.com/2026/12/to-reduce-illegal-fishing-get-small-scale-fishers-on-board-commentary/",
-          "published": "2026-12-02T21:14:42+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The world’s oceans are in trouble, and that’s bad news not just for marine life, but for the billions of people who depend on it. Overfishing is impac",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/11/11175848/Fishing-boats-in-Grenada-by-Hugh-Whyte-Ocean-Image-Bank-768x512.png",
           "other_news": false
         }
       ],
@@ -518,17 +518,6 @@
           "other_news": false
         },
         {
-          "title": "Tester les polluants dans l'eau de votre robinet, c'est possible. Voici comment",
-          "link": "https://reporterre.net/Vous-pouvez-maintenant-tester-les-polluants-dans-l-eau-de-votre-robinet",
-          "published": "2026-11-26T10:32:32+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "L'eau de votre robinet contient-elle du TFA, un polluant éternel omniprésent dans les milieux aquatiques et reconnu comme toxiqu",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/manki-kim-12kb5ynfxso-unsplash_1_-35c9c.jpg?1795689207",
-          "other_news": false
-        },
-        {
           "title": "Maldives lagoon confirmed as the country’s first manta ray nursery",
           "link": "https://oceanographicmagazine.com/news/maldives-lagoon-confirmed-as-the-countrys-first-manta-ray-nursery/",
           "published": "2026-12-04T12:25:00+00:00",
@@ -658,6 +647,17 @@
           "language": "en",
           "summary": "Our ocean is bearing the brunt of the climate crisis, but it is also where communities are adapting, and major opportunities for a clean energy transi",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+          "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+          "published": "2026-12-04T20:12:49+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Alexis Castro says he&#8217;s supposed to be happy about the new exploration prospects in Cobquecura, a 5,500-people coastal municipality in Chile&#82",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190753/01-rare-earth-mining-in-Chile-768x512.jpeg",
           "other_news": false
         },
         {
@@ -1700,6 +1700,28 @@
           "other_news": true
         },
         {
+          "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+          "link": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/",
+          "published": "2026-12-04T19:48:56+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "We know climate change is happening, and that human activity is driving it. Yet, more than a decade after the world committed to limiting global warmi",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24165413/AP26037567996653-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
+          "link": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+          "published": "2026-12-04T16:35:30+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "At sunset in Australia’s western deserts, an orange head pops out of a hole in the red sand. Below it, a tunnel runs about a meter down, some 3 feet,",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
+          "other_news": true
+        },
+        {
           "title": "In search of Iran’s elusive cheetah, author Ric Edelman explores the human side of conservation",
           "link": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation/",
           "published": "2026-12-04T14:47:16+00:00",
@@ -1785,17 +1807,6 @@
           "language": "en",
           "summary": "Janet Milongo, a senior manager for Energy Transition at Climate Action Network International, a coalition of civil society organizations, spoke to Mo",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094148/DSC08565-1-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Rising cyanobacteria blooms in northern lakes spur research by Indigenous communities, researchers",
-          "link": "https://news.mongabay.com/2026/12/rising-cyanobacteria-blooms-in-northern-lakes-spur-research-by-indigenous-communities-researchers/",
-          "published": "2026-12-02T17:04:16+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In July 2023, Jeffrey Cederwall, then a researcher with the Government of the Northwest Territories’ (GNWT) Department of Environment and Climate Chan",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02144927/York-University-research-assistant-768x512.jpg",
           "other_news": true
         }
       ]

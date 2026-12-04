@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:01:52.974845+00:00",
+  "generated_at": "2026-12-04T14:52:29.609999+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -114,6 +114,17 @@
           "other_news": false
         },
         {
+          "title": "Dolphin sightings hit record levels off west coast of Scotland",
+          "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T11:36:23+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba29/live/315c4880-efd5-11f1-a094-5fdc692f3e33.jpg",
+          "other_news": false
+        },
+        {
           "title": "Mesoamerican Reef loses almost half its living coral in two years",
           "link": "https://oceanographicmagazine.com/news/mesoamerican-reef-loses-almost-half-its-living-coral-in-two-years/",
           "published": "2026-12-03T10:11:45+00:00",
@@ -145,17 +156,6 @@
           "summary": "This year’s El Niño climate phenomenon has brought damages to the Galápagos archipelago, in Ecuador. Heavy rains on Nov. 21 caused new flooding and si",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02214639/01_Trabajadores-y-maquinaria-pesada-Santa-Cruz-foto-Gobierno-Galapagos-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Finding sharks unknown to science but familiar to fishers",
-          "link": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
-          "published": "2026-12-02T08:24:38+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11090839/1-Ebert-2017_Shark-Week-with-Frilled-Shark-768x512.jpg",
-          "other_news": false
         }
       ],
       "Sustainable Fisheries": [
@@ -168,17 +168,6 @@
           "language": "en",
           "summary": "Scientists and fishers study how these ‘reefs’ and the creatures living on them are transforming the ocean floor – and what it means for the fishing i",
           "image": "https://i.guim.co.uk/img/media/357c057ffd037975abe9fde2c30429a651d61667/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=a30e8f3fe5f441093f0f3cdfd6d9b71e",
-          "other_news": false
-        },
-        {
-          "title": "One in ten Caribbean manta rays bear human-caused injuries",
-          "link": "https://oceanographicmagazine.com/news/one-in-ten-caribbean-manta-rays-bear-human-caused-injuries/",
-          "published": "2026-11-30T10:44:06+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A 12-year photo study off Mexico's Yucatán Peninsula found one in ten manta rays bear human-caused injuries, mostly from fishing gear, suggesting mari",
-          "image": null,
           "other_news": false
         },
         {
@@ -248,19 +237,6 @@
           "type": "news",
           "language": "en",
           "summary": "Antarctic sea ice fell to record daily lows in October 2026, beating 2023's extremes, as scientists warn shrinking ice seasons signal a regime shift t",
-          "image": null,
-          "other_news": false
-        }
-      ],
-      "Species Migration & Habitat Change": [
-        {
-          "title": "Canadian snowbirds are rethinking their longstanding winter migration to the U.S.",
-          "link": "https://theconversation.com/canadian-snowbirds-are-rethinking-their-longstanding-winter-migration-to-the-u-s-296816",
-          "published": "2026-12-03T12:17:09+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Political tensions, border restrictions and rising costs are testing retirees’ attachments to the American communities they have called home for decad",
           "image": null,
           "other_news": false
         }
@@ -410,6 +386,28 @@
           "other_news": false
         },
         {
+          "title": "Dolphin sightings off west coast of Scotland reach record levels",
+          "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T11:56:19+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4985/live/4cab60f0-ef2e-11f1-be88-69bb4f9f977b.jpg",
+          "other_news": false
+        },
+        {
+          "title": "National Trust buys block of land on Jurassic Coast",
+          "link": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T09:58:48+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a18/live/1fe68580-efbb-11f1-a716-1bf9cf1a0445.jpg",
+          "other_news": false
+        },
+        {
           "title": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up?",
           "link": "https://theconversation.com/oceans-and-forests-have-absorbed-roughly-half-our-carbon-emissions-for-decades-slowing-climate-change-but-can-they-keep-it-up-296498",
           "published": "2026-11-13T17:43:23+00:00",
@@ -520,6 +518,28 @@
           "other_news": false
         },
         {
+          "title": "Maldives lagoon confirmed as the country’s first manta ray nursery",
+          "link": "https://oceanographicmagazine.com/news/maldives-lagoon-confirmed-as-the-countrys-first-manta-ray-nursery/",
+          "published": "2026-12-04T12:25:00+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A four-year study shows that young reef manta rays use, stay in and return to Maamunagau Lagoon in Raa Atoll, giving the Maldives its first scientific",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "November becomes first month on record above 2°C as El Niño heats the Pacific",
+          "link": "https://oceanographicmagazine.com/news/november-becomes-first-month-on-record-above-2c-as-el-nino-heats-the-pacific/",
+          "published": "2026-12-04T09:00:01+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Preliminary data show the world was 2.05°C warmer than pre-industrial times last month, with record ocean heat in the tropical Pacific adding to decad",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "US court rules Marianas deep-sea mining lease approval broke the law",
           "link": "https://oceanographicmagazine.com/news/us-court-rules-marianas-deep-sea-mining-lease-approval-broke-the-law/",
           "published": "2026-12-01T11:29:46+00:00",
@@ -531,20 +551,31 @@
           "other_news": false
         },
         {
-          "title": "Ocean education opens to UK schools after reaching 1,000 pupils",
+          "title": "Ocean education opens to UK schools reaching more than 2,500 pupils",
           "link": "https://oceanographicmagazine.com/news/ocean-education-opens-to-uk-schools-after-reaching-1000-pupils/",
           "published": "2026-11-30T15:00:26+00:00",
           "source": "Oceanographic",
           "type": "news",
           "language": "en",
-          "summary": "Blue Marine Foundation has opened its free Ocean Education Hub to UK schools after a pilot reached over 1,000 pupils, and is urging 20,000 schools in",
+          "summary": "Blue Marine Foundation has opened its free Ocean Education Hub to UK schools after a pilot reached 2,513 young people, and is urging 20,000 schools in",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "A Fos-sur-Mer, un terminal méthanier à l’heure de la crise énergétique",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/04/a-fos-sur-mer-un-terminal-methanier-a-l-heure-de-la-crise-energetique_6818199_3234.html",
+          "published": "2026-12-04T09:00:02+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le site de Fos-Cavaou, dans les Bouches-du-Rhône, est l’une des principales portes d’entrée en France du gaz naturel liquéfié. Cruciale pour les appro",
+          "image": "https://img.lemde.fr/2026/12/03/637/0/5873/2936/644/322/60/0/c439869_upload-1-vl0cszhr1qfh-maxnewsspecialtwo052665.jpg",
           "other_news": false
         },
         {
           "title": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
           "link": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-          "published": "2026-12-04T06:00:35+01:00",
+          "published": "2026-12-04T06:00:27+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -564,13 +595,13 @@
           "other_news": false
         },
         {
-          "title": "«L’élevage ne résout pas les problèmes de surpêche, il les aggrave» : peut-on manger du poisson sans vider les océans ?",
-          "link": "https://vert.eco/label-vert/lelevage-ne-resout-pas-les-problemes-de-surpeche-il-les-aggrave-peut-on-manger-du-poisson-sans-vider-les-oceans/",
-          "published": "2026-11-29T06:00:00+00:00",
+          "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
+          "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
+          "published": "2026-12-04T10:15:52+00:00",
           "source": "Vert Eco Articles",
           "type": "news",
           "language": "fr",
-          "summary": "Alors que 35% des poissons sont victimes de surpêche dans le monde, peut-on en manger sans détruire les écosystèmes marins ? Pour le savoir, Vert s’es",
+          "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit",
           "image": null,
           "other_news": false
         },
@@ -783,6 +814,17 @@
           "other_news": true
         },
         {
+          "title": "Amid rapid decline, West Africa’s vultures deserve protection",
+          "link": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/",
+          "published": "2026-12-04T06:41:46+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "“Back then, they were regular visitors in the sky,” Williams, now a researcher and endangered species conservation coordinator with Nigerian NGO Biota",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03162821/Image_5-768x512.jpeg",
+          "other_news": true
+        },
+        {
           "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
           "link": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
           "published": "2026-12-02T10:15:17+00:00",
@@ -791,6 +833,19 @@
           "language": "en",
           "summary": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program t",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02101447/Jamaican_Iguana_Robin_Moore_Rewild_globalwildlife_46957194_2_optimized_4000-768x512.jpg",
+          "other_news": true
+        }
+      ],
+      "Polar & Reef Ecosystems & Resilience": [
+        {
+          "title": "Nuisance Bear: a polar bear film that is really about people",
+          "link": "https://theconversation.com/nuisance-bear-a-polar-bear-film-that-is-really-about-people-298211",
+          "published": "2026-12-04T11:06:07+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "By foregrounding the voices of the Inuit, Nuisance Bear provides a thoughtful and affecting portrait of the changing nature of human and polar bear re",
+          "image": null,
           "other_news": true
         }
       ],
@@ -849,9 +904,31 @@
           "summary": "I have followed the talks for years as a policy expert and former climate envoy for Germany, and I’m seeing growing concern about the rising costs and",
           "image": null,
           "other_news": true
+        },
+        {
+          "title": "Nvidia’s leadership turmoil reveals the urgent need for better big tech governance",
+          "link": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
+          "published": "2026-12-04T14:28:39+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The AI economy is too important to be run as a collection of fiefdoms.",
+          "image": null,
+          "other_news": true
         }
       ],
       "Other Marine News": [
+        {
+          "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+          "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T06:28:28+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
+          "other_news": true
+        },
         {
           "title": "Carney abandons 2030 climate target as his major projects bill advances",
           "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
@@ -861,28 +938,6 @@
           "language": "en",
           "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key H",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-          "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:41:31+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Record-breaking El Niño pushes global temperatures to new heights",
-          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T09:49:12+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
           "other_news": true
         },
         {
@@ -897,14 +952,14 @@
           "other_news": true
         },
         {
-          "title": "Public inquiry call after toxic waste documentary",
-          "link": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T20:27:07+00:00",
+          "title": "Record-breaking El Niño pushes global temperatures to new heights",
+          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T09:49:12+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aa9/live/88da9410-ee70-11f1-99a1-253766e7ad8b.jpg",
+          "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
           "other_news": true
         },
         {
@@ -1029,6 +1084,17 @@
           "other_news": true
         },
         {
+          "title": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
+          "link": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444",
+          "published": "2026-12-04T13:18:34+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Hidden among the needles and branches of a Christmas tree, can be  a miniature ecosystem of insects, spiders and other tiny creatures.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Wildfires as big as 230 football pitches? How confusing analogies can harm climate reporting",
           "link": "https://theconversation.com/wildfires-as-big-as-230-football-pitches-how-confusing-analogies-can-harm-climate-reporting-296619",
           "published": "2026-12-02T11:02:46+00:00",
@@ -1135,28 +1201,6 @@
           "type": "news",
           "language": "en",
           "summary": "Ozempic, Wegovy and other drugs could have a significant effect on the environment. But medicine shouldn’t let an unhealthy and unsustainable food sys",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Cop31: the world is heading for climate ‘overshoot’ – the UN summit must start planning for what comes next",
-          "link": "https://theconversation.com/cop31-the-world-is-heading-for-climate-overshoot-the-un-summit-must-start-planning-for-what-comes-next-296769",
-          "published": "2026-11-19T12:21:46+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Small island states are pushing for urgent discussions about removing carbon dioxide and deliberately cooling the planet.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Electric cooking could be as important as EVs in the global energy transition",
-          "link": "https://theconversation.com/electric-cooking-could-be-as-important-as-evs-in-the-global-energy-transition-296839",
-          "published": "2026-11-18T16:41:45+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "The electrification revolution will not be complete if it only changes how we travel, heat our buildings and manufacture goods. It must also change ho",
           "image": null,
           "other_news": true
         },
@@ -1300,6 +1344,17 @@
           "type": "news",
           "language": "en",
           "summary": "Carbon dioxide (CO2) emissions from fossil fuels and cement are projected to fall by around 0.4% in 2026 to 38.2bn&#8230;\nThe post Analysis: Fossil-fu",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "IPCC agrees 2027 budget but leaves key meetings hostage to report timeline row",
+          "link": "https://www.climatechangenews.com/2026/12/04/ipcc-agrees-2027-budget-but-leaves-key-meetings-hostage-to-report-timeline-row/",
+          "published": "2026-12-04T14:03:15+00:00",
+          "source": "Climate change news",
+          "type": "news",
+          "language": "en",
+          "summary": "After tense online talks, governments keep the UN climate science panel running but put off funding key meetings until they agree whether reports land",
           "image": null,
           "other_news": true
         },
@@ -1480,17 +1535,6 @@
           "other_news": true
         },
         {
-          "title": "COP31 Bulletin Day 6: Climate marchers call for justice as talks make limited progress",
-          "link": "https://www.climatechangenews.com/2026/11/14/cop31-bulletin-day-6-limited-progress-as-ministers-arrive-in-antalya/",
-          "published": "2026-11-14T11:21:49+00:00",
-          "source": "Climate change news",
-          "type": "news",
-          "language": "en",
-          "summary": "After campaigners took to the streets, red lines are set to emerge at the summit as Australia and Türkiye preside over a stocktaking plenary on Saturd",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
           "link": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
           "published": "2026-12-02T16:51:25+00:00",
@@ -1568,9 +1612,31 @@
           "other_news": true
         },
         {
-          "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+          "title": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
+          "published": "2026-12-04T15:07:09+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Depuis l’an dernier, le dossier se trouve dans l’impasse diplomatique. Le président du Comité de la protection du milieu marin de l’Organisation marit",
+          "image": "https://img.lemde.fr/2026/12/04/175/0/3000/1500/644/322/60/0/3bc5b6a_ftp-1-zq04suxmuohd-2026-12-04t120139z-1327223357-rc2ofnaudqim-rtrmadp-3-imo-environment-fuel-emissions.JPG",
+          "other_news": true
+        },
+        {
+          "title": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
+          "published": "2026-12-04T08:00:07+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a s",
+          "image": "https://img.lemde.fr/2026/12/02/250/0/3000/1500/644/322/60/0/c060263_upload-1-tvnvzbpfd5xe-papier-10.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
           "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
-          "published": "2026-12-04T06:00:42+01:00",
+          "published": "2026-12-04T06:00:39+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1579,7 +1645,7 @@
           "other_news": true
         },
         {
-          "title": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
+          "title": "Congés climat, train, menstruel... Cinq idées dans l’air de nouveaux droits pour les salariés",
           "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
           "published": "2026-12-03T17:00:07+01:00",
           "source": "Le Monde Planète",
@@ -1598,17 +1664,6 @@
           "language": "fr",
           "summary": "« Black-out : la face cachée des data centers » (3/5). Qui possède les centres de données ? Quels sont leurs impacts sur l’environnement ? Voici ce qu",
           "image": "https://img.lemde.fr/2026/12/02/250/0/3000/1500/644/322/60/0/32cd9b2_upload-1-f9d3bshhfqzo-papier-28.jpg",
-          "other_news": true
-        },
-        {
-          "title": "L’électrification rapide et massive est « la bonne trajectoire » pour décarboner la France, selon RTE",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/02/pour-rte-l-electrification-rapide-et-massive-est-la-bonne-trajectoire-pour-decarboner-la-france_6817589_3244.html",
-          "published": "2026-12-02T18:16:17+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le gestionnaire du réseau national de transport d’électricité a mis à jour ses travaux prospectifs, baptisés « Futurs énergétiques 2050 », qui devraie",
-          "image": "https://img.lemde.fr/2026/12/02/477/0/5767/2883/644/322/60/0/c352aeb_upload-1-zbgx69kjnk4q-afp-20261007-d2hy2v9-v1-highres-franceenergyenvironmenthydroelectric.jpg",
           "other_news": true
         },
         {
@@ -1664,6 +1719,28 @@
           "language": "en",
           "summary": "A powerful El Niño will be a major influence on NZ’s summer weather. But other climatic forces, along with background warming, will also determine wha",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "In search of Iran’s elusive cheetah, author Ric Edelman explores the human side of conservation",
+          "link": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation/",
+          "published": "2026-12-04T14:47:16+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Across three trips to Iran, the big cat that conservationist and author Ric Edelman was tracking remained elusive. The Asiatic cheetah (Acinonyx jubat",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094703/e.-AP62547418622-cheetah-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "New legal model aims to get the crime of ecocide on the statute books in Latin America",
+          "link": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/",
+          "published": "2026-12-04T10:00:15+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "A coalition of lawyers, academics and environmental groups launched (Oct. 1) a new Model Ecocide Law for Latin America that they hope will help to hal",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/07103744/amazon-forest-fire-burning-768x512.jpg",
           "other_news": true
         },
         {

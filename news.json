@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:54:33.898717+00:00",
+  "generated_at": "2026-12-04T06:01:52.974845+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -156,17 +156,6 @@
           "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11090839/1-Ebert-2017_Shark-Week-with-Frilled-Shark-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "From whale deaths to national security, misinformation buffets offshore wind development",
-          "link": "https://news.mongabay.com/2026/12/from-whale-deaths-to-national-security-misinformation-buffets-offshore-wind-development/",
-          "published": "2026-12-01T16:19:20+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Recent efforts to ramp up offshore wind as a clean energy source have faced growing opposition, driven largely by the spread of misinformation, analys",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30105348/Image_1-offshore-wind-energy-768x512.jpg",
-          "other_news": false
         }
       ],
       "Sustainable Fisheries": [
@@ -210,7 +199,7 @@
           "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "The Marine Stewardship Council (MSC) renewed its certification of the Antarctic krill fishery, despite objections from conservation groups that say th",
+          "summary": "The independent conformity assessment body, LRQA, recently reported that the Antarctic krill fishery meets the sustainability standards established by",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02232910/OceanImageBank_KimNesbitt_29-768x512.jpg",
           "other_news": false
         },
@@ -223,19 +212,6 @@
           "language": "en",
           "summary": "The world’s oceans are in trouble, and that’s bad news not just for marine life, but for the billions of people who depend on it. Overfishing is impac",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/11/11175848/Fishing-boats-in-Grenada-by-Hugh-Whyte-Ocean-Image-Bank-768x512.png",
-          "other_news": false
-        }
-      ],
-      "Nature-Based Solutions & Restoration": [
-        {
-          "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
-          "link": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
-          "published": "2026-12-01T17:42:45+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days whe",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01114640/smoked-fish-cameroon-768x512.jpg",
           "other_news": false
         }
       ],
@@ -544,17 +520,6 @@
           "other_news": false
         },
         {
-          "title": "Des oiseaux équipés de capteurs pour débusquer les navires de pêche",
-          "link": "https://reporterre.net/Des-oiseaux-equipes-de-capteurs-pour-debusquer-les-navires-de-peche",
-          "published": "2026-11-25T19:00:00+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Certains navires de pêche contournent la législation en disparaissant des radars : ils débranchent leur système d'identification",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/morus-bassanus_northern_gannet_1_-e4c21.jpg?1795633201",
-          "other_news": false
-        },
-        {
           "title": "US court rules Marianas deep-sea mining lease approval broke the law",
           "link": "https://oceanographicmagazine.com/news/us-court-rules-marianas-deep-sea-mining-lease-approval-broke-the-law/",
           "published": "2026-12-01T11:29:46+00:00",
@@ -577,14 +542,25 @@
           "other_news": false
         },
         {
-          "title": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
-          "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
-          "published": "2026-12-02T15:08:01+01:00",
+          "title": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
+          "published": "2026-12-04T06:00:35+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Mais « il faudra que le Conseil constitutionnel accepte aussi que c’est la volonté du peuple qui doit être respectée, et pas son avis personnel [conce",
-          "image": "https://img.lemde.fr/2026/12/02/429/0/5528/2764/644/322/60/0/19d1aac_ftp-1-eywykr7e2lrm-afp-d9988ta.jpg",
+          "summary": "L’archipel écossais comptait sur le Brexit pour reprendre le contrôle de ses eaux. Mais dix ans plus tard, les pêcheurs shetlandais se disent envahis",
+          "image": "https://img.lemde.fr/2026/11/20/664/0/5479/2739/644/322/60/0/0910bf7_upload-1-vtdlizrqd2hd-le-monde-shetland-fishermen-26.JPG",
+          "other_news": false
+        },
+        {
+          "title": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
+          "link": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
+          "published": "2026-12-04T06:00:20+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Une étude révèle comment le recul de la glace de mer de Barents à la fin de l’hiver est associé à une hausse très nette des récoltes de blé en Europe",
+          "image": "https://img.lemde.fr/2026/12/03/500/0/6000/3000/644/322/60/0/584455b_upload-1-utkuz36r36ca-ap26215587300670.jpg",
           "other_news": false
         },
         {
@@ -599,13 +575,24 @@
           "other_news": false
         },
         {
-          "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where they will be",
-          "link": "https://theconversation.com/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be-295457",
-          "published": "2026-12-02T18:54:55+00:00",
+          "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+          "link": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
+          "published": "2026-12-03T23:24:34+00:00",
           "source": "The Conversation",
           "type": "news",
           "language": "en",
-          "summary": "For the first time this summer, Australian beachgoers will be able to see where stinging bluebottles are likely to show up.",
+          "summary": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Prehistoric seafarers carried live wallabies to a remote Indonesian island 42,000 years ago",
+          "link": "https://theconversation.com/prehistoric-seafarers-carried-live-wallabies-to-a-remote-indonesian-island-42-000-years-ago-294466",
+          "published": "2026-12-03T19:39:38+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "But why would you carry a wallaby across the sea?",
           "image": null,
           "other_news": false
         },
@@ -628,17 +615,6 @@
           "type": "news",
           "language": "en",
           "summary": "Our ocean is bearing the brunt of the climate crisis, but it is also where communities are adapting, and major opportunities for a clean energy transi",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Climate change, El Niño and a Warming Ocean",
-          "link": "https://oceanconservancy.org/blog/2026/11/03/climate-change-el-nino-warming-ocean/",
-          "published": "2026-11-03T20:56:20+00:00",
-          "source": "Ocean Conservancy",
-          "type": "news",
-          "language": "en",
-          "summary": "What is El Niño and why is this year’s different? A strengthening El Niño layered on top of decades of human-caused climate change is pushing ocean te",
           "image": null,
           "other_news": false
         },
@@ -719,7 +695,7 @@
         {
           "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
           "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T11:53:08+00:00",
+          "published": "2026-12-03T17:14:10+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
@@ -816,17 +792,6 @@
           "summary": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program t",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02101447/Jamaican_Iguana_Robin_Moore_Rewild_globalwildlife_46957194_2_optimized_4000-768x512.jpg",
           "other_news": true
-        },
-        {
-          "title": "Nepal seeks better lives for captive elephants and tigers through new partnerships",
-          "link": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
-          "published": "2026-12-01T13:46:37+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "KATHMANDU — In southern Nepal&#8217;s key tiger habitats, conservation officials rely on working elephants for a range of functions, including capturi",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01133912/tiger-nepal-zoo-768x512.jpg",
-          "other_news": true
         }
       ],
       "Marine Protected Areas & Policy": [
@@ -884,20 +849,31 @@
           "summary": "I have followed the talks for years as a policy expert and former climate envoy for Germany, and I’m seeing growing concern about the rising costs and",
           "image": null,
           "other_news": true
-        },
-        {
-          "title": "Canada is falling behind in its relationship with nature",
-          "link": "https://theconversation.com/canada-is-falling-behind-in-its-relationship-with-nature-297495",
-          "published": "2026-12-02T15:51:47+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "A new global index shows that good relationships with nature are policy choices — and they don’t have to come at the cost of development.",
-          "image": null,
-          "other_news": true
         }
       ],
       "Other Marine News": [
+        {
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T01:41:18+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key H",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+          "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:41:31+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
+          "other_news": true
+        },
         {
           "title": "Record-breaking El Niño pushes global temperatures to new heights",
           "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
@@ -910,6 +886,17 @@
           "other_news": true
         },
         {
+          "title": "How is El Niño impacting global weather?",
+          "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T18:02:08+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg",
+          "other_news": true
+        },
+        {
           "title": "Public inquiry call after toxic waste documentary",
           "link": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-02T20:27:07+00:00",
@@ -918,17 +905,6 @@
           "language": "en",
           "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aa9/live/88da9410-ee70-11f1-99a1-253766e7ad8b.jpg",
-          "other_news": true
-        },
-        {
-          "title": "England's waste mountains are growing. Why are they so hard to stop?",
-          "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T01:19:35+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1549/live/94577880-eccc-11f1-99b6-a35a62fa4264.jpg",
           "other_news": true
         },
         {
@@ -1049,17 +1025,6 @@
           "type": "news",
           "language": "fr",
           "summary": "À la fois victime du changement climatique et facteur d’impact ou solution, le pastoralisme échappe aux définitions simplistes.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "COP31 : la Bourse ne récompense plus la découverte de réserves d’hydrocarbures en cas d’exposition aux risques réglementaires environnementaux",
-          "link": "https://theconversation.com/cop31-la-bourse-ne-recompense-plus-la-decouverte-de-reserves-dhydrocarbures-en-cas-dexposition-aux-risques-reglementaires-environnementaux-285014",
-          "published": "2026-11-15T07:26:24+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une étude, portant sur 16&nbsp;majors pétrolières, souligne que leurs réserves pèsent sur leurs performances boursières lorsque la réglementation envi",
           "image": null,
           "other_news": true
         },
@@ -1339,6 +1304,17 @@
           "other_news": true
         },
         {
+          "title": "UN climate chief seeks bigger role in steering COP presidencies after Antalya disarray",
+          "link": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/",
+          "published": "2026-12-03T16:37:35+00:00",
+          "source": "Climate change news",
+          "type": "news",
+          "language": "en",
+          "summary": "Simon Stiell wants UN climate officials' advice to shape COP hosts' negotiating strategies, as calls grow louder to overhaul how the annual summits ar",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "What’s on the climate calendar for December 2026?",
           "link": "https://www.climatechangenews.com/2026/12/03/whats-on-the-climate-calendar-for-december-2026/",
           "published": "2026-12-03T12:12:45+00:00",
@@ -1515,17 +1491,6 @@
           "other_news": true
         },
         {
-          "title": "Nepal’s climate suffering should pave the way for a safe and fair future",
-          "link": "https://www.climatechangenews.com/2026/11/13/nepals-climate-suffering-must-pave-the-way-for-a-safe-and-fair-future/",
-          "published": "2026-11-13T12:33:06+00:00",
-          "source": "Climate change news",
-          "type": "news",
-          "language": "en",
-          "summary": "Young people in Nepal are seeking international solidarity from COP31 to help our nation tackle the worsening climate disasters knocking at all of our",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
           "link": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
           "published": "2026-12-02T16:51:25+00:00",
@@ -1603,6 +1568,28 @@
           "other_news": true
         },
         {
+          "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
+          "published": "2026-12-04T06:00:42+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "« Les idées claires pour 2027 ». Faut-il relancer le nucléaire, investir dans la géothermie ou développer les énergies renouvelables ? Voici les princ",
+          "image": "https://img.lemde.fr/2026/12/02/160/0/1920/960/644/322/60/0/5522e2f_upload-1-5qqtld0vrki7-idees-claires-2027-energies.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
+          "published": "2026-12-03T17:00:07+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
+          "image": "https://img.lemde.fr/2026/12/02/125/0/1500/750/644/322/60/0/2b992db_upload-1-vvik5rwvpllb-5-idees-de-conge-s.jpg",
+          "other_news": true
+        },
+        {
           "title": "Data centers : sept questions sur ces infrastructures qui se multiplient en France",
           "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/data-centers-sept-questions-sur-ces-infrastructures-qui-se-multiplient-en-france_6817820_4355771.html",
           "published": "2026-12-03T07:13:23+01:00",
@@ -1625,25 +1612,14 @@
           "other_news": true
         },
         {
-          "title": "JO d’hiver 2030 : une piste de ski des Hautes-Alpes retirée de la carte pour des raisons environnementales",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/02/jo-d-hiver-2030-une-piste-de-ski-des-hautes-alpes-retiree-de-la-carte-pour-des-raisons-environnementales_6817581_3244.html",
-          "published": "2026-12-02T17:35:58+01:00",
-          "source": "Le Monde Planète",
+          "title": "Exploiter des forêts sans les raser, tout en préservant la biodiversité : dans l’Aisne, ils ont fait ce pari",
+          "link": "https://vert.eco/biodiversite/jai-vu-les-degats-que-les-coupes-rases-peuvent-provoquer-dans-laisne-le-pari-des-forets-irregulieres/",
+          "published": "2026-12-03T10:36:16+00:00",
+          "source": "Vert Eco Articles",
           "type": "news",
           "language": "fr",
-          "summary": "La suppression de La Salle-les-Alpes de la carte des JO Alpes 2030 sera annoncée vendredi par la commission environnement du Comité d’organisation des",
-          "image": "https://img.lemde.fr/2026/12/02/684/0/8192/4096/644/322/60/0/7b219a1_upload-1-vbbl3mo5wtgk-maxnewsworldsix202629.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Les scénarios de RTE prévoient un boom de la consommation d’électricité en France et confortent la relance du nucléaire",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
-          "published": "2026-12-02T11:00:10+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050, dont trois impliquent d’ambitie",
-          "image": "https://img.lemde.fr/2026/12/02/96/0/5023/2511/644/322/60/0/e6c1bbc_upload-1-x7nxvfdp019x-afp-20260914-c89n9nq-v1-highres-franceenergynuclear.jpg",
+          "summary": "Partout en France, de plus en plus de forestier·es se lancent dans la sylviculture mélangée à couvert continu (SMCC). Le principe : diversifier les âg",
+          "image": null,
           "other_news": true
         },
         {
@@ -1680,47 +1656,69 @@
           "other_news": true
         },
         {
-          "title": "La religieuse, le gland et l’oiseau : en Ardèche, l’abbaye qui plantait des arbres face au changement climatique",
-          "link": "https://vert.eco/biodiversite/la-religieuse-le-gland-et-loiseau-en-ardeche-labbaye-qui-plantait-des-arbres-face-au-changement-climatique/",
-          "published": "2026-11-28T06:00:00+00:00",
-          "source": "Vert Eco Articles",
+          "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
+          "link": "https://theconversation.com/the-science-of-summer-el-nino-isnt-the-only-ingredient-in-nzs-climate-mix-this-season-298003",
+          "published": "2026-12-03T16:51:28+00:00",
+          "source": "The Conversation",
           "type": "news",
-          "language": "fr",
-          "summary": "Sur les contreforts des Cévennes, l’abbaye Notre-Dame-des-Neiges adapte ses forêts face au réchauffement climatique. Avec des associations, les sœurs",
+          "language": "en",
+          "summary": "A powerful El Niño will be a major influence on NZ’s summer weather. But other climatic forces, along with background warming, will also determine wha",
           "image": null,
           "other_news": true
         },
         {
-          "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
-          "link": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
-          "published": "2026-12-03T02:47:59+00:00",
-          "source": "The Conversation",
+          "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
+          "link": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
+          "published": "2026-12-04T05:04:24+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "New research shows how climate change is making already poor conditions worse for the factory workers who make our clothes.",
-          "image": null,
+          "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenge",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/08102947/Kooshki_the_Cheetah_in_Miandasht_Wildlife_Refuge_27.tiff-enhance-4x-768x512.jpg",
           "other_news": true
         },
         {
-          "title": "Can Australia’s summer music festivals weather the rising cost of climate risk?",
-          "link": "https://theconversation.com/can-australias-summer-music-festivals-weather-the-rising-cost-of-climate-risk-297297",
-          "published": "2026-12-02T18:54:00+00:00",
-          "source": "The Conversation",
+          "title": "Trump signs controversial BAAJA legislation to speed up energy permitting",
+          "link": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting/",
+          "published": "2026-12-03T23:19:27+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "For organisers and festival-goers, the bills don’t stop when the music does. But there are limits to what insurance can protect against.",
-          "image": null,
+          "summary": "On Dec. 3, U.S. President Donald Trump signed into law the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation will speed up the p",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03231732/AP26337708848531-768x512.jpg",
           "other_news": true
         },
         {
-          "title": "Does the climate crisis threaten cricket’s future? It might depend on what level you play at",
-          "link": "https://theconversation.com/does-the-climate-crisis-threaten-crickets-future-it-might-depend-on-what-level-you-play-at-291768",
-          "published": "2026-12-02T18:53:46+00:00",
-          "source": "The Conversation",
+          "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
+          "link": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
+          "published": "2026-12-03T22:58:33+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Australia has always been a hostile place to play cricket. It’s only going to get worse during this El Niño summer.",
-          "image": null,
+          "summary": "TORONTO (AP) — Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlin",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03225628/AP26337582927551-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Should sacred forests count toward 30×30 global conservation goals?: Study",
+          "link": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
+          "published": "2026-12-03T22:51:23+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survi",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03091108/AP24016642231613-sacred-forest-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
+          "link": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/",
+          "published": "2026-12-03T21:04:15+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "When Vincent van der Merwe passed away at age 42 in March 2025, I lost a colleague whose vision had changed my professional life. I had joined him bec",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03202829/Balekas-five-cubs_Eswatini_Royal-Jozini-Reserve_Braden-Colling-768x512.png",
           "other_news": true
         },
         {
@@ -1743,17 +1741,6 @@
           "language": "en",
           "summary": "In July 2023, Jeffrey Cederwall, then a researcher with the Government of the Northwest Territories’ (GNWT) Department of Environment and Climate Chan",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02144927/York-University-research-assistant-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "New grant backs local management of six key Southern African conservation areas",
-          "link": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
-          "published": "2026-12-01T10:21:57+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The Peace Parks Foundation, a nonprofit working to protect conservation landscapes across Southern Africa, has secured a $29.2 million grant to streng",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01101756/04_Field-operations-in-Zinave-National-Park-Landscape_GLTFCA-%C2%A9Peace-Parks-Foundation-1-768x512.jpg",
           "other_news": true
         }
       ]

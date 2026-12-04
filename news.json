@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:49:38.848140+00:00",
+  "generated_at": "2026-12-04T21:30:03.316677+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -624,6 +624,17 @@
           "type": "news",
           "language": "en",
           "summary": "But why would you carry a wallaby across the sea?",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Celebrating Pantone’s 2027 Color of the Year: Aqua Splash",
+          "link": "https://oceanconservancy.org/blog/2026/12/04/pantone-2027-aqua-splash/",
+          "published": "2026-12-04T21:06:42+00:00",
+          "source": "Ocean Conservancy",
+          "type": "news",
+          "language": "en",
+          "summary": "If you’re looking for a sign to protect our ocean in 2027 … this is it! Aqua Splash, Pantone’s 2027 Color of the Year, is more than just an incredible",
           "image": null,
           "other_news": false
         },
@@ -1697,6 +1708,17 @@
           "language": "en",
           "summary": "A powerful El Niño will be a major influence on NZ’s summer weather. But other climatic forces, along with background warming, will also determine wha",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+          "link": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+          "published": "2026-12-04T20:51:28+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "BENGALURU, India (AP) — Interest in renewable energy is booming, despite failures at recent U.N. climate talks to encourage electrification and prompt",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04204829/AP26336510367724-768x512.jpg",
           "other_news": true
         },
         {

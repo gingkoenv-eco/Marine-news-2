@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:02:15.694516+00:00",
+  "generated_at": "2026-12-05T15:38:54.722531+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -76,7 +76,7 @@
         {
           "title": "La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html",
-          "published": "2026-12-05T06:00:48+01:00",
+          "published": "2026-12-05T06:00:32+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -485,6 +485,17 @@
           "other_news": false
         },
         {
+          "title": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
+          "link": "https://reporterre.net/Star-des-plateaux-de-fruits-de-mer-le-bulot-s-effondre-en-France",
+          "published": "2026-12-05T06:10:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Alors que sa pêche fut longtemps abondante dans la Manche, le bulot se raréfie sous l'effet du réchauffement climatique. À Granv",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/img_0220_1_-2526a.jpg?1796451001",
+          "other_news": false
+        },
+        {
           "title": "Les députés adoptent un test sur les embryons afin d'éviter les arrêts de grossesse",
           "link": "https://reporterre.net/Les-deputes-adoptent-un-test-sur-les-embryons-afin-d-eviter-les-arrets-de-grossesse",
           "published": "2026-12-03T10:16:21+00:00",
@@ -746,6 +757,17 @@
           "other_news": true
         },
         {
+          "title": "Malgré six millions de morts par an, les campagnes de prévention contre la pollution de l’air se heurtent à la réaction humaine du déni",
+          "link": "https://theconversation.com/malgre-six-millions-de-morts-par-an-les-campagnes-de-prevention-contre-la-pollution-de-lair-se-heurtent-a-la-reaction-humaine-du-deni-293604",
+          "published": "2026-12-05T08:40:43+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Une étude menée en Inde souligne que le renforcement du pouvoir d’agir améliore la mémorisation des informations concernant la pollution de l’air.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Réguler les pollutions de l’eau : pourquoi est-ce si complexe de fixer un seuil à ne pas dépasser pour les PFAS ?",
           "link": "https://theconversation.com/reguler-les-pollutions-de-leau-pourquoi-est-ce-si-complexe-de-fixer-un-seuil-a-ne-pas-depasser-pour-les-pfas-294703",
           "published": "2026-12-01T14:49:38+00:00",
@@ -941,17 +963,6 @@
           "other_news": true
         },
         {
-          "title": "How is El Niño impacting global weather?",
-          "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T18:02:08+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg",
-          "other_news": true
-        },
-        {
           "title": "Record-breaking El Niño pushes global temperatures to new heights",
           "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T09:49:12+00:00",
@@ -1069,17 +1080,6 @@
           "type": "news",
           "language": "fr",
           "summary": "La relation entre émissions de carbone et développement humain n’est pas linéaire. Cette réalité ouvre la voie à des politiques climatiques plus juste",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Le pastoralisme, risque ou solution face au changement climatique ? L’évolution du regard porté par les COP climat",
-          "link": "https://theconversation.com/le-pastoralisme-risque-ou-solution-face-au-changement-climatique-levolution-du-regard-porte-par-les-cop-climat-296191",
-          "published": "2026-11-15T07:27:14+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "À la fois victime du changement climatique et facteur d’impact ou solution, le pastoralisme échappe aux définitions simplistes.",
           "image": null,
           "other_news": true
         },
@@ -1642,6 +1642,17 @@
           "language": "fr",
           "summary": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
           "image": "https://img.lemde.fr/2026/12/02/125/0/1500/750/644/322/60/0/2b992db_upload-1-vvik5rwvpllb-5-idees-de-conge-s.jpg",
+          "other_news": true
+        },
+        {
+          "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
+          "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
+          "published": "2026-12-05T06:00:00+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Après une fréquentation «plutôt exceptionnelle» l’an dernier, la station de ski réouvre ce samedi. Elle a étendu cet été son réseau de canons à neige,",
+          "image": null,
           "other_news": true
         },
         {

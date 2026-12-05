@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:30:03.316677+00:00",
+  "generated_at": "2026-12-05T06:02:15.694516+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -71,6 +71,17 @@
           "language": "en",
           "summary": "Recognition of the ocean's importance must go beyond speeches and start shaping national climate commitments and the allocation of international finan",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html",
+          "published": "2026-12-05T06:00:48+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Les chaleurs et les assecs record de l’été ont engendré des épisodes de mortalité inquiétante de poissons dans toute la France. Scientifiques et pêche",
+          "image": "https://img.lemde.fr/2026/12/03/465/0/5780/2890/644/322/60/0/04506e5_upload-1-tdtq3e0dty2n-afp-20260813-c4gh3nq-v1-highres-franceclimateriversfishdrought.jpg",
           "other_news": false
         }
       ]
@@ -504,17 +515,6 @@
           "language": "fr",
           "summary": "Le vortex polaire, un tourbillon de vents froids au-dessus de l'Arctique, a connu une perturbation majeure début novembre. Un ph",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/levortexdupolenordbientotcheznousenfinpeutetre-637c8.jpg?1796047202",
-          "other_news": false
-        },
-        {
-          "title": "PFAS : poissons, lait infantile et crustacés sont particulièrement contaminés",
-          "link": "https://reporterre.net/PFAS-poissons-lait-infantile-et-crustaces-sont-particulierement-contamines",
-          "published": "2026-11-26T10:54:43+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Des laits infantiles contaminés par une substance cancérogène, et sous les radars des règlementations. Jeudi 26 novembre, Généra",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/poissonpfas-7bc32.jpg?1795690485",
           "other_news": false
         },
         {
@@ -1645,17 +1645,6 @@
           "other_news": true
         },
         {
-          "title": "Data centers : sept questions sur ces infrastructures qui se multiplient en France",
-          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/data-centers-sept-questions-sur-ces-infrastructures-qui-se-multiplient-en-france_6817820_4355771.html",
-          "published": "2026-12-03T07:13:23+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "« Black-out : la face cachée des data centers » (3/5). Qui possède les centres de données ? Quels sont leurs impacts sur l’environnement ? Voici ce qu",
-          "image": "https://img.lemde.fr/2026/12/02/250/0/3000/1500/644/322/60/0/32cd9b2_upload-1-f9d3bshhfqzo-papier-28.jpg",
-          "other_news": true
-        },
-        {
           "title": "Exploiter des forêts sans les raser, tout en préservant la biodiversité : dans l’Aisne, ils ont fait ce pari",
           "link": "https://vert.eco/biodiversite/jai-vu-les-degats-que-les-coupes-rases-peuvent-provoquer-dans-laisne-le-pari-des-forets-irregulieres/",
           "published": "2026-12-03T10:36:16+00:00",
@@ -1708,6 +1697,17 @@
           "language": "en",
           "summary": "A powerful El Niño will be a major influence on NZ’s summer weather. But other climatic forces, along with background warming, will also determine wha",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "World Soil Day: Sustainability for the soil that sustains us",
+          "link": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+          "published": "2026-12-05T00:06:38+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, a",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160419/Earthhero.jpg",
           "other_news": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:25:48.461230+00:00",
+  "generated_at": "2026-12-06T20:30:04.796084+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -606,6 +606,17 @@
           "other_news": false
         },
         {
+          "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
+          "link": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851",
+          "published": "2026-12-06T19:11:07+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "From the Black Sea to the Strait of Hormuz, uncrewed and autonomous boats and subs are changing how navies operate.",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Oil spills: Just because contaminants disappear doesn’t mean their toxicity does",
           "link": "https://theconversation.com/oil-spills-just-because-contaminants-disappear-doesnt-mean-their-toxicity-does-296239",
           "published": "2026-12-06T13:23:27+00:00",
@@ -624,17 +635,6 @@
           "type": "news",
           "language": "en",
           "summary": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Prehistoric seafarers carried live wallabies to a remote Indonesian island 42,000 years ago",
-          "link": "https://theconversation.com/prehistoric-seafarers-carried-live-wallabies-to-a-remote-indonesian-island-42-000-years-ago-294466",
-          "published": "2026-12-03T19:39:38+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "But why would you carry a wallaby across the sea?",
           "image": null,
           "other_news": false
         },
@@ -1590,13 +1590,24 @@
           "other_news": true
         },
         {
-          "title": "JO d’hiver 2030 : des associations de défense de l’environnement demandent l’annulation de la carte des sites retenus pour les épreuves",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/06/jo-d-hiver-2030-des-associations-de-defense-de-l-environnement-demandent-l-annulation-de-la-carte-des-sites-retenus-pour-les-epreuves_6818832_3244.html",
-          "published": "2026-12-06T16:50:51+01:00",
+          "title": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
+          "link": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
+          "published": "2026-12-06T20:00:05+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Le collectif citoyen JOP 2030, Mountain Wilderness, France Nature Environnement Auvergne-Rhône-Alpes et France Nature Environnement Provence-Alpes-Côt",
+          "summary": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Mond",
+          "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc0e248_upload-1-6oyyppysqvd6-frame-807.jpg",
+          "other_news": true
+        },
+        {
+          "title": "JO d’hiver 2030 : des associations de défense de l’environnement demandent l’annulation de la carte des sites retenus pour les épreuves",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/06/jo-d-hiver-2030-des-associations-de-defense-de-l-environnement-demandent-l-annulation-de-la-carte-des-sites-retenus-pour-les-epreuves_6818832_3244.html",
+          "published": "2026-12-06T16:50:50+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le Collectif citoyen JOP 2030, Mountain Wilderness, France Nature Environnement Auvergne-Rhône-Alpes et France Nature Environnement Provence-Alpes-Côt",
           "image": "https://img.lemde.fr/2026/12/06/793/0/6000/3000/644/322/60/0/17c1790_upload-1-bihxw3dk2cqc-afp-20251202-86vk9te-v4-highres-franceoly2030.jpg",
           "other_news": true
         },
@@ -1696,6 +1707,28 @@
           "type": "news",
           "language": "fr",
           "summary": "Après l’été le plus brutal de nos vies, l’écologie a déjà disparu des discours politiques et médiatiques. À Vert, on va se démener pour que le climat",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "We’re in an intense El Niño – so why has Australia been so rainy?",
+          "link": "https://theconversation.com/were-in-an-intense-el-nino-so-why-has-australia-been-so-rainy-298112",
+          "published": "2026-12-06T19:10:31+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Storms, heavy rains and floods have lashed eastern Australia this spring. The reason? El Niño isn’t the only big climate drivers at work.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Disinformation is delaying climate action. How can universities help fight back?",
+          "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515",
+          "published": "2026-12-06T17:25:36+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "From misleading climate claims to AI-generated deception, a new report examines the risk of climate misinformation and what universities can do to tac",
           "image": null,
           "other_news": true
         },

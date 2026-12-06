@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:01:38.095533+00:00",
+  "generated_at": "2026-12-06T15:40:52.822434+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -386,28 +386,6 @@
           "other_news": false
         },
         {
-          "title": "Dolphin sightings off west coast of Scotland reach record levels",
-          "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T11:56:19+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4985/live/4cab60f0-ef2e-11f1-be88-69bb4f9f977b.jpg",
-          "other_news": false
-        },
-        {
-          "title": "National Trust buys block of land on Jurassic Coast",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T09:58:48+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a18/live/1fe68580-efbb-11f1-a716-1bf9cf1a0445.jpg",
-          "other_news": false
-        },
-        {
           "title": "The project mapping out NI's coastlines for future generations",
           "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T15:32:30+00:00",
@@ -624,6 +602,17 @@
           "type": "news",
           "language": "fr",
           "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Oil spills: Just because contaminants disappear doesn’t mean their toxicity does",
+          "link": "https://theconversation.com/oil-spills-just-because-contaminants-disappear-doesnt-mean-their-toxicity-does-296239",
+          "published": "2026-12-06T13:23:27+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "An oil spill can contaminate soil and groudwater. However, some toxic contaminants still go undetected by chemical analyses.",
           "image": null,
           "other_news": false
         },
@@ -1603,7 +1592,7 @@
         {
           "title": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
           "link": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
-          "published": "2026-12-06T05:45:08+01:00",
+          "published": "2026-12-06T05:45:05+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1656,17 +1645,6 @@
           "other_news": true
         },
         {
-          "title": "Congés climat, train, menstruel... Cinq idées dans l’air de nouveaux droits pour les salariés",
-          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
-          "published": "2026-12-03T17:00:07+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
-          "image": "https://img.lemde.fr/2026/12/02/125/0/1500/750/644/322/60/0/2b992db_upload-1-vvik5rwvpllb-5-idees-de-conge-s.jpg",
-          "other_news": true
-        },
-        {
           "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
           "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
           "published": "2026-12-05T06:00:00+00:00",
@@ -1711,24 +1689,24 @@
           "other_news": true
         },
         {
-          "title": "Guerre en Ukraine, climat… Ce que contient l’accord entre Les Écologistes et La France insoumise pour la présidentielle",
-          "link": "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/",
-          "published": "2026-12-01T16:36:41+00:00",
-          "source": "Vert Eco Articles",
+          "title": "How to make holiday giving more sustainable and more joyful, too",
+          "link": "https://theconversation.com/how-to-make-holiday-giving-more-sustainable-and-more-joyful-too-292950",
+          "published": "2026-12-06T12:42:12+00:00",
+          "source": "The Conversation",
           "type": "news",
-          "language": "fr",
-          "summary": "Les deux partis ont topé sur un projet commun autour de la candidature de Jean-Luc Mélenchon, qu’ils défendront ensemble lors des élections présidenti",
+          "language": "en",
+          "summary": "Unwanted gifts leave behind a trail of wasted resources and greenhouse gas emissions. Instead of the price tag, we should focus on the meaningfulness",
           "image": null,
           "other_news": true
         },
         {
-          "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
-          "link": "https://theconversation.com/the-science-of-summer-el-nino-isnt-the-only-ingredient-in-nzs-climate-mix-this-season-298003",
-          "published": "2026-12-03T16:51:28+00:00",
+          "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
+          "link": "https://theconversation.com/africas-push-for-climate-funding-what-can-ethiopias-cop-presidency-do-298067",
+          "published": "2026-12-06T10:09:19+00:00",
           "source": "The Conversation",
           "type": "news",
           "language": "en",
-          "summary": "A powerful El Niño will be a major influence on NZ’s summer weather. But other climatic forces, along with background warming, will also determine wha",
+          "summary": "Climate finance talks stalled at COP 31. Ethiopia could bring finance ministers together to agree on funding for climate adaptation before it hosts CO",
           "image": null,
           "other_news": true
         },

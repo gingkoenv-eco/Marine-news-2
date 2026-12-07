@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:19:51.291401+00:00",
+  "generated_at": "2026-12-07T06:01:40.695636+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -463,6 +463,17 @@
           "other_news": false
         },
         {
+          "title": "Mâchoire arrachée, nageoires sectionnées : les baleines mutilées par les bateaux toujours plus rapides",
+          "link": "https://reporterre.net/Machoire-arrachee-nageoires-sectionnees-les-baleines-mutilees-par-les-bateaux-toujours",
+          "published": "2026-12-07T06:00:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Ce sont de véritables « lames de rasoir » : les bateaux, de plus en plus rapides et parfois équipés d'ailerons, mutilent toujour",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/reporterre-baleinevsfoil_1_-b623d.jpg?1796623201",
+          "other_news": false
+        },
+        {
           "title": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
           "link": "https://reporterre.net/Star-des-plateaux-de-fruits-de-mer-le-bulot-s-effondre-en-France",
           "published": "2026-12-05T06:10:00+00:00",
@@ -628,17 +639,6 @@
           "other_news": false
         },
         {
-          "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
-          "link": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
-          "published": "2026-12-03T23:24:34+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Celebrating Pantone’s 2027 Color of the Year: Aqua Splash",
           "link": "https://oceanconservancy.org/blog/2026/12/04/pantone-2027-aqua-splash/",
           "published": "2026-12-04T21:06:42+00:00",
@@ -657,17 +657,6 @@
           "type": "news",
           "language": "en",
           "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "COP31 Must Deliver for Our Ocean",
-          "link": "https://oceanconservancy.org/blog/2026/11/06/cop31/",
-          "published": "2026-11-06T22:43:46+00:00",
-          "source": "Ocean Conservancy",
-          "type": "news",
-          "language": "en",
-          "summary": "Our ocean is bearing the brunt of the climate crisis, but it is also where communities are adapting, and major opportunities for a clean energy transi",
           "image": null,
           "other_news": false
         },
@@ -820,6 +809,17 @@
           "language": "fr",
           "summary": "Le nombre de batteries usagées et leurs pollutions explosent, alerte un rapport de l'ONU publié le 3 décembre. Et près de la moi",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260228__dpa-pa_260228-99-676622_dpai__v1__highres__volkswagen_1_-5eba3.jpg?1796274061",
+          "other_news": true
+        },
+        {
+          "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+          "link": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+          "published": "2026-12-07T03:07:11+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "MAE SAI, Thailand — In an effort to curb the flow of river pollution stemming from unregulated mining sites in Myanmar, the Thai government has announ",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/06164533/IMG_0119-768x512.jpg",
           "other_news": true
         }
       ],
@@ -1667,6 +1667,17 @@
           "other_news": true
         },
         {
+          "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
+          "link": "https://vert.eco/rapports-de-force/en-indonesie-ils-se-battent-contre-le-plus-grand-projet-de-deforestation-au-monde-nous-sommes-un-pilier-de-la-lutte-contre-le-changement-climatique/",
+          "published": "2026-12-07T05:00:00+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Il y a deux mois, le gouvernement indonésien avait promis de mettre un terme à la déforestation dans le district de Merauke, au sud-ouest de la Papoua",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
           "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
           "published": "2026-12-05T06:00:00+00:00",
@@ -1711,13 +1722,35 @@
           "other_news": true
         },
         {
+          "title": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
+          "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104",
+          "published": "2026-12-06T22:58:53+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Dumping millions of litres of surplus milk may require the dairy giant’s board to balance business logic with broader expectations about corporate res",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+          "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477",
+          "published": "2026-12-06T22:37:26+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The Melbourne to Sydney aviation route is one of the busiest in the world. But if self-driving electric cars arrived, more and more people would stay",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "We’re in an intense El Niño – so why has Australia been so rainy?",
           "link": "https://theconversation.com/were-in-an-intense-el-nino-so-why-has-australia-been-so-rainy-298112",
           "published": "2026-12-06T19:10:31+00:00",
           "source": "The Conversation",
           "type": "news",
           "language": "en",
-          "summary": "Storms, heavy rains and floods have lashed eastern Australia this spring. The reason? El Niño isn’t the only big climate drivers at work.",
+          "summary": "Storms, heavy rains and floods have lashed eastern Australia this spring. The reason? El Niño isn’t the only big climate driver at work.",
           "image": null,
           "other_news": true
         },

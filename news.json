@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:01:40.695636+00:00",
+  "generated_at": "2026-12-07T19:36:35.155768+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -90,17 +90,6 @@
     "General News": {
       "Plastic & Ocean Pollution": [
         {
-          "title": "UK’s nature healthcheck doesn’t stack up in wildlife’s favour – but volunteers are collecting plenty of crucial data",
-          "link": "https://theconversation.com/uks-nature-healthcheck-doesnt-stack-up-in-wildlifes-favour-but-volunteers-are-collecting-plenty-of-crucial-data-296083",
-          "published": "2026-11-20T11:58:27+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "From air pollution and invasive species to genes and ecosystems, indicators help track what drives the ups and downs happening in nature.",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Plongée dans les entrailles des tortues de mer : un photographe documente l’ampleur de la pollution des océans",
           "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/plongee-dans-les-entrailles-des-tortues-de-mer-un-photographe-documente-l-ampleur-de-la-pollution-des-oceans_6818769_4500055.html",
           "published": "2026-12-06T05:30:29+01:00",
@@ -158,6 +147,17 @@
           "other_news": false
         },
         {
+          "title": "Record El Niño threatens widespread bleaching on Pacific coral reefs, scientists warn",
+          "link": "https://oceanographicmagazine.com/news/record-el-nino-threatens-widespread-bleaching-on-pacific-coral-reefs-scientists-warn/",
+          "published": "2026-12-07T10:33:01+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "With Pacific sea temperatures forecast to hit record highs in the coming months, reef scientists say bleaching is now a matter of when, not if – and t",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Mesoamerican Reef loses almost half its living coral in two years",
           "link": "https://oceanographicmagazine.com/news/mesoamerican-reef-loses-almost-half-its-living-coral-in-two-years/",
           "published": "2026-12-03T10:11:45+00:00",
@@ -178,17 +178,6 @@
           "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
           "other_news": false
-        },
-        {
-          "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
-          "link": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
-          "published": "2026-12-03T11:47:29+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "RIO DE JANEIRO, Brazil — &#8220;It fluked, it fluked!,&#8221; members of the crew shout while researcher Liliane Lodi chases the &#8220;perfect&#8221;",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-768x512.jpg",
-          "other_news": false
         }
       ],
       "Sustainable Fisheries": [
@@ -204,6 +193,17 @@
           "other_news": false
         },
         {
+          "title": "In India, uncertain fish catch affects fisherwomen’s identity and mental health",
+          "link": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/",
+          "published": "2026-12-07T15:41:09+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Along India’s southeastern coast, environmental changes and declining fish catches are driving women from fishing communities to work as babysitters,",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07154032/Visakhapatnam-fish-harbour-1200x800-1-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "Young fur seals are attracted to fishing gear: A Namibian NGO is racing to save them from deadly entanglements",
           "link": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
           "published": "2026-12-03T15:41:05+00:00",
@@ -212,17 +212,6 @@
           "language": "en",
           "summary": "WALVIS BAY, Namibia — The Cape fur seal makes a break for the shore. It flaps and flops across the sand, revealing a gleaming band of debris fastened",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03124836/Copy-of-ND-and-DS-disentangle-a-Cape-fur-seal-at-Pelican-Point_Image-by-Carolyn-Cowan-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Antarctic krill fishery receives sustainability certification despite concerns",
-          "link": "https://news.mongabay.com/short-article/2026/12/antarctic-krill-fishery-receives-sustainability-certification-despite-concerns/",
-          "published": "2026-12-02T23:34:29+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The independent conformity assessment body, LRQA, recently reported that the Antarctic krill fishery meets the sustainability standards established by",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02232910/OceanImageBank_KimNesbitt_29-768x512.jpg",
           "other_news": false
         }
       ],
@@ -246,19 +235,6 @@
           "type": "news",
           "language": "en",
           "summary": "The post Sargassum carries surprising amounts of carbon to deep sea appeared first on Oceanographic.",
-          "image": null,
-          "other_news": false
-        }
-      ],
-      "Polar & Reef Ecosystems & Resilience": [
-        {
-          "title": "Antarctic sea ice loss threatens wildlife as October records fall",
-          "link": "https://oceanographicmagazine.com/news/antarctic-sea-ice-loss-threatens-wildlife-as-october-records-fall/",
-          "published": "2026-11-30T12:05:41+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Antarctic sea ice fell to record daily lows in October 2026, beating 2023's extremes, as scientists warn shrinking ice seasons signal a regime shift t",
           "image": null,
           "other_news": false
         }
@@ -375,17 +351,6 @@
           "other_news": false
         },
         {
-          "title": "Working in Cape Cod’s waters, he saw an unusual clam. It was the start of an invasion",
-          "link": "https://www.theguardian.com/environment/2026/nov/16/cape-cod-invasive-manila-clams",
-          "published": "2026-11-16T12:00:58+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The unfamiliar mollusk first turned up in this harvester’s haul in 2023. He asked a scientist to identify it, and together they realized they were see",
-          "image": "https://i.guim.co.uk/img/media/5b7af4a1b5ce6d9e9debba2925dc978baaa60329/3597_1776_4659_3728/master/4659.jpg?width=140&quality=85&auto=format&fit=max&s=b935360ab1683b4e600f2ff37f0d6f6c",
-          "other_news": false
-        },
-        {
           "title": "The project mapping out NI's coastlines for future generations",
           "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T15:32:30+00:00",
@@ -415,6 +380,17 @@
           "type": "news",
           "language": "en",
           "summary": "A method for measuring the world’s crucial carbon sinks finds that the ocean’s so-far-increasing ability to help might taper off in the future.",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+          "link": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+          "published": "2026-12-07T17:30:00+00:00",
+          "source": "Carbonbrief",
+          "type": "news",
+          "language": "en",
+          "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim&#8230;\nThe post Q&amp;A: How the",
           "image": null,
           "other_news": false
         },
@@ -518,6 +494,17 @@
           "other_news": false
         },
         {
+          "title": "Common dolphin sightings soar 80-fold off Hebrides as seas warm",
+          "link": "https://oceanographicmagazine.com/news/common-dolphin-sightings-soar-80-fold-off-hebrides-as-seas-warm/",
+          "published": "2026-12-07T16:13:53+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Two decades of surveys off western Scotland show a warm-water dolphin moving in as sea temperatures rise – while harbour porpoise sightings hit a reco",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Maldives lagoon confirmed as the country’s first manta ray nursery",
           "link": "https://oceanographicmagazine.com/news/maldives-lagoon-confirmed-as-the-countrys-first-manta-ray-nursery/",
           "published": "2026-12-04T12:25:00+00:00",
@@ -551,20 +538,9 @@
           "other_news": false
         },
         {
-          "title": "Ocean education opens to UK schools reaching more than 2,500 pupils",
-          "link": "https://oceanographicmagazine.com/news/ocean-education-opens-to-uk-schools-after-reaching-1000-pupils/",
-          "published": "2026-11-30T15:00:26+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Blue Marine Foundation has opened its free Ocean Education Hub to UK schools after a pilot reached 2,513 young people, and is urging 20,000 schools in",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "L’île de Bora Bora parie sur l’énergie thermique des mers pour atteindre sa souveraineté énergétique",
           "link": "https://www.lemonde.fr/planete/article/2026/12/05/l-ile-de-bora-bora-parie-sur-l-energie-thermique-des-mers-pour-atteindre-sa-souverainete-energetique_6818578_3244.html",
-          "published": "2026-12-05T18:00:07+01:00",
+          "published": "2026-12-05T18:00:02+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -584,28 +560,6 @@
           "other_news": false
         },
         {
-          "title": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-          "published": "2026-12-04T06:00:27+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "L’archipel écossais comptait sur le Brexit pour reprendre le contrôle de ses eaux. Mais dix ans plus tard, les pêcheurs shetlandais se disent envahis",
-          "image": "https://img.lemde.fr/2026/11/20/664/0/5479/2739/644/322/60/0/0910bf7_upload-1-vtdlizrqd2hd-le-monde-shetland-fishermen-26.JPG",
-          "other_news": false
-        },
-        {
-          "title": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
-          "link": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
-          "published": "2026-12-04T06:00:20+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une étude révèle comment le recul de la glace de mer de Barents à la fin de l’hiver est associé à une hausse très nette des récoltes de blé en Europe",
-          "image": "https://img.lemde.fr/2026/12/03/500/0/6000/3000/644/322/60/0/584455b_upload-1-utkuz36r36ca-ap26215587300670.jpg",
-          "other_news": false
-        },
-        {
           "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
           "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
           "published": "2026-12-04T10:15:52+00:00",
@@ -613,28 +567,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
-          "link": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851",
-          "published": "2026-12-06T19:11:07+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "From the Black Sea to the Strait of Hormuz, uncrewed and autonomous boats and subs are changing how navies operate.",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Oil spills: Just because contaminants disappear doesn’t mean their toxicity does",
-          "link": "https://theconversation.com/oil-spills-just-because-contaminants-disappear-doesnt-mean-their-toxicity-does-296239",
-          "published": "2026-12-06T13:23:27+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "An oil spill can contaminate soil and groudwater. However, some toxic contaminants still go undetected by chemical analyses.",
           "image": null,
           "other_news": false
         },
@@ -661,6 +593,17 @@
           "other_news": false
         },
         {
+          "title": "Indonesia’s river dolphins face steep decline, but conservation actions may show promise: Study",
+          "link": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
+          "published": "2026-12-07T07:00:31+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In June 2025, while surveying Borneo’s Mahakam River for rare Irrawaddy dolphins, marine biologist Danielle Kreb spotted one hunting. Then, a hulking",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04161658/c.-BANNER-%C2%A9-Stephan-Walgenbach-2-original-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
           "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
           "published": "2026-12-04T20:12:49+00:00",
@@ -669,28 +612,6 @@
           "language": "en",
           "summary": "Alexis Castro says he&#8217;s supposed to be happy about the new exploration prospects in Cobquecura, a 5,500-people coastal municipality in Chile&#82",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190753/01-rare-earth-mining-in-Chile-768x512.jpeg",
-          "other_news": false
-        },
-        {
-          "title": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
-          "link": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
-          "published": "2026-12-03T09:53:11+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Seabirds often conjure images of large birds like seagulls, penguins and albatross with their record wingspans. But not all seabirds are big. Meet the",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Often overlooked, oyster reefs offer $12 trillion in ecosystem benefits, study says",
-          "link": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/",
-          "published": "2026-12-03T09:36:12+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Think of a reef, and you probably won’t picture an oyster reef. Yet these clusters of mollusks that grow on rocks, piers, and piles of old oyster shel",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03092053/750x500-restored-oyster-reef-credit-oyster-recovery-partnership.jpg",
           "other_news": false
         }
       ]
@@ -735,6 +656,28 @@
           "other_news": true
         },
         {
+          "title": "Otters returning to Welsh rivers after 50 years",
+          "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T10:51:08+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2834/live/1dfae980-f229-11f1-9783-c7064e7ae82a.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Otters make 'remarkable' return to rivers after 50 years",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T06:30:24+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cd8/live/5cf90190-f20f-11f1-a094-5fdc692f3e33.jpg",
+          "other_news": true
+        },
+        {
           "title": "Malgré six millions de morts par an, les campagnes de prévention contre la pollution de l’air se heurtent à la réaction humaine du déni",
           "link": "https://theconversation.com/malgre-six-millions-de-morts-par-an-les-campagnes-de-prevention-contre-la-pollution-de-lair-se-heurtent-a-la-reaction-humaine-du-deni-293604",
           "published": "2026-12-05T08:40:43+00:00",
@@ -753,28 +696,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Historiquement, ces seuils ont souvent été des compromis entre acteurs économiques et sociaux.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Au cœur des moulins glaciaires du Groenland, la marque d’une pollution venue de loin",
-          "link": "https://theconversation.com/au-coeur-des-moulins-glaciaires-du-groenland-la-marque-dune-pollution-venue-de-loin-292257",
-          "published": "2026-11-17T16:14:32+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une expédition menée au Groenland a pu accéder à des «&nbsp;archives&nbsp;» de la pollution atmosphérique, grâce à l’exploration des puits creusés par",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Feux d’artifice : quelques minutes de fête, des coûts durables pour la santé et l’environnement",
-          "link": "https://theconversation.com/feux-dartifice-quelques-minutes-de-fete-des-couts-durables-pour-la-sante-et-lenvironnement-296305",
-          "published": "2026-11-15T07:27:42+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Pollution de l’air, blessures, stress des animaux et coûts de santé… une partie de la facture des feux d’artifice est supportée par la collectivité.",
           "image": null,
           "other_news": true
         },
@@ -917,14 +838,14 @@
           "other_news": true
         },
         {
-          "title": "Nvidia’s leadership turmoil reveals the urgent need for better big tech governance",
-          "link": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
-          "published": "2026-12-04T14:28:39+00:00",
-          "source": "The Conversation",
+          "title": "The mine that helped plunge Bougainville into war could now fund its self-governance",
+          "link": "https://news.mongabay.com/2026/12/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance/",
+          "published": "2026-12-07T15:04:27+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "The AI economy is too important to be run as a collection of fiefdoms.",
-          "image": null,
+          "summary": "PANGUNA, Papua New Guinea — Where a mountain once stood, a crater now sinks so deep it swallows any sense of scale. Vast terraces cut by miners, now s",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07144827/IMG_9730-2-768x512.jpg",
           "other_news": true
         }
       ],
@@ -1073,6 +994,39 @@
           "other_news": true
         },
         {
+          "title": "Why cleaner technology hasn’t cut emissions per worker in most countries",
+          "link": "https://theconversation.com/why-cleaner-technology-hasnt-cut-emissions-per-worker-in-most-countries-294513",
+          "published": "2026-12-07T15:27:47+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Only 15 of 89 countries cut emissions per worker over six decades, as rising production and more polluting industries often outweighed efficiency gain",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+          "link": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003",
+          "published": "2026-12-07T11:40:38+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Before air conditioning and flood barriers, here’s how Europeans learned to live with climate extremes.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Feeling the pressure of festive shopping? Here’s how to avoid the financial and environmental costs of ‘holiday bargains’",
+          "link": "https://theconversation.com/feeling-the-pressure-of-festive-shopping-heres-how-to-avoid-the-financial-and-environmental-costs-of-holiday-bargains-298257",
+          "published": "2026-12-07T10:21:00+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "The pleasure of securing a discount can become part of the reward itself, sometimes overshadowing the question of whether the purchase was necessary.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
           "link": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444",
           "published": "2026-12-04T13:18:34+00:00",
@@ -1183,17 +1137,6 @@
           "other_news": true
         },
         {
-          "title": "Weight-loss drugs could free up an area of farmland larger than Italy – new study",
-          "link": "https://theconversation.com/weight-loss-drugs-could-free-up-an-area-of-farmland-larger-than-italy-new-study-291114",
-          "published": "2026-11-20T09:38:51+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Ozempic, Wegovy and other drugs could have a significant effect on the environment. But medicine shouldn’t let an unhealthy and unsustainable food sys",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Why grid-scale battery storage locations explode and burn",
           "link": "https://theconversation.com/why-grid-scale-battery-storage-locations-explode-and-burn-295696",
           "published": "2026-11-30T13:37:33+00:00",
@@ -1245,17 +1188,6 @@
           "type": "news",
           "language": "en",
           "summary": "When floods, heat waves and other climate disasters cost companies money, the results can shape their willingness to invest there in the future.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "COP31: Governments are failing to rein in emissions from their own power plants",
-          "link": "https://theconversation.com/cop31-governments-are-failing-to-rein-in-emissions-from-their-own-power-plants-295592",
-          "published": "2026-11-10T13:36:45+00:00",
-          "source": "The Conversation US",
-          "type": "news",
-          "language": "en",
-          "summary": "A new study compared power plants’ carbon emissions and found government-owned plants’ emissions were much higher and less responsive to climate polic",
           "image": null,
           "other_news": true
         },
@@ -1315,13 +1247,24 @@
           "other_news": true
         },
         {
-          "title": "Analysis: Which countries have sent the most delegates to COP31?",
-          "link": "https://www.carbonbrief.org/analysis-which-countries-have-sent-the-most-delegates-to-cop31",
-          "published": "2026-11-10T17:21:37+00:00",
-          "source": "Carbonbrief",
+          "title": "For the Marshall Islands, no COP deal was better than a bad deal",
+          "link": "https://www.climatechangenews.com/2026/12/07/for-the-marshall-islands-no-cop-deal-was-better-than-a-bad-deal/",
+          "published": "2026-12-07T10:46:01+00:00",
+          "source": "Climate change news",
           "type": "news",
           "language": "en",
-          "summary": "More than 92,000 people have registered to attend the COP31 climate summit in Antalya, Turkey, potentially making it the largest&#8230;\nThe post Analy",
+          "summary": "We are part of a group of countries not willing to compromise our future as the world rushes towards 1.5C overshoot \nThe post For the Marshall Islands",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Governments delay and prepare to weaken global green shipping measures",
+          "link": "https://www.climatechangenews.com/2026/12/04/governments-delay-and-prepare-to-weaken-global-green-shipping-measures/",
+          "published": "2026-12-04T16:40:27+00:00",
+          "source": "Climate change news",
+          "type": "news",
+          "language": "en",
+          "summary": "A major UN plan to cut shipping emissions is set to be softened in the face of intense pressure, with its adoption pushed back until at least October",
           "image": null,
           "other_news": true
         },
@@ -1502,17 +1445,6 @@
           "other_news": true
         },
         {
-          "title": "Behind the COP31 fanfare, Türkiye is worried about water",
-          "link": "https://www.climatechangenews.com/2026/11/15/behind-the-cop31-fanfare-turkiye-is-worried-about-water/",
-          "published": "2026-11-15T07:27:21+00:00",
-          "source": "Climate change news",
-          "type": "news",
-          "language": "en",
-          "summary": "Highlighting the urgency of climate diplomacy, more frequent droughts are depleting the country's lakes and half the population is at risk of water sh",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
           "link": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
           "published": "2026-12-02T16:51:25+00:00",
@@ -1568,17 +1500,6 @@
           "other_news": true
         },
         {
-          "title": "Rien pour l'agro-écologie, tout pour l'agro-industrie : la future PAC s'annonce désastreuse",
-          "link": "https://reporterre.net/Les-paysans-se-battent-pour-l-argent-de-la-PAC-mais-celui-ci-risque-de-servir-l",
-          "published": "2026-11-27T14:00:00+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "État et syndicats agricoles français se battent pour le maintien du budget national pour les prochaines années de la Politique a",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/farmxbrux-d63d1.jpg?1795788001",
-          "other_news": true
-        },
-        {
           "title": "Shipping’s net-zero rules shelved again as countries fail to agree",
           "link": "https://oceanographicmagazine.com/news/shippings-net-zero-rules-shelved-again-as-countries-fail-to-agree/",
           "published": "2026-12-02T11:24:00+00:00",
@@ -1587,6 +1508,17 @@
           "language": "en",
           "summary": "A further delay to the world’s first global carbon price for shipping, an industry that produces about 3% of global greenhouse gas emissions, leaves i",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
+          "published": "2026-12-07T19:46:15+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques",
+          "image": "https://img.lemde.fr/2026/05/14/473/0/5676/2838/644/322/60/0/3e38490_upload-1-7omc0ugv7it1-000-94ma79q.jpg",
           "other_news": true
         },
         {
@@ -1645,28 +1577,6 @@
           "other_news": true
         },
         {
-          "title": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
-          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
-          "published": "2026-12-04T08:00:07+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a s",
-          "image": "https://img.lemde.fr/2026/12/02/250/0/3000/1500/644/322/60/0/c060263_upload-1-tvnvzbpfd5xe-papier-10.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
-          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
-          "published": "2026-12-04T06:00:39+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "« Les idées claires pour 2027 ». Faut-il relancer le nucléaire, investir dans la géothermie ou développer les énergies renouvelables ? Voici les princ",
-          "image": "https://img.lemde.fr/2026/12/02/160/0/1920/960/644/322/60/0/5522e2f_upload-1-5qqtld0vrki7-idees-claires-2027-energies.jpg",
-          "other_news": true
-        },
-        {
           "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
           "link": "https://vert.eco/rapports-de-force/en-indonesie-ils-se-battent-contre-le-plus-grand-projet-de-deforestation-au-monde-nous-sommes-un-pilier-de-la-lutte-contre-le-changement-climatique/",
           "published": "2026-12-07T05:00:00+00:00",
@@ -1711,13 +1621,24 @@
           "other_news": true
         },
         {
-          "title": "Notre projet pour mettre l’écologie à la une en 2027",
-          "link": "https://vert.eco/vert-vous-parle/vert-se-plie-en-quatre-pour-mettre-lecologie-a-la-une-avec-vous/",
-          "published": "2026-12-02T12:33:04+00:00",
-          "source": "Vert Eco Articles",
+          "title": "Why climate change keeps taking a back seat to other issues",
+          "link": "https://theconversation.com/why-climate-change-keeps-taking-a-back-seat-to-other-issues-297975",
+          "published": "2026-12-07T16:23:18+00:00",
+          "source": "The Conversation",
           "type": "news",
-          "language": "fr",
-          "summary": "Après l’été le plus brutal de nos vies, l’écologie a déjà disparu des discours politiques et médiatiques. À Vert, on va se démener pour que le climat",
+          "language": "en",
+          "summary": "Why do politicians often talk about climate action as something that can wait until other problems have been addressed?",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Mark Carney’s new national security strategy leaves out a major threat: Climate change",
+          "link": "https://theconversation.com/mark-carneys-new-national-security-strategy-leaves-out-a-major-threat-climate-change-296380",
+          "published": "2026-12-07T14:37:20+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "By neglecting climate, the federal government is underestimating the pressures Canada will face in the months and years ahead.",
           "image": null,
           "other_news": true
         },
@@ -1744,47 +1665,14 @@
           "other_news": true
         },
         {
-          "title": "We’re in an intense El Niño – so why has Australia been so rainy?",
-          "link": "https://theconversation.com/were-in-an-intense-el-nino-so-why-has-australia-been-so-rainy-298112",
-          "published": "2026-12-06T19:10:31+00:00",
-          "source": "The Conversation",
+          "title": "Nations shelve landmark shipping climate deal and restart talks ‘at square one’",
+          "link": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/",
+          "published": "2026-12-07T14:54:27+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Storms, heavy rains and floods have lashed eastern Australia this spring. The reason? El Niño isn’t the only big climate driver at work.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Disinformation is delaying climate action. How can universities help fight back?",
-          "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515",
-          "published": "2026-12-06T17:25:36+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "From misleading climate claims to AI-generated deception, a new report examines the risk of climate misinformation and what universities can do to tac",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "How to make holiday giving more sustainable and more joyful, too",
-          "link": "https://theconversation.com/how-to-make-holiday-giving-more-sustainable-and-more-joyful-too-292950",
-          "published": "2026-12-06T12:42:12+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Unwanted gifts leave behind a trail of wasted resources and greenhouse gas emissions. Instead of the price tag, we should focus on the meaningfulness",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
-          "link": "https://theconversation.com/africas-push-for-climate-funding-what-can-ethiopias-cop-presidency-do-298067",
-          "published": "2026-12-06T10:09:19+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Climate finance talks stalled at COP 31. Ethiopia could bring finance ministers together to agree on funding for climate adaptation before it hosts CO",
-          "image": null,
+          "summary": "LONDON — In April 2025, the world’s nations voted to approve a scheme to gradually reduce ships’ carbon dioxide emissions, reaching net zero by around",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07123608/1-768x512.jpg",
           "other_news": true
         },
         {
@@ -1906,17 +1794,6 @@
           "language": "en",
           "summary": "When Vincent van der Merwe passed away at age 42 in March 2025, I lost a colleague whose vision had changed my professional life. I had joined him bec",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03202829/Balekas-five-cubs_Eswatini_Royal-Jozini-Reserve_Braden-Colling-768x512.png",
-          "other_news": true
-        },
-        {
-          "title": "Focus on fossil fuels a ‘diversionary tactic’ at COP 31, Climate Action Network’s Janet Milongo",
-          "link": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/",
-          "published": "2026-12-03T10:30:40+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Janet Milongo, a senior manager for Energy Transition at Climate Action Network International, a coalition of civil society organizations, spoke to Mo",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094148/DSC08565-1-768x512.jpg",
           "other_news": true
         }
       ]

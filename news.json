@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:36:35.155768+00:00",
+  "generated_at": "2026-12-07T20:49:55.367147+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -143,6 +143,17 @@
           "type": "news",
           "language": "en",
           "summary": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real s",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+          "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+          "published": "2026-12-07T20:00:00+00:00",
+          "source": "Carbonbrief",
+          "type": "news",
+          "language": "en",
+          "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise:",
           "image": null,
           "other_news": false
         },
@@ -549,17 +560,6 @@
           "other_news": false
         },
         {
-          "title": "A Fos-sur-Mer, un terminal méthanier à l’heure de la crise énergétique",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/04/a-fos-sur-mer-un-terminal-methanier-a-l-heure-de-la-crise-energetique_6818199_3234.html",
-          "published": "2026-12-04T09:00:02+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le site de Fos-Cavaou, dans les Bouches-du-Rhône, est l’une des principales portes d’entrée en France du gaz naturel liquéfié. Cruciale pour les appro",
-          "image": "https://img.lemde.fr/2026/12/03/637/0/5873/2936/644/322/60/0/c439869_upload-1-vl0cszhr1qfh-maxnewsspecialtwo052665.jpg",
-          "other_news": false
-        },
-        {
           "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
           "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
           "published": "2026-12-04T10:15:52+00:00",
@@ -859,17 +859,6 @@
           "language": "en",
           "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Carney abandons 2030 climate target as his major projects bill advances",
-          "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T01:41:18+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key H",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
           "other_news": true
         },
         {
@@ -1236,17 +1225,6 @@
           "other_news": true
         },
         {
-          "title": "Analysis: Climate-finance pledges fall 70% as countries meet at COP31",
-          "link": "https://www.carbonbrief.org/analysis-climate-finance-pledges-fall-70-as-countries-meet-at-cop31",
-          "published": "2026-11-11T07:00:00+00:00",
-          "source": "Carbonbrief",
-          "type": "news",
-          "language": "en",
-          "summary": "The amount of public funding pledged to help developing countries tackle climate change has dropped by more than 70% in&#8230;\nThe post Analysis: Clim",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "For the Marshall Islands, no COP deal was better than a bad deal",
           "link": "https://www.climatechangenews.com/2026/12/07/for-the-marshall-islands-no-cop-deal-was-better-than-a-bad-deal/",
           "published": "2026-12-07T10:46:01+00:00",
@@ -1508,6 +1486,17 @@
           "language": "en",
           "summary": "A further delay to the world’s first global carbon price for shipping, an industry that produces about 3% of global greenhouse gas emissions, leaves i",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/07/adaptation-au-changement-climatique-le-tour-de-passe-passe-du-gouvernement-pour-afficher-un-plan-a-50-milliards-d-euros_6819170_3244.html",
+          "published": "2026-12-07T20:53:00+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "La ministre de la transition écologique a annoncé, lundi, un plan sur cinq ans, sans crédits budgétaires supplémentaires pour 2027 et tributaire des r",
+          "image": "https://img.lemde.fr/2026/11/20/1222/0/8056/4028/644/322/60/0/f9979c6_ftp-1-qpn2nmkydbdf-2026-11-20t092629z-2079898043-rc2lroa5y0ql-rtrmadp-3-climate-cop31.JPG",
           "other_news": true
         },
         {

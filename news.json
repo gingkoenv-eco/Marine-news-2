@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:35:30.129408+00:00",
+  "generated_at": "2026-12-08T23:32:19.227804+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -33,7 +33,7 @@
           "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
           "link": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
           "published": "2026-12-08T19:00:02+00:00",
-          "source": "The Conversation",
+          "source": "The Conversation US",
           "type": "news",
           "language": "en",
           "summary": "The Arctic Report Card has been tracking changes in a region vital to the health of the entire planet for over 20 years. The US government tried to ca",
@@ -201,6 +201,17 @@
           "language": "en",
           "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
+          "link": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+          "published": "2026-12-08T23:25:15+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In southern Pakistan’s Sindh province, few riverine species carry as much cultural and culinary weight as the palla (Tenualosa ilisha), a migratory sh",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08101802/Palla-7-768x512.jpeg",
           "other_news": false
         },
         {
@@ -934,6 +945,17 @@
           "other_news": true
         },
         {
+          "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
+          "link": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
+          "published": "2026-12-08T22:03:27+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The global United Nations Water Conference is underway in Abu Dhabi through Dec. 10. While this year’s edition of this gathering won’t produce substan",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08004002/4008934960_62c4b6a992_c-768x492.jpg",
+          "other_news": true
+        },
+        {
           "title": "The mine that helped plunge Bougainville into war could now fund its self-governance",
           "link": "https://news.mongabay.com/2026/12/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance/",
           "published": "2026-12-07T15:04:27+00:00",
@@ -1251,17 +1273,6 @@
           "type": "news",
           "language": "en",
           "summary": "An environmental health expert whose University of Iowa team will be testing the air downwind of the detonation site explains the risks people, pets a",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "To get Americans to care about climate change, just call it climate change",
-          "link": "https://theconversation.com/to-get-americans-to-care-about-climate-change-just-call-it-climate-change-296481",
-          "published": "2026-11-13T15:05:35+00:00",
-          "source": "The Conversation US",
-          "type": "news",
-          "language": "en",
-          "summary": "Phrases like ‘climate crisis,’ ‘climate emergency’ or ‘climate justice’ used at COP31 might seem to escalate urgency, but a large survey shows they do",
           "image": null,
           "other_news": true
         },
@@ -1658,17 +1669,6 @@
           "type": "news",
           "language": "en",
           "summary": "The environmental costs of data center infrastructure disproportionately affect communities of color and are built on top of past racial inequalities.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
-          "link": "https://theconversation.com/first-images-from-nasas-roman-telescope-show-the-distant-cosmos-as-weve-never-seen-it-before-298247",
-          "published": "2026-12-07T23:33:19+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "The images are a gold mine for astronomers studying the evolution of the universe. And they’re just the start of what’s to come.",
           "image": null,
           "other_news": true
         },

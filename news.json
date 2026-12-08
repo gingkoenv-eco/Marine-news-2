@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:49:55.367147+00:00",
+  "generated_at": "2026-12-08T01:59:08.080148+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -590,6 +590,17 @@
           "language": "en",
           "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
+          "link": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+          "published": "2026-12-07T21:42:41+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canad",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07213528/Screenshot-2026-12-07-at-3.34.43-PM-768x512.png",
           "other_news": false
         },
         {
@@ -1610,6 +1621,17 @@
           "other_news": true
         },
         {
+          "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
+          "link": "https://theconversation.com/first-images-from-nasas-roman-telescope-show-the-distant-cosmos-as-weve-never-seen-it-before-298247",
+          "published": "2026-12-07T23:33:19+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The images are a gold mine for astronomers studying the evolution of the universe. And they’re just the start of what’s to come.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Why climate change keeps taking a back seat to other issues",
           "link": "https://theconversation.com/why-climate-change-keeps-taking-a-back-seat-to-other-issues-297975",
           "published": "2026-12-07T16:23:18+00:00",
@@ -1628,28 +1650,6 @@
           "type": "news",
           "language": "en",
           "summary": "By neglecting climate, the federal government is underestimating the pressures Canada will face in the months and years ahead.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
-          "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104",
-          "published": "2026-12-06T22:58:53+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Dumping millions of litres of surplus milk may require the dairy giant’s board to balance business logic with broader expectations about corporate res",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
-          "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477",
-          "published": "2026-12-06T22:37:26+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "The Melbourne to Sydney aviation route is one of the busiest in the world. But if self-driving electric cars arrived, more and more people would stay",
           "image": null,
           "other_news": true
         },

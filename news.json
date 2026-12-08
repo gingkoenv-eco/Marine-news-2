@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:28:45.092905+00:00",
+  "generated_at": "2026-12-08T19:35:30.129408+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -24,6 +24,19 @@
           "type": "news",
           "language": "en",
           "summary": "Economic incentives often encourage deforestation, overfishing and fossil fuel use, but instead of scrapping subsidies entirely, governments could ref",
+          "image": null,
+          "other_news": false
+        }
+      ],
+      "Polar & Reef Ecosystems & Resilience": [
+        {
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+          "link": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
+          "published": "2026-12-08T19:00:02+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The Arctic Report Card has been tracking changes in a region vital to the health of the entire planet for over 20 years. The US government tried to ca",
           "image": null,
           "other_news": false
         }
@@ -597,9 +610,9 @@
           "other_news": false
         },
         {
-          "title": "Un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du Marineland d’Antibes, qui juge le projet « non viable »",
+          "title": "Marineland d’Antibes : un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du parc animalier, qui juge le projet « non viable »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
-          "published": "2026-12-08T18:52:29+01:00",
+          "published": "2026-12-08T18:52:26+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -906,6 +919,17 @@
           "type": "news",
           "language": "en",
           "summary": "I have followed the talks for years as a policy expert and former climate envoy for Germany, and I’m seeing growing concern about the rising costs and",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
+          "link": "https://theconversation.com/workplace-bargaining-who-will-call-the-shots-on-employment-policy-in-coalition-negotiations-298103",
+          "published": "2026-12-08T19:09:40+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Minor parties will have significant influence over the future course of employment relations policy. Who wants what, and who has real power?",
           "image": null,
           "other_news": true
         },
@@ -1580,17 +1604,6 @@
           "language": "fr",
           "summary": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques",
           "image": "https://img.lemde.fr/2026/05/14/473/0/5676/2838/644/322/60/0/3e38490_upload-1-7omc0ugv7it1-000-94ma79q.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
-          "published": "2026-12-06T20:00:05+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Mond",
-          "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc0e248_upload-1-6oyyppysqvd6-frame-807.jpg",
           "other_news": true
         },
         {

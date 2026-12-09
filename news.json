@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:32:19.227804+00:00",
+  "generated_at": "2026-12-09T00:08:04.673600+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -618,6 +618,17 @@
           "language": "en",
           "summary": "Preliminary data show the world was 2.05°C warmer than pre-industrial times last month, with record ocean heat in the tropical Pacific adding to decad",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "La banquise arctique à son plus bas niveau, selon un rapport américain",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html",
+          "published": "2026-12-09T00:34:03+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "La contraction de la banquise, largement due au changement climatique, s’accompagne de terres inhabituellement vertes et d’une acidification des eaux",
+          "image": "https://img.lemde.fr/2025/03/27/672/0/8064/4032/644/322/60/0/05c9923_ftp-import-images-1-e6xkdun8m0ov-5439942-01-06.jpg",
           "other_news": false
         },
         {

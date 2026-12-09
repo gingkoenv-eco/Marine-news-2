@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:08:04.673600+00:00",
+  "generated_at": "2026-12-09T06:01:45.505866+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -401,17 +401,6 @@
           "other_news": false
         },
         {
-          "title": "Big wave surfers line up to ride ‘raw power of the Pacific’ during Super El Niño swells",
-          "link": "https://www.theguardian.com/us-news/2026/nov/16/big-wave-surfers-san-francisco-el-nino",
-          "published": "2026-11-16T23:01:28+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Fans dubbed the event ‘Monster Day’ as pro surfers tackled the storm-driven waves at Mavericks Beach, CaliforniaWhile this year’s Super El Niño storms",
-          "image": "https://i.guim.co.uk/img/media/d83994c899f06f6b3c9e6f669ab4527ee48b60fb/158_0_1583_1267/master/1583.jpg?width=140&quality=85&auto=format&fit=max&s=da0d5e6b0e06bec73903d85fa994f040",
-          "other_news": false
-        },
-        {
           "title": "The project mapping out NI's coastlines for future generations",
           "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T15:32:30+00:00",
@@ -577,17 +566,6 @@
           "other_news": false
         },
         {
-          "title": "Vortex polaire : une perturbation inédite qui pourrait rendre l'hiver glacial",
-          "link": "https://reporterre.net/Vortex-polaire-une-perturbation-inedite-qui-pourrait-rendre-l-hiver-glacial",
-          "published": "2026-11-30T14:00:00+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le vortex polaire, un tourbillon de vents froids au-dessus de l'Arctique, a connu une perturbation majeure début novembre. Un ph",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/levortexdupolenordbientotcheznousenfinpeutetre-637c8.jpg?1796047202",
-          "other_news": false
-        },
-        {
           "title": "Common dolphin sightings soar 80-fold off Hebrides as seas warm",
           "link": "https://oceanographicmagazine.com/news/common-dolphin-sightings-soar-80-fold-off-hebrides-as-seas-warm/",
           "published": "2026-12-07T16:13:53+00:00",
@@ -623,7 +601,7 @@
         {
           "title": "La banquise arctique à son plus bas niveau, selon un rapport américain",
           "link": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html",
-          "published": "2026-12-09T00:34:03+01:00",
+          "published": "2026-12-09T00:33:59+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -758,6 +736,17 @@
           "language": "en",
           "summary": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’A treaty document released ahead",
           "image": "https://i.guim.co.uk/img/media/4b3541f798e09dc81923055c26e86717a5abe124/0_70_2828_2263/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=f3f9aff2ecfa3b10c56cc30a8f5f9da6",
+          "other_news": true
+        },
+        {
+          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T01:21:51+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ee/live/cc7d2460-f32c-11f1-bdf3-0bcad70d3196.jpg",
           "other_news": true
         },
         {
@@ -945,6 +934,17 @@
           "other_news": true
         },
         {
+          "title": "Politics with Michelle Grattan: Bill Kelty on the need for Labor to change policy to help young people",
+          "link": "https://theconversation.com/politics-with-michelle-grattan-bill-kelty-on-the-need-for-labor-to-change-policy-to-help-young-people-298590",
+          "published": "2026-12-09T00:52:37+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Former leader of the trade union movement Bill Kelty joined us to walk us through his vision of an economic reset for Australia.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
           "link": "https://theconversation.com/workplace-bargaining-who-will-call-the-shots-on-employment-policy-in-coalition-negotiations-298103",
           "published": "2026-12-08T19:09:40+00:00",
@@ -979,6 +979,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+          "link": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+          "published": "2026-12-09T06:00:02+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’The collapse of the key Atlantic curr",
+          "image": "https://i.guim.co.uk/img/media/22ce7895feac6de7307bbc610d1fbf619b25f662/0_0_5866_4694/master/5866.jpg?width=140&quality=85&auto=format&fit=max&s=c6d6c2b756fa96cdf9b4ea56eca31340",
+          "other_news": true
+        },
         {
           "title": "World experts wargamed climate breakdown. Are we prepared? – podcast",
           "link": "https://www.theguardian.com/science/audio/2026/dec/08/world-leaders-wargamed-climate-breakdown-are-we-prepared-podcast",
@@ -1662,6 +1673,17 @@
           "other_news": true
         },
         {
+          "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
+          "link": "https://theconversation.com/murray-darling-review-finds-reforms-are-making-a-difference-but-climate-change-is-a-threat-298364",
+          "published": "2026-12-09T05:21:34+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "It is critical to ensure the sustainability of Australia’s most important river basin.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Climate management practices – why financial markets\npractically never reward them",
           "link": "https://theconversation.com/climate-management-practices-why-financial-markets-practically-never-reward-them-298612",
           "published": "2026-12-08T15:01:01+00:00",
@@ -1669,17 +1691,6 @@
           "type": "news",
           "language": "en",
           "summary": "A study of 298 large companies shows that only the most ambitious climate objectives to address environmental issues go hand in hand with better finan",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Data center burdens disproportionately fall on communities of color",
-          "link": "https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471",
-          "published": "2026-12-08T13:09:18+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "The environmental costs of data center infrastructure disproportionately affect communities of color and are built on top of past racial inequalities.",
           "image": null,
           "other_news": true
         },

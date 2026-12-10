@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:13:53.081408+00:00",
+  "generated_at": "2026-12-10T06:02:04.363959+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -102,6 +102,17 @@
     "Research & Science": {},
     "General News": {
       "Plastic & Ocean Pollution": [
+        {
+          "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+          "link": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+          "published": "2026-12-10T05:00:18+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
+          "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
+          "other_news": false
+        },
         {
           "title": "Mongabay’s Amazon microplastics series wins UN correspondents’ silver award",
           "link": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/",
@@ -237,19 +248,6 @@
           "other_news": false
         }
       ],
-      "Sustainable Fisheries": [
-        {
-          "title": "‘Huge experiment in biogeography’: US offshore windfarms are creating artificial reefs",
-          "link": "https://www.theguardian.com/us-news/2026/nov/18/offshore-wind-farms-artificial-reef-experiment-fishing-industry",
-          "published": "2026-11-18T14:00:04+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Scientists and fishers study how these ‘reefs’ and the creatures living on them are transforming the ocean floor – and what it means for the fishing i",
-          "image": "https://i.guim.co.uk/img/media/357c057ffd037975abe9fde2c30429a651d61667/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=a30e8f3fe5f441093f0f3cdfd6d9b71e",
-          "other_news": false
-        }
-      ],
       "Nature-Based Solutions & Restoration": [
         {
           "title": "Florida’s mangroves worth up to US$18 billion in coastal protection",
@@ -288,6 +286,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+          "published": "2026-12-10T05:19:46+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apartGet our b",
+          "image": "https://i.guim.co.uk/img/media/77b372c427ec2f679ea52cc2f5d88fdb9c902cdc/741_0_1836_1470/master/1836.jpg?width=140&quality=85&auto=format&fit=max&s=948fa304c760c0a1b71867f0ec312224",
+          "other_news": false
+        },
         {
           "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
           "link": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
@@ -374,17 +383,6 @@
           "language": "en",
           "summary": "Coastal cities race to prepare for possible historic floods colliding with El Niño conditions before busy travel weekIt has already been a rough year",
           "image": "https://i.guim.co.uk/img/media/a47eb19ae70cc87e3125f00f92121acfdefeac14/469_0_4688_3750/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=661b45eecb65d8ea0e37ab080931e384",
-          "other_news": false
-        },
-        {
-          "title": "‘The sea washed away trees, then a whole row of houses. I knew it was time to get out’ – This is climate breakdown",
-          "link": "https://www.theguardian.com/environment/ng-interactive/2026/nov/18/el-bosque-mexico-displaced-sea-level-this-is-climate-breakdown",
-          "published": "2026-11-18T12:00:58+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "She noticed the trees going first. Slowly she understood that the sea was going to take the whole village. This is Guadalupe Cobos Pacheco’s storyLoca",
-          "image": "https://i.guim.co.uk/img/media/e54b42e3182b9d75ff85764ea02eec507c78e210/355_599_2923_2339/master/2923.jpg?width=140&quality=85&auto=format&fit=max&s=b9726ed85f01a5355c0474b48ab9d202",
           "other_news": false
         },
         {
@@ -778,6 +776,17 @@
           "language": "fr",
           "summary": "Le nombre de batteries usagées et leurs pollutions explosent, alerte un rapport de l'ONU publié le 3 décembre. Et près de la moi",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260228__dpa-pa_260228-99-676622_dpai__v1__highres__volkswagen_1_-5eba3.jpg?1796274061",
+          "other_news": true
+        },
+        {
+          "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
+          "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
+          "published": "2026-12-10T05:00:00+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant de",
+          "image": null,
           "other_news": true
         },
         {
@@ -1638,17 +1647,6 @@
           "other_news": true
         },
         {
-          "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
-          "link": "https://vert.eco/rapports-de-force/en-indonesie-ils-se-battent-contre-le-plus-grand-projet-de-deforestation-au-monde-nous-sommes-un-pilier-de-la-lutte-contre-le-changement-climatique/",
-          "published": "2026-12-07T05:00:00+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "Il y a deux mois, le gouvernement indonésien avait promis de mettre un terme à la déforestation dans le district de Merauke, au sud-ouest de la Papoua",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
           "link": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
           "published": "2026-12-09T18:23:31+00:00",
@@ -1679,6 +1677,17 @@
           "language": "en",
           "summary": "Violence against women is old. What’s new is the machinery that normalizes the attitudes behind it: a networked ecosystem of influencers, forums and r",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Ghana could earn millions from verified reductions in deforestation",
+          "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+          "published": "2026-12-10T05:15:52+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an internationa",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-768x512.jpg",
           "other_news": true
         },
         {

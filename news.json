@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:30:54.630972+00:00",
+  "generated_at": "2026-12-10T02:59:47.169234+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -388,17 +388,6 @@
           "other_news": false
         },
         {
-          "title": "The project mapping out NI's coastlines for future generations",
-          "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T15:32:30+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5547/live/8d6f4610-ef2e-11f1-99b6-a35a62fa4264.jpg",
-          "other_news": false
-        },
-        {
           "title": "Quand les supercalculateurs aident à prévoir le dégel du pergélisol dans la forêt boréale",
           "link": "https://theconversation.com/quand-les-supercalculateurs-aident-a-prevoir-le-degel-du-pergelisol-dans-la-foret-boreale-294828",
           "published": "2026-12-09T15:13:51+00:00",
@@ -683,17 +672,6 @@
           "summary": "KABAENA, Indonesia — The lagoons and deep water off the north shore of Kabaena Island have long provided a healthy living here in Baliara village. But",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07102921/Foto-Drone_WALHI-Sultra_Penambangan-Nikel-di-Kabaena-1-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
-          "link": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
-          "published": "2026-12-07T21:42:41+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canad",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07213528/Screenshot-2026-12-07-at-3.34.43-PM-768x512.png",
-          "other_news": false
         }
       ]
     },
@@ -756,17 +734,6 @@
           "language": "en",
           "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2834/live/1dfae980-f229-11f1-9783-c7064e7ae82a.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Otters make 'remarkable' return to rivers after 50 years",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T06:30:24+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cd8/live/5cf90190-f20f-11f1-a094-5fdc692f3e33.jpg",
           "other_news": true
         },
         {
@@ -986,6 +953,28 @@
           "language": "en",
           "summary": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings",
           "image": "https://i.guim.co.uk/img/media/a5af3b79b9cab3ac80dea720738690cda8ef2125/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=e2d08ed20627d2b792464edf3c94cf1d",
+          "other_news": true
+        },
+        {
+          "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+          "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T00:31:09+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
+          "other_news": true
+        },
+        {
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T00:27:23+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
           "other_news": true
         },
         {
@@ -1704,14 +1693,14 @@
           "other_news": true
         },
         {
-          "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
-          "link": "https://theconversation.com/murray-darling-review-finds-reforms-are-making-a-difference-but-climate-change-is-a-threat-298364",
-          "published": "2026-12-09T05:21:34+00:00",
-          "source": "The Conversation",
+          "title": "APP’s expanding pulp mill raises fears of more forest loss and fires in Indonesia",
+          "link": "https://news.mongabay.com/2026/12/apps-expanding-pulp-mill-raises-fears-of-more-forest-loss-and-fires-in-indonesia/",
+          "published": "2026-12-10T02:26:05+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "It is critical to ensure the sustainability of Australia’s most important river basin.",
-          "image": null,
+          "summary": "As Indonesia’s largest pulp producer prepares to expand its flagship mill in South Sumatra, environmental groups warn that rising demand for wood coul",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2017/07/17151338/riau_5260-768x512.jpg",
           "other_news": true
         },
         {

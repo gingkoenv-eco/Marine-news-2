@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:46:37.845226+00:00",
+  "generated_at": "2026-12-11T00:17:39.858756+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -190,17 +190,6 @@
           "language": "en",
           "summary": "In mid-August, Hurricane Lala roared along the western coast of Hawai‘i, the big island in the archipelago. It didn’t make landfall, but it triggered",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09112620/BANNER-a.-%C2%A9-Neptune-X-JuanfraGarcia-Ruiz-Esparza-original-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
-          "link": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-          "published": "2026-12-09T11:35:56+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Two commercially harvested species of sea cucumber may live decades longer than previously known, according to a pair of recent studies conducted in t",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08133449/a.-%C2%A9-Sue-Churchill-original-768x512.jpg",
           "other_news": false
         }
       ],
@@ -803,6 +792,17 @@
           "other_news": true
         },
         {
+          "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
+          "link": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+          "published": "2026-12-10T22:44:15+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "A new assessment of more than 1,500 plants for the IUCN Red List revealed that many species are threatened with conservation challenges including ille",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10223336/stocksnap-people-2603321-768x512.jpg",
+          "other_news": true
+        },
+        {
           "title": "Human rights must be at the center of climate and biodiversity agreements (commentary)",
           "link": "https://news.mongabay.com/2026/12/human-rights-must-be-at-the-center-of-climate-and-biodiversity-agreements-commentary/",
           "published": "2026-12-09T20:07:39+00:00",
@@ -941,7 +941,7 @@
           "type": "news",
           "language": "en",
           "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
           "other_news": true
         },
         {
@@ -1778,17 +1778,6 @@
           "language": "en",
           "summary": "As Indonesia’s largest pulp producer prepares to expand its flagship mill in South Sumatra, environmental groups warn that rising demand for wood coul",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2017/07/17151338/riau_5260-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
-          "link": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
-          "published": "2026-12-09T12:00:58+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In 2017, researchers mapped the chemical makeup of Peru’s Andean-Amazonian forests using aerial scans, providing an in-depth look at how these areas d",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07191708/Image_4-768x512.png",
           "other_news": true
         }
       ]

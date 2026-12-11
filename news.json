@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:17:39.858756+00:00",
+  "generated_at": "2026-12-11T05:52:16.741288+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -180,17 +180,6 @@
           "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
           "other_news": false
-        },
-        {
-          "title": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
-          "link": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
-          "published": "2026-12-09T16:32:10+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In mid-August, Hurricane Lala roared along the western coast of Hawai‘i, the big island in the archipelago. It didn’t make landfall, but it triggered",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09112620/BANNER-a.-%C2%A9-Neptune-X-JuanfraGarcia-Ruiz-Esparza-original-768x512.jpg",
-          "other_news": false
         }
       ],
       "Nature-Based Solutions & Restoration": [
@@ -203,17 +192,6 @@
           "language": "en",
           "summary": "A new valuation finds Florida's coastal forests add billions to home values by shielding them from storm floods – an approach researchers hope will dr",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "In Brazil, restoration projects help communities lead on conservation",
-          "link": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-          "published": "2026-12-09T14:00:39+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Only the eldest in Tutóia remember the lushness of the mangroves and the wildlife beeming within, before the forests were largely cleared to make way",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03142010/1-1-768x512.jpg",
           "other_news": false
         }
       ],
@@ -580,17 +558,6 @@
           "summary": "Dugongs glide through the warm, shallow waters of the Persian Gulf, steering their rotund bodies with smooth sweeps of their paddle-like flippers. Lik",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09203323/Dugongs_Photo3-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Can blackouts happen underwater too?",
-          "link": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/",
-          "published": "2026-12-09T12:45:21+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Scientists have identified a new threat to the oceans: dark waves. Marine dark waves are sudden, yet intense, bouts of underwater darkness. They are c",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09124429/Mongabay_Thumbnail_DarkWave_Featured-338x512.jpg",
-          "other_news": false
         }
       ]
     },
@@ -744,17 +711,6 @@
           "summary": "Port Pirie’s lead smelter is a major employer – but the problem of lead pollution has not been solved.",
           "image": null,
           "other_news": true
-        },
-        {
-          "title": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’",
-          "link": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster/",
-          "published": "2026-12-09T13:07:55+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In early September, employees at a post office in the Southern Brazilian state of Paraná came across a strange piece of mail: plastic boxes containing",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09104454/gecko_iterat-768x471.png",
-          "other_news": true
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -789,6 +745,17 @@
           "language": "en",
           "summary": "American pikas are predicted to disappear from some regions due to climate change effects. But the species may weather these effects in other regions.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
+          "link": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/",
+          "published": "2026-12-11T05:09:24+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, r",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11050853/RED_PANDA_optimized_4000-768x512.jpeg",
           "other_news": true
         },
         {
@@ -895,17 +862,6 @@
           "type": "news",
           "language": "en",
           "summary": "I have followed the talks for years as a policy expert and former climate envoy for Germany, and I’m seeing growing concern about the rising costs and",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Grattan on Friday: The Albanese government needs a ‘reset’ in Indigenous policy after years of failure",
-          "link": "https://theconversation.com/grattan-on-friday-the-albanese-government-needs-a-reset-in-indigenous-policy-after-years-of-failure-298505",
-          "published": "2026-12-10T07:29:19+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "As things stand, the legacy of the Albanese government in Indigenous affairs risks being seen as one of over-ambition that crashed.",
           "image": null,
           "other_news": true
         }
@@ -1612,7 +1568,7 @@
           "type": "news",
           "language": "fr",
           "summary": "Grâce à une ambitieuse politique d’installation d’énergies renouvelables et au ralentissement de son économie, Pékin parvient à contenir ses émissions",
-          "image": "https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg",
+          "image": "https://img.lemde.fr/2026/11/05/259/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg",
           "other_news": true
         },
         {
@@ -1646,17 +1602,6 @@
           "language": "fr",
           "summary": "La moitié des personnes touchées vivent en Afrique mais d’autres zones, comme les Caraïbes et l’Amérique du Sud, sont concernées. Ces températures inh",
           "image": "https://img.lemde.fr/2026/12/08/1000/0/6000/3000/644/322/60/0/0703bb8_ftp-1-ha7ap4gydgyj-2026-12-08t193037z-164098636-rc2p3pau8esy-rtrmadp-3-brazil-environment-drought.JPG",
-          "other_news": true
-        },
-        {
-          "title": "Les emballages en plastique à usage unique sont aujourd’hui « beaucoup plus nombreux » qu’au début des deux mandats d’Emmanuel Macron, dénoncent des ONG",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/09/les-emballages-en-plastique-a-usage-unique-sont-aujourd-hui-beaucoup-plus-nombreux-qu-au-debut-des-deux-mandats-d-emmanuel-macron-denoncent-des-ong_6819762_3244.html",
-          "published": "2026-12-09T10:02:43+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Trois associations de défense de l’environnement estiment que le poids total de ce type d’emballage a augmenté de 4 % entre 2018 et 2025.",
-          "image": "https://img.lemde.fr/2026/05/19/677/0/6000/3000/644/322/60/0/46253a5_ftp-1-h5fszjyh1tfq-5079011-01-06.jpg",
           "other_news": true
         },
         {
@@ -1734,6 +1679,17 @@
           "language": "en",
           "summary": "A new UN index ranks 152 countries on how people live with and care for nature. But it overlooks some of the ways African communities protect wildlife",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+          "link": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
+          "published": "2026-12-11T00:46:43+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar p",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11001331/JET03283-768x512.jpeg",
           "other_news": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:34:44.296053+00:00",
+  "generated_at": "2026-12-12T22:12:28.225566+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -364,6 +364,28 @@
           "other_news": false
         },
         {
+          "title": "Investigation after hundreds of fish found dead",
+          "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T15:02:22+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Comment identifier les refuges climatiques marins, essentiels à la préservation des océans du monde entier ?",
+          "link": "https://theconversation.com/comment-identifier-les-refuges-climatiques-marins-essentiels-a-la-preservation-des-oceans-du-monde-entier-297857",
+          "published": "2026-12-12T08:46:26+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Les «&nbsp;refuges climatiques&nbsp;» jouent un rôle essentiel dans la préservation des océans en offrant des havres de sécurité à la biodiversité, qu",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Quand les supercalculateurs aident à prévoir le dégel du pergélisol dans la forêt boréale",
           "link": "https://theconversation.com/quand-les-supercalculateurs-aident-a-prevoir-le-degel-du-pergelisol-dans-la-foret-boreale-294828",
           "published": "2026-12-09T15:13:51+00:00",
@@ -518,13 +540,13 @@
           "other_news": false
         },
         {
-          "title": "«Le caca d’animaux marins, c’est de l’or !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
+          "title": "«Dans la mer, il n’y a que des ressources !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
           "link": "https://vert.eco/biodiversite/le-caca-danimaux-marins-cest-de-lor-sur-lile-de-re-cet-ancien-ingenieur-experimente-la-permaculture-marine/",
           "published": "2026-12-11T08:58:57+00:00",
           "source": "Vert Eco Articles",
           "type": "news",
           "language": "fr",
-          "summary": "Thomas Miard développe sur d’anciens marais salants une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les",
+          "summary": "Thomas Miard développe sur d’anciens bassins ostréicoles une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter",
           "image": null,
           "other_news": false
         },
@@ -1519,6 +1541,28 @@
           "other_news": true
         },
         {
+          "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+          "published": "2026-12-12T21:29:18+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et,",
+          "image": "https://img.lemde.fr/2025/03/15/766/0/5500/2750/644/322/60/0/0a816ef_ftp-import-images-1-cbra9hljjh5e-2025-03-15t100420z-356713756-rc2o5dazj79p-rtrmadp-3-climate-change-rwe-peru.JPG",
+          "other_news": true
+        },
+        {
+          "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
+          "published": "2026-12-12T17:00:03+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que le",
+          "image": "https://img.lemde.fr/2026/12/11/424/0/5083/2541/644/322/60/0/765e2e4_upload-1-61xwb74mfr0f-maxnewsspecialtwo778099.jpg",
+          "other_news": true
+        },
+        {
           "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
           "link": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
           "published": "2026-12-12T07:00:11+01:00",
@@ -1552,17 +1596,6 @@
           "other_news": true
         },
         {
-          "title": "Il y a environ 1 360 loups en France : une augmentation soudaine de 25 % qui suscite le scepticisme des associations environnementales",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/10/il-y-a-environ-1-360-loups-en-france-une-augmentation-soudaine-de-25-qui-suscite-le-scepticisme-des-associations-environnementales_6820315_3244.html",
-          "published": "2026-12-10T12:06:01+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "L’évaluation annuelle effectuée par l’Office français de la biodiversité indique une progression forte de la population, une hausse significative qui",
-          "image": "https://img.lemde.fr/2026/12/10/131/0/1571/785/644/322/60/0/7ccfcbe_upload-1-vwrfjs0p7qsf-afp-20230201-33894gm-v1-highres-franceenvironmentanimalwolf.jpg",
-          "other_news": true
-        },
-        {
           "title": "IA partout, écologie nulle part : l’impact environnemental des data centers, angle mort des candidats à la présidentielle",
           "link": "https://vert.eco/chaleurs-actuelles/ia-partout-ecologie-nulle-part-limpact-environnemental-des-data-centers-angle-mort-des-candidats-a-la-presidentielle/",
           "published": "2026-12-09T16:00:00+00:00",
@@ -1581,17 +1614,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Dans son documentaire, en salles ce mercredi, le réalisateur Benjamin Weiss raconte le long parcours judiciaire de retraitées suisses qui ont attaqué",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Présidentielle 2027 : La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d’euros",
-          "link": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
-          "published": "2026-12-08T16:56:29+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "En vue de l’élection présidentielle de 2027, le mouvement de Jean-Luc Mélenchon publie ce mardi son plan d’investissement pour réparer les écosystèmes",
           "image": null,
           "other_news": true
         },

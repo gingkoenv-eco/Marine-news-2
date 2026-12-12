@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:01:39.418280+00:00",
+  "generated_at": "2026-12-12T06:34:44.296053+00:00",
   "categories": {
     "Politics & Policy": {
       "Plastic & Ocean Pollution": [
@@ -1516,6 +1516,17 @@
           "language": "en",
           "summary": "The forecaster expects global temperatures to reach 1.7°C above pre-industrial levels next year, with a record-breaking Pacific El Niño adding to the",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+          "published": "2026-12-12T07:00:11+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’ép",
+          "image": "https://img.lemde.fr/2026/12/09/393/0/5574/2787/644/322/60/0/94ff41c_upload-1-dspcd1tcvbzn-2026-04-24t050156z-1050311995-rc20dkalf28m-rtrmadp-3-britain-data-centers-power.JPG",
           "other_news": true
         },
         {

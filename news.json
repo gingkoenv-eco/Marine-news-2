@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:25:18.373334+00:00",
+  "generated_at": "2026-12-14T06:01:57.479528+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -372,6 +372,17 @@
           "language": "en",
           "summary": "Coastal cities race to prepare for possible historic floods colliding with El Niño conditions before busy travel weekIt has already been a rough year",
           "image": "https://i.guim.co.uk/img/media/a47eb19ae70cc87e3125f00f92121acfdefeac14/469_0_4688_3750/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=661b45eecb65d8ea0e37ab080931e384",
+          "other_news": false
+        },
+        {
+          "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+          "link": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T05:59:52+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d8/live/9773e950-f554-11f1-a3b0-edb0cfb0b68a.jpg",
           "other_news": false
         },
         {
@@ -1552,6 +1563,17 @@
           "other_news": true
         },
         {
+          "title": "Pesticides : comment la toxicité du fluazinam pour le développement du cerveau a été dissimulée pendant plus de quinze ans",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/14/pesticides-comment-la-toxicite-du-fluazinam-pour-le-developpement-du-cerveau-a-ete-dissimulee-pendant-plus-de-quinze-ans_6821519_3244.html",
+          "published": "2026-12-14T06:30:06+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Une étude publiée dans la revue « Environmental Health » illustre de manière saisissante les failles du système européen d’évaluation des risques des",
+          "image": "https://img.lemde.fr/2026/12/13/131/0/2091/1045/644/322/60/0/3ae3038_upload-1-kgjv6caj5m6l-le-monde-pesticides-fluazinam-illus-hd.jpg",
+          "other_news": true
+        },
+        {
           "title": "Le Pérou a perdu près de 60 % de sa surface glaciaire en soixante-deux ans en raison du réchauffement climatique, selon le ministère de l’environnement",
           "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
           "published": "2026-12-12T21:29:18+01:00",
@@ -1585,17 +1607,6 @@
           "other_news": true
         },
         {
-          "title": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
-          "published": "2026-12-10T19:48:57+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique n",
-          "image": "https://img.lemde.fr/2026/12/10/604/0/7254/3627/644/322/60/0/0fd9e8b_upload-1-m0m08ukz1uhv-afp-20260312-a2yg9cp-v3-highres-franceenergynuclear.jpg",
-          "other_news": true
-        },
-        {
           "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
           "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
           "published": "2026-12-13T06:00:00+00:00",
@@ -1618,17 +1629,6 @@
           "other_news": true
         },
         {
-          "title": "«Trop chaud ! Le combat des Aînées pour le climat» : le docu qui retrace la bataille judiciaire historique de retraitées suisses",
-          "link": "https://vert.eco/culture/trop-chaud-le-combat-des-ainees-pour-le-climat-le-docu-qui-retrace-la-bataille-judiciaire-historique-de-retraitees-suisses/",
-          "published": "2026-12-09T10:14:09+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "Dans son documentaire, en salles ce mercredi, le réalisateur Benjamin Weiss raconte le long parcours judiciaire de retraitées suisses qui ont attaqué",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "One of the strongest El Niños on record is about to peak. What can science tell us about it?",
           "link": "https://theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818",
           "published": "2026-12-13T18:43:23+00:00",
@@ -1637,6 +1637,17 @@
           "language": "en",
           "summary": "Climate experts explain what we currently know about the El Niño forming in the Pacific.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+          "link": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+          "published": "2026-12-14T04:18:31+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14041411/OT_DEFORESTATION_-PT-INDOSUBUR-SUKSES-MAKMUR_SEPTEMBER-2026_01-1-768x512.jpg",
           "other_news": true
         },
         {
@@ -1681,17 +1692,6 @@
           "language": "en",
           "summary": "In El Silencio Nature Reserve in Colombia, rangers occasionally stumble upon a paw print freshly pressed into the damp rainforest floor, a rare sign o",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10165024/eDNA_photo4_DNAsampling-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "What ‘transition sovereignty’ means for Africa: Interview with sociologist Oludele Solaja",
-          "link": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja/",
-          "published": "2026-12-10T14:35:37+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Africa is at the center of the global rush for critical minerals as energy transition is said to require increasing amounts of copper, cobalt, lithium",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10082101/Mine_boy-1200x800-1-768x512.jpeg",
           "other_news": true
         }
       ]

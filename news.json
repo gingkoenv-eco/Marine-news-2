@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:54:38.661064+00:00",
+  "generated_at": "2026-12-14T03:46:21.118427+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -167,6 +167,17 @@
           "type": "news",
           "language": "en",
           "summary": "Two decades of Environment Agency surveys suggest conditions for resident fish are improving, while species that migrate between rivers and the sea co",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
+          "link": "https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463",
+          "published": "2026-12-13T22:22:00+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The toothed dolphin fossil is the first from the southern hemisphere and reveals a new species with a different skull shape and limited ability to use",
           "image": null,
           "other_news": false
         },
@@ -1200,6 +1211,17 @@
           "other_news": true
         },
         {
+          "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+          "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+          "published": "2026-12-14T01:01:00+00:00",
+          "source": "Carbonbrief",
+          "type": "news",
+          "language": "en",
+          "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor&#8230;\nThe post Analysis:",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
           "link": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
           "published": "2026-12-11T12:36:10+00:00",
@@ -1218,17 +1240,6 @@
           "type": "news",
           "language": "en",
           "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;\nThe post UN land r",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
-          "link": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
-          "published": "2026-11-24T17:06:20+00:00",
-          "source": "Carbonbrief",
-          "type": "news",
-          "language": "en",
-          "summary": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live&#8230;\nThe post CB Live: Carbon",
           "image": null,
           "other_news": true
         },
@@ -1442,6 +1453,17 @@
           "other_news": true
         },
         {
+          "title": "Cidre, comté, champagne... Les produits d'origine protégée sont affectés par le dérèglement climatique",
+          "link": "https://reporterre.net/Cidre-comte-champagne-Les-produits-d-origine-protegee-sont-affectes-par-le-dereglement",
+          "published": "2026-12-13T23:30:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Champagne, crémant, comté… Le changement climatique pourrait (aussi) ruiner nos repas de fête. Une analyse de l'Energy and Clima",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH468/durdecomtesurlavenir-98e43.jpg?1796990068",
+          "other_news": true
+        },
+        {
           "title": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
           "link": "https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte",
           "published": "2026-12-11T17:54:07+00:00",
@@ -1626,6 +1648,17 @@
           "language": "en",
           "summary": "Climate experts explain what we currently know about the El Niño forming in the Pacific.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
+          "link": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
+          "published": "2026-12-14T00:45:24+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country s",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11062535/Amanullah_Porag2_holding_banner_COP31_calling_on_countries_to_resist_petrodollar_interests-768x512.jpg",
           "other_news": true
         },
         {

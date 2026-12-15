@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:03:55.452350+00:00",
+  "generated_at": "2026-12-15T10:50:52.717074+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -711,6 +711,17 @@
           "other_news": true
         },
         {
+          "title": "Indonesia is rich in nature, but Indonesians aren’t living well with it",
+          "link": "https://theconversation.com/indonesia-is-rich-in-nature-but-indonesians-arent-living-well-with-it-298245",
+          "published": "2026-12-15T10:03:18+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "A new UN Index shows Indonesia falls short on access to urban space, protecting habitats and living alongside wildlife.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
           "link": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/",
           "published": "2026-12-11T05:09:24+00:00",
@@ -781,6 +792,17 @@
           "type": "news",
           "language": "en",
           "summary": "A recent Trump administration policy change was based on incorrect assumptions about consumers’ views on fuel efficiency and convenience.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Sweden made history with its feminist foreign policy – a decade later it’s gone",
+          "link": "https://theconversation.com/sweden-made-history-with-its-feminist-foreign-policy-a-decade-later-its-gone-298170",
+          "published": "2026-12-15T09:48:39+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Sweden launched the world’s first official feminist foreign policy in 2014.",
           "image": null,
           "other_news": true
         },

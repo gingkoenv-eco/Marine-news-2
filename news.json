@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:46:06.323397+00:00",
+  "generated_at": "2026-12-15T03:44:41.792734+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -24,17 +24,6 @@
           "type": "news",
           "language": "en",
           "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "India ratifies High Seas Treaty weeks before first global meeting",
-          "link": "https://oceanographicmagazine.com/news/india-ratifies-high-seas-treaty-weeks-before-first-global-meeting/",
-          "published": "2026-12-11T16:29:12+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "India has formally joined the UN agreement to protect marine life on the high seas, securing a voice as countries prepare to decide how the treaty wil",
           "image": null,
           "other_news": false
         },
@@ -90,24 +79,13 @@
           "other_news": false
         },
         {
-          "title": "Florida’s ivory tree coral reefs face return of shrimp trawlers",
-          "link": "https://oceanographicmagazine.com/news/floridas-ivory-tree-coral-reefs-face-return-of-shrimp-trawlers/",
-          "published": "2026-12-14T16:14:32+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A petition seeks Endangered Species Act protection for Florida's ivory tree coral, whose deepwater reefs have shrunk about 90%, as federal managers we",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
-          "link": "https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463",
-          "published": "2026-12-13T22:22:00+00:00",
+          "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
+          "link": "https://theconversation.com/from-tim-winton-to-fiona-stanley-writers-rally-for-scott-reef-297991",
+          "published": "2026-12-15T01:16:08+00:00",
           "source": "The Conversation",
           "type": "news",
           "language": "en",
-          "summary": "The toothed dolphin fossil is the first from the southern hemisphere and reveals a new species with a different skull shape and limited ability to use",
+          "summary": "A new book of essays, poetry and photography celebrates the marine diversity of this WA reef where coral are thriving.",
           "image": null,
           "other_news": false
         },
@@ -181,17 +159,6 @@
         }
       ],
       "Polar & Reef Ecosystems & Resilience": [
-        {
-          "title": "Pacific Arctic acidifying up to four times faster than the global ocean",
-          "link": "https://oceanographicmagazine.com/news/pacific-arctic-acidifying-up-to-four-times-faster-than-the-global-ocean/",
-          "published": "2026-12-14T12:39:06+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "The Pacific Arctic is acidifying up to four times faster than the global ocean, the Arctic Report Card finds, with corrosive waters potentially threat",
-          "image": null,
-          "other_news": false
-        },
         {
           "title": "700,000-year-old poop reveals the Arctic’s lost world",
           "link": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
@@ -459,28 +426,6 @@
           "other_news": false
         },
         {
-          "title": "How much warming would tip Antarctica’s largest ice shelves?",
-          "link": "https://oceanographicmagazine.com/news/how-much-warming-would-tip-antarcticas-largest-ice-shelves/",
-          "published": "2026-12-11T10:00:25+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Antarctica's two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds,",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Seabird protections factor in Scotland’s floating wind farm consent",
-          "link": "https://oceanographicmagazine.com/news/seabird-protections-factor-in-scotlands-floating-wind-farm-consent/",
-          "published": "2026-12-09T14:52:31+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "The 265-turbine Ossian project off Aberdeenshire has been given consent, but fishermen say ministers are approving giant developments without weighing",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas",
           "link": "https://vert.eco/politique/la-france-nous-meprise-dans-les-sondages-les-francais-doutre-mer-nexistent-pas/",
           "published": "2026-12-14T09:21:25+00:00",
@@ -700,17 +645,6 @@
           "other_news": true
         },
         {
-          "title": "Green turtle protections stalled as conservationists take US to court",
-          "link": "https://oceanographicmagazine.com/news/green-turtle-protections-stalled-as-conservationists-take-us-to-court/",
-          "published": "2026-12-10T16:33:16+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Two conservation groups have sued US wildlife agencies over habitat protections for six green turtle populations, covering nesting beaches, feeding gr",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
           "link": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/",
           "published": "2026-12-11T05:09:24+00:00",
@@ -815,8 +749,8 @@
           "source": "The Guardian Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013Sign up for climate and en",
-          "image": "https://i.guim.co.uk/img/media/0a91a1cf45a8989581af3d059ef59596cff93c05/146_0_1573_1258/master/1573.jpg?width=140&quality=85&auto=format&fit=max&s=481f8a55b3d39aac6c19c4e0603a26c7",
+          "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and e",
+          "image": "https://i.guim.co.uk/img/media/77bdab8558ea254c07d225d27090280a31527ded/0_75_2254_1802/master/2254.jpg?width=140&quality=85&auto=format&fit=max&s=06a19cf8792bed0172771848fa22d1b9",
           "other_news": true
         },
         {
@@ -1293,39 +1227,6 @@
           "other_news": true
         },
         {
-          "title": "New Zealand’s climate plan ruled unlawful by High Court",
-          "link": "https://oceanographicmagazine.com/news/new-zealands-climate-plan-ruled-unlawful-by-high-court/",
-          "published": "2026-12-14T15:08:26+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A judge has found the government’s plan to cut emissions to 2030 too weak to give confidence that the country will stay within its legal carbon budget",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Green turtle’s recovery hides struggling populations, experts warn",
-          "link": "https://oceanographicmagazine.com/news/green-turtles-recovery-hides-struggling-populations-experts-warn/",
-          "published": "2026-12-11T16:00:27+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A year after green turtles were declared Least Concern, turtle specialists say several regional populations are still declining, as conservation group",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "‘Virtually certain’ 2027 hottest year yet, as emissions reach record levels",
-          "link": "https://oceanographicmagazine.com/news/virtually-certain-2027-hottest-year-yet-as-emissions-reach-record-levels/",
-          "published": "2026-12-10T13:52:03+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "The forecaster expects global temperatures to reach 1.7°C above pre-industrial levels next year, with a record-breaking Pacific El Niño adding to the",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "VIDEO. Peut-on se débarasser des aliments ultra-transformés ?",
           "link": "https://www.lemonde.fr/videos/video/2026/12/14/peut-on-se-debarrasser-des-aliments-ultratransformes_6821607_1669088.html",
           "published": "2026-12-14T18:07:57+01:00",
@@ -1422,6 +1323,17 @@
           "language": "en",
           "summary": "From cybersecurity failures to changes in environmental approvals, six academics explain the big moves in the legal landscape in 2026.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
+          "link": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
+          "published": "2026-12-15T03:00:01+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "KANCHANABURI &#38; RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14103356/IMG_8783-resized-768x512.jpg",
           "other_news": true
         },
         {

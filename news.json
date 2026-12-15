@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:44:41.792734+00:00",
+  "generated_at": "2026-12-15T06:01:05.563489+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -24,6 +24,17 @@
           "type": "news",
           "language": "en",
           "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "India ratifies High Seas Treaty weeks before first global meeting",
+          "link": "https://oceanographicmagazine.com/news/india-ratifies-high-seas-treaty-weeks-before-first-global-meeting/",
+          "published": "2026-12-11T16:29:12+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "India has formally joined the UN agreement to protect marine life on the high seas, securing a voice as countries prepare to decide how the treaty wil",
           "image": null,
           "other_news": false
         },
@@ -75,6 +86,17 @@
           "type": "news",
           "language": "en",
           "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise:",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Florida’s ivory tree coral reefs face return of shrimp trawlers",
+          "link": "https://oceanographicmagazine.com/news/floridas-ivory-tree-coral-reefs-face-return-of-shrimp-trawlers/",
+          "published": "2026-12-14T16:14:32+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A petition seeks Endangered Species Act protection for Florida's ivory tree coral, whose deepwater reefs have shrunk about 90%, as federal managers we",
           "image": null,
           "other_news": false
         },
@@ -159,6 +181,17 @@
         }
       ],
       "Polar & Reef Ecosystems & Resilience": [
+        {
+          "title": "Pacific Arctic acidifying up to four times faster than the global ocean",
+          "link": "https://oceanographicmagazine.com/news/pacific-arctic-acidifying-up-to-four-times-faster-than-the-global-ocean/",
+          "published": "2026-12-14T12:39:06+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The Pacific Arctic is acidifying up to four times faster than the global ocean, the Arctic Report Card finds, with corrosive waters potentially threat",
+          "image": null,
+          "other_news": false
+        },
         {
           "title": "700,000-year-old poop reveals the Arctic’s lost world",
           "link": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
@@ -426,6 +459,28 @@
           "other_news": false
         },
         {
+          "title": "How much warming would tip Antarctica’s largest ice shelves?",
+          "link": "https://oceanographicmagazine.com/news/how-much-warming-would-tip-antarcticas-largest-ice-shelves/",
+          "published": "2026-12-11T10:00:25+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Antarctica's two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds,",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Seabird protections factor in Scotland’s floating wind farm consent",
+          "link": "https://oceanographicmagazine.com/news/seabird-protections-factor-in-scotlands-floating-wind-farm-consent/",
+          "published": "2026-12-09T14:52:31+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The 265-turbine Ossian project off Aberdeenshire has been given consent, but fishermen say ministers are approving giant developments without weighing",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas",
           "link": "https://vert.eco/politique/la-france-nous-meprise-dans-les-sondages-les-francais-doutre-mer-nexistent-pas/",
           "published": "2026-12-14T09:21:25+00:00",
@@ -610,14 +665,14 @@
           "other_news": true
         },
         {
-          "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
-          "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
-          "published": "2026-12-10T05:00:00+00:00",
-          "source": "Vert Eco Articles",
+          "title": "Pesticides : comment les pouvoirs publics « normalisent » peu à peu la pollution de l’eau potable",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
+          "published": "2026-12-15T06:00:30+01:00",
+          "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant de",
-          "image": null,
+          "summary": "Une eau potable non conforme qui redevient réglementaire : c’est notamment le résultat des changements opérés par l’Agence nationale de sécurité sanit",
+          "image": "https://img.lemde.fr/2026/12/14/203/0/2138/1069/644/322/60/0/3a1d039_upload-1-2slxuntshy7y-image0-21.jpeg",
           "other_news": true
         }
       ],
@@ -642,6 +697,28 @@
           "language": "en",
           "summary": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Green turtle protections stalled as conservationists take US to court",
+          "link": "https://oceanographicmagazine.com/news/green-turtle-protections-stalled-as-conservationists-take-us-to-court/",
+          "published": "2026-12-10T16:33:16+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Two conservation groups have sued US wildlife agencies over habitat protections for six green turtle populations, covering nesting beaches, feeding gr",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Comment on a construit un habitat collectif sans artificialiser",
+          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/15/comment-on-a-construit-un-habitat-collectif-sans-artificialiser_6821766_6125299.html",
+          "published": "2026-12-15T05:15:12+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. Aujourd’hui,",
+          "image": "https://img.lemde.fr/2026/12/09/251/0/2997/1498/644/322/60/0/ba013a0_upload-1-qa1veutxfrrn-lqn-024.jpeg",
           "other_news": true
         },
         {
@@ -750,7 +827,7 @@
           "type": "news",
           "language": "en",
           "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and e",
-          "image": "https://i.guim.co.uk/img/media/77bdab8558ea254c07d225d27090280a31527ded/0_75_2254_1802/master/2254.jpg?width=140&quality=85&auto=format&fit=max&s=06a19cf8792bed0172771848fa22d1b9",
+          "image": "https://i.guim.co.uk/img/media/d15293f73bc5fdfe689beafc5ffba1967457b1f8/409_370_2466_1972/master/2466.jpg?width=140&quality=85&auto=format&fit=max&s=961df72e5765805ea3f156d674a8148f",
           "other_news": true
         },
         {
@@ -1227,6 +1304,50 @@
           "other_news": true
         },
         {
+          "title": "New Zealand’s climate plan ruled unlawful by High Court",
+          "link": "https://oceanographicmagazine.com/news/new-zealands-climate-plan-ruled-unlawful-by-high-court/",
+          "published": "2026-12-14T15:08:26+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A judge has found the government’s plan to cut emissions to 2030 too weak to give confidence that the country will stay within its legal carbon budget",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Green turtle’s recovery hides struggling populations, experts warn",
+          "link": "https://oceanographicmagazine.com/news/green-turtles-recovery-hides-struggling-populations-experts-warn/",
+          "published": "2026-12-11T16:00:27+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A year after green turtles were declared Least Concern, turtle specialists say several regional populations are still declining, as conservation group",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "‘Virtually certain’ 2027 hottest year yet, as emissions reach record levels",
+          "link": "https://oceanographicmagazine.com/news/virtually-certain-2027-hottest-year-yet-as-emissions-reach-record-levels/",
+          "published": "2026-12-10T13:52:03+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The forecaster expects global temperatures to reach 1.7°C above pre-industrial levels next year, with a record-breaking Pacific El Niño adding to the",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Les émissions carbonées des 50 sites industriels les plus polluants de France diminuent, surtout en raison du déclin de l’activité",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html",
+          "published": "2026-12-15T06:00:28+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le Réseau Action Climat a documenté l’évolution des rejets de gaz à effet de serre du secteur entre 2019 et 2025. Son rapport est publié mardi alors q",
+          "image": "https://img.lemde.fr/2026/12/14/661/0/7935/3967/644/322/60/0/ffb5d12_upload-1-fnx6crv4pm3p-afp-20260320-a463366-v1-highres-franceiranusisraelenergyoilwar.jpg",
+          "other_news": true
+        },
+        {
           "title": "VIDEO. Peut-on se débarasser des aliments ultra-transformés ?",
           "link": "https://www.lemonde.fr/videos/video/2026/12/14/peut-on-se-debarrasser-des-aliments-ultratransformes_6821607_1669088.html",
           "published": "2026-12-14T18:07:57+01:00",
@@ -1293,6 +1414,17 @@
           "other_news": true
         },
         {
+          "title": "Y a-t-il un site industriel polluant près de chez vous ? Découvrez notre carte de France interactive",
+          "link": "https://vert.eco/sante-environnement/y-a-t-il-un-site-industriel-polluant-pres-de-chez-vous-decouvrez-notre-carte-de-france-interactive/",
+          "published": "2026-12-15T05:00:00+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Les 50 sites industriels qui relâchent le plus de gaz à effet de serre en France ont diminué leurs émissions en 2025, mais de manière encore trop part",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "En meeting à Lyon, David Lisnard martèle son hostilité aux normes et s’attaque à la protection de l’environnement",
           "link": "https://vert.eco/politique/en-meeting-a-lyon-david-lisnard-martele-son-hostilite-aux-normes-et-sattaque-a-la-protection-de-lenvironnement/",
           "published": "2026-12-14T09:56:22+00:00",
@@ -1311,6 +1443,17 @@
           "type": "news",
           "language": "fr",
           "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
+          "link": "https://theconversation.com/how-indigenous-knowledge-and-global-satellites-reveal-the-dynamic-world-of-wetlands-297741",
+          "published": "2026-12-15T03:06:38+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Wetlands store carbon, are home to rare wildlife and are culturally important to First Nations people.",
           "image": null,
           "other_news": true
         },

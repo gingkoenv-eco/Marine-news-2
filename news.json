@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:01:05.563489+00:00",
+  "generated_at": "2026-12-15T10:03:55.452350+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -338,17 +338,6 @@
           "other_news": false
         },
         {
-          "title": "Investigation after hundreds of fish found dead",
-          "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T15:02:22+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
-          "other_news": false
-        },
-        {
           "title": "Comment identifier les refuges climatiques marins, essentiels à la préservation des océans du monde entier ?",
           "link": "https://theconversation.com/comment-identifier-les-refuges-climatiques-marins-essentiels-a-la-preservation-des-oceans-du-monde-entier-297857",
           "published": "2026-12-12T08:46:26+00:00",
@@ -426,7 +415,7 @@
           "other_news": false
         },
         {
-          "title": "Le RN, une vision néocoloniale et ultralibérale pour La Réunion",
+          "title": "« On ne mange pas que du sucre ! » : le plan du RN fait grincer des dents à La Réunion",
           "link": "https://reporterre.net/Le-RN-en-pleine-promo-de-son-plan-derisoire-et-colonial-pour-La-Reunion",
           "published": "2026-12-14T16:37:56+00:00",
           "source": "Reporterre",
@@ -665,13 +654,13 @@
           "other_news": true
         },
         {
-          "title": "Pesticides : comment les pouvoirs publics « normalisent » peu à peu la pollution de l’eau potable",
+          "title": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
           "link": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
           "published": "2026-12-15T06:00:30+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Une eau potable non conforme qui redevient réglementaire : c’est notamment le résultat des changements opérés par l’Agence nationale de sécurité sanit",
+          "summary": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d",
           "image": "https://img.lemde.fr/2026/12/14/203/0/2138/1069/644/322/60/0/3a1d039_upload-1-2slxuntshy7y-image0-21.jpeg",
           "other_news": true
         }
@@ -711,9 +700,9 @@
           "other_news": true
         },
         {
-          "title": "Comment on a construit un habitat collectif sans artificialiser",
+          "title": "Comment on a construit un habitat collectif en Loire-Atlantique sans artificialiser",
           "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/15/comment-on-a-construit-un-habitat-collectif-sans-artificialiser_6821766_6125299.html",
-          "published": "2026-12-15T05:15:12+01:00",
+          "published": "2026-12-15T05:15:10+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -730,17 +719,6 @@
           "language": "en",
           "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, r",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11050853/RED_PANDA_optimized_4000-768x512.jpeg",
-          "other_news": true
-        },
-        {
-          "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
-          "link": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
-          "published": "2026-12-10T22:44:15+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A new assessment of more than 1,500 plants for the IUCN Red List revealed that many species are threatened with conservation challenges including ille",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10223336/stocksnap-people-2603321-768x512.jpg",
           "other_news": true
         }
       ],
@@ -894,6 +872,17 @@
           "language": "en",
           "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
+          "other_news": true
+        },
+        {
+          "title": "First area opens in nature reserve expansion project",
+          "link": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T06:11:26+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8270/live/e26a2bf0-93e8-11f0-aa4c-d33441192794.jpg",
           "other_news": true
         },
         {
@@ -1339,7 +1328,7 @@
         {
           "title": "Les émissions carbonées des 50 sites industriels les plus polluants de France diminuent, surtout en raison du déclin de l’activité",
           "link": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html",
-          "published": "2026-12-15T06:00:28+01:00",
+          "published": "2026-12-15T06:00:08+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1350,7 +1339,7 @@
         {
           "title": "VIDEO. Peut-on se débarasser des aliments ultra-transformés ?",
           "link": "https://www.lemonde.fr/videos/video/2026/12/14/peut-on-se-debarrasser-des-aliments-ultratransformes_6821607_1669088.html",
-          "published": "2026-12-14T18:07:57+01:00",
+          "published": "2026-12-14T18:07:56+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1466,6 +1455,17 @@
           "language": "en",
           "summary": "From cybersecurity failures to changes in environmental approvals, six academics explain the big moves in the legal landscape in 2026.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "The women tracking jaguars in Mexico’s last rainforests",
+          "link": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+          "published": "2026-12-15T07:44:14+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Usi",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15074349/Mongabay_Thumbnail_WomenJaguar_Featured-338x512.jpg",
           "other_news": true
         },
         {

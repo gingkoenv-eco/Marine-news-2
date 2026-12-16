@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-16T06:36:41.151007+00:00",
+  "generated_at": "2026-12-16T17:15:12.503999+00:00",
   "categories": {
     "Politics & Policy": {
+      "Sustainable Fisheries": [
+        {
+          "title": "EU holds Mediterranean trawling levels; fails on overfishing",
+          "link": "https://oceanographicmagazine.com/news/eu-holds-mediterranean-trawling-levels-fails-on-overfishing/",
+          "published": "2026-12-16T09:59:56+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "EU ministers have kept Western Mediterranean trawling at broadly current levels for 2027, offering fleets stability but, conservationists warn, failin",
+          "image": null,
+          "other_news": false
+        }
+      ],
       "Polar & Reef Ecosystems & Resilience": [
         {
           "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -78,6 +91,17 @@
         }
       ],
       "Marine Biodiversity & Conservation": [
+        {
+          "title": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
+          "link": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
+          "published": "2026-12-16T11:56:54+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Scientists had never seen a living smoothtooth blacktip shark. Until they popped up in videos filmed by anglers and divers.",
+          "image": null,
+          "other_news": false
+        },
         {
           "title": "Four shark myths Hollywood keeps swimming back to",
           "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
@@ -176,20 +200,33 @@
           "summary": "MATA DE SÃO JOÃO, Bahia — The future of the northern maned sloth hangs by a thread along the northern coast of Bahia, the Brazilian state home to most",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11113824/preguica-perdida-na-cidade-WhatsApp-Image-2026-08-05-at-21.29.06-copia-1800x1012-1-768x512.jpeg",
           "other_news": false
-        },
+        }
+      ],
+      "Sustainable Fisheries": [
         {
-          "title": "Finding sharks unknown to science but familiar to fishers",
-          "link": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
-          "published": "2026-12-11T21:23:07+00:00",
+          "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
+          "link": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
+          "published": "2026-12-16T10:31:53+00:00",
           "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11095559/471087462_1142466224042093_3318422168217877150_n-768x512.jpg",
+          "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have fou",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16102636/AD6I0988-manta-gigante-768x512.jpeg",
           "other_news": false
         }
       ],
       "Nature-Based Solutions & Restoration": [
+        {
+          "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
+          "link": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
+          "published": "2026-12-16T09:33:27+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast,",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
+          "other_news": false
+        },
         {
           "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
           "link": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
@@ -338,14 +375,14 @@
           "other_news": false
         },
         {
-          "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-          "link": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T05:59:52+00:00",
-          "source": "BBC Ocean & Marine",
+          "title": "Comment les activités humaines peuvent réduire la diversité de formes des poissons d’eau douce",
+          "link": "https://theconversation.com/comment-les-activites-humaines-peuvent-reduire-la-diversite-de-formes-des-poissons-deau-douce-298034",
+          "published": "2026-12-16T14:46:06+00:00",
+          "source": "The Conversation FR",
           "type": "news",
-          "language": "en",
-          "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d8/live/9773e950-f554-11f1-a3b0-edb0cfb0b68a.jpg",
+          "language": "fr",
+          "summary": "Les activités humaines exploitent souvent des poissons aux morphologies très spécifiques. Or, ces dernières sont souvent liées à un rôle particulier d",
+          "image": null,
           "other_news": false
         },
         {
@@ -437,13 +474,24 @@
           "other_news": false
         },
         {
-          "title": "« C'est un scandale absolu » : l'Europe s'apprête à subventionner la surpêche et les méganavires",
-          "link": "https://reporterre.net/C-est-un-scandale-absolu-l-Europe-s-apprete-a-subventionner-la-surpeche-et-les",
+          "title": "Sardines, maquereaux et merlans : les nouveaux quotas de pêche de l'UE manquent d'ambition",
+          "link": "https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition",
+          "published": "2026-12-16T14:10:30+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Après de longues heures de négociation, les pays de l'Union européenne ont trouvé un accord, dans la nuit de mardi à mercredi 16",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/pexels-ana-hidalgo-burgos-4848204-21814856-c5a8a.jpg?1797430233",
+          "other_news": false
+        },
+        {
+          "title": "« C'est un scandale absolu » : l'Europe pourrait subventionner la surpêche et les méganavires",
+          "link": "https://reporterre.net/C-est-un-scandale-absolu-l-Europe-pourrait-subventionner-la-surpeche-et-les-meganavires",
           "published": "2026-12-15T18:37:53+00:00",
           "source": "Reporterre",
           "type": "news",
           "language": "fr",
-          "summary": "Une vingtaine d'eurodéputés, des socialistes à l'extrême droite, se sont accordés pour augmenter les subventions à la surpêche et",
+          "summary": "Une vingtaine d'eurodéputés, des socialistes à l'extrême droite, se sont accordés pour augmenter les subventions à la surpêche e",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/kl_749_margiris_klaipeda_imo_8301187-7c89c.jpg?1797359880",
           "other_news": false
         },
@@ -470,24 +518,35 @@
           "other_news": false
         },
         {
-          "title": "L'acidification de l'océan affecte la reproduction des poissons",
-          "link": "https://reporterre.net/L-acidification-de-l-ocean-affecte-la-reproduction-des-poissons",
-          "published": "2026-12-08T16:17:44+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Coraux, mollusques et crustacés ne sont pas les seuls organismes marins affectés par l'acidification de l'océan. Une étude menée",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dicentrarchus_labrax01-bf044.jpg?1796746672",
-          "other_news": false
-        },
-        {
-          "title": "How much warming would tip Antarctica’s largest ice shelves?",
-          "link": "https://oceanographicmagazine.com/news/how-much-warming-would-tip-antarcticas-largest-ice-shelves/",
-          "published": "2026-12-11T10:00:25+00:00",
+          "title": "Scientists mystified as nearly 160 sea turtles wash up dead in Philippines",
+          "link": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/",
+          "published": "2026-12-16T12:00:56+00:00",
           "source": "Oceanographic",
           "type": "news",
           "language": "en",
-          "summary": "Antarctica's two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds,",
+          "summary": "Dead turtles have been washing up across Romblon province since late November, and investigators have yet to find the cause\nThe post Scientists mystif",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+          "published": "2026-12-16T10:46:07+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Au terme de négociations âpres, les Vingt-Sept se sont mis d’accord pour la baisse du taux de capture des soles dans le golfe de Gascogne, la question",
+          "image": "https://img.lemde.fr/2026/12/16/650/0/7800/3900/644/322/60/0/b861dc8_upload-1-br0h66fmnlia-afp-20261127-d8ux4nq-v1-highres-francefishingfood.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
+          "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
+          "published": "2026-12-16T12:03:09+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la",
           "image": null,
           "other_news": false
         },
@@ -643,6 +702,17 @@
           "other_news": true
         },
         {
+          "title": "Un village soufflé par l'explosion d'une usine d'explosifs : en Serbie, les habitants s'inquiètent de la pollution",
+          "link": "https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l",
+          "published": "2026-12-16T10:20:07+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "L'explosion d'une usine d'explosifs en Serbie a soufflé un village dans la nuit du 11 au 12 décembre et fait 14 morts et près de",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261215__e2kc4g3__v1__highres__serbiaexplosionfactoryweaponry-e81a5.jpg?1797416414",
+          "other_news": true
+        },
+        {
           "title": "Exploitation et pollution : la face cachée de l'empire du luxe LVMH",
           "link": "https://reporterre.net/Exploitation-et-pollution-la-face-cachee-de-l-empire-du-luxe-LVMH",
           "published": "2026-12-16T06:01:00+00:00",
@@ -722,17 +792,6 @@
           "other_news": true
         },
         {
-          "title": "Green turtle protections stalled as conservationists take US to court",
-          "link": "https://oceanographicmagazine.com/news/green-turtle-protections-stalled-as-conservationists-take-us-to-court/",
-          "published": "2026-12-10T16:33:16+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Two conservation groups have sued US wildlife agencies over habitat protections for six green turtle populations, covering nesting beaches, feeding gr",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Comment on a construit un habitat collectif en Loire-Atlantique sans artificialiser",
           "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/15/comment-on-a-construit-un-habitat-collectif-sans-artificialiser_6821766_6125299.html",
           "published": "2026-12-15T05:15:10+01:00",
@@ -741,17 +800,6 @@
           "language": "fr",
           "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. Aujourd’hui,",
           "image": "https://img.lemde.fr/2026/12/09/251/0/2997/1498/644/322/60/0/ba013a0_upload-1-qa1veutxfrrn-lqn-024.jpeg",
-          "other_news": true
-        },
-        {
-          "title": "Indonesia is rich in nature, but Indonesians aren’t living well with it",
-          "link": "https://theconversation.com/indonesia-is-rich-in-nature-but-indonesians-arent-living-well-with-it-298245",
-          "published": "2026-12-15T10:03:18+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "A new UN Index shows Indonesia falls short on access to urban space, protecting habitats and living alongside wildlife.",
-          "image": null,
           "other_news": true
         },
         {
@@ -816,6 +864,17 @@
           "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
           "image": null,
           "other_news": true
+        },
+        {
+          "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
+          "link": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
+          "published": "2026-12-16T13:58:45+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Gadi Eisenkot has cobbled together a disparate coalition with many competing policy aims.",
+          "image": null,
+          "other_news": true
         }
       ],
       "Other Marine News": [
@@ -850,6 +909,17 @@
           "language": "en",
           "summary": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings",
           "image": "https://i.guim.co.uk/img/media/a5af3b79b9cab3ac80dea720738690cda8ef2125/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=e2d08ed20627d2b792464edf3c94cf1d",
+          "other_news": true
+        },
+        {
+          "title": "Charting a comeback for one of Scotland's rarest birds",
+          "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T16:45:38+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
           "other_news": true
         },
         {
@@ -1205,6 +1275,28 @@
           "other_news": true
         },
         {
+          "title": "Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF",
+          "link": "https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF",
+          "published": "2026-12-16T16:13:03+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Gabriel Ullmann semble décidément être un commissaire-enquêteur qui dérange. Cette fonction essentielle à la démocratie environn",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241127__hl_qtop_2590520__v1__highres__francewindturbinescountrysidecoteopale_1_-e7a65.jpg?1797437636",
+          "other_news": true
+        },
+        {
+          "title": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
+          "link": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
+          "published": "2026-12-16T12:24:33+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le Brésil a été le seul membre du G20 à ne pas signer la déclaration finale. Le pays a justifié sa décision par le « silence » d",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2md79b__v1__midres__usbrazilpoliticsdiplomacyg20-9e145.jpg?1797423876",
+          "other_news": true
+        },
+        {
           "title": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
           "link": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite",
           "published": "2026-12-15T20:38:25+00:00",
@@ -1304,17 +1396,6 @@
           "other_news": true
         },
         {
-          "title": "Bruxelles donne un premier feu vert au programme de relance du nucléaire français",
-          "link": "https://reporterre.net/Bruxelles-donne-un-premier-feu-vert-au-programme-de-relance-du-nucleaire-francais",
-          "published": "2026-12-08T11:04:42+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "La Commission européenne a transmis, lundi 7 décembre, une « lettre de confort » à la France, qui confirme un accord politique s",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bruxelles_-_commission_europeenne_berlaymont__23191436909__resized-2-0354f.jpg?1796728065",
-          "other_news": true
-        },
-        {
           "title": "New Zealand’s climate plan ruled unlawful by High Court",
           "link": "https://oceanographicmagazine.com/news/new-zealands-climate-plan-ruled-unlawful-by-high-court/",
           "published": "2026-12-14T15:08:26+00:00",
@@ -1337,14 +1418,25 @@
           "other_news": true
         },
         {
-          "title": "‘Virtually certain’ 2027 hottest year yet, as emissions reach record levels",
-          "link": "https://oceanographicmagazine.com/news/virtually-certain-2027-hottest-year-yet-as-emissions-reach-record-levels/",
-          "published": "2026-12-10T13:52:03+00:00",
-          "source": "Oceanographic",
+          "title": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
+          "published": "2026-12-16T14:45:18+01:00",
+          "source": "Le Monde Planète",
           "type": "news",
-          "language": "en",
-          "summary": "The forecaster expects global temperatures to reach 1.7°C above pre-industrial levels next year, with a record-breaking Pacific El Niño adding to the",
-          "image": null,
+          "language": "fr",
+          "summary": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombre",
+          "image": "https://img.lemde.fr/2026/12/16/623/0/7471/3735/644/322/60/0/3594126_upload-1-8ishz7jrlj1p-afp-20260218-97m37jl-v3-highres-topshotindiaeconomytechnologyenvironmentmineral-1.jpg",
+          "other_news": true
+        },
+        {
+          "title": "« Conflits d’intérêts », « manque d’efficacité » : l’Autorité de la concurrence alerte sur les défaillances du modèle français de gestion des déchets",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/16/conflits-d-interets-manque-d-efficacite-l-autorite-de-la-concurrence-alerte-sur-les-defaillances-du-modele-francais-de-gestion-des-dechets_6822179_3244.html",
+          "published": "2026-12-16T11:00:10+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Dans un avis rendu mercredi 16 décembre, le régulateur appelle à une refonte en profondeur des filières à responsabilité élargie du producteur.",
+          "image": "https://img.lemde.fr/2026/12/15/500/0/6000/3000/644/322/60/0/fa2637c_upload-1-a3atx6agd523-afp-20251130-86883ld-v1-highres-franceenvironmentwaste-1.jpg",
           "other_news": true
         },
         {
@@ -1414,25 +1506,14 @@
           "other_news": true
         },
         {
-          "title": "Le Pérou a perdu près de 60 % de sa surface glaciaire en soixante-deux ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
-          "published": "2026-12-12T21:29:18+01:00",
-          "source": "Le Monde Planète",
+          "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
+          "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
+          "published": "2026-12-16T11:00:27+00:00",
+          "source": "Vert Eco Articles",
           "type": "news",
           "language": "fr",
-          "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu, et",
-          "image": "https://img.lemde.fr/2025/03/15/766/0/5500/2750/644/322/60/0/0a816ef_ftp-import-images-1-cbra9hljjh5e-2025-03-15t100420z-356713756-rc2o5dazj79p-rtrmadp-3-climate-change-rwe-peru.JPG",
-          "other_news": true
-        },
-        {
-          "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
-          "published": "2026-12-12T17:00:03+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que le",
-          "image": "https://img.lemde.fr/2026/12/11/0/0/5083/2541/644/322/60/0/765e2e4_upload-1-61xwb74mfr0f-maxnewsspecialtwo778099.jpg",
+          "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord",
+          "image": null,
           "other_news": true
         },
         {
@@ -1458,17 +1539,6 @@
           "other_news": true
         },
         {
-          "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
-          "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
-          "published": "2026-12-13T06:00:00+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "I’ve finished Year 12 but don’t know what I want to do next year. What are my options?",
           "link": "https://theconversation.com/ive-finished-year-12-but-dont-know-what-i-want-to-do-next-year-what-are-my-options-298237",
           "published": "2026-12-15T19:01:44+00:00",
@@ -1480,14 +1550,14 @@
           "other_news": true
         },
         {
-          "title": "Why southern Alberta isn’t warming like the rest of North America",
-          "link": "https://theconversation.com/why-southern-alberta-isnt-warming-like-the-rest-of-north-america-298204",
-          "published": "2026-12-15T16:59:53+00:00",
-          "source": "The Conversation",
+          "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+          "link": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+          "published": "2026-12-16T01:30:50+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "The key to understanding this anomaly lies in the region’s famous chinook winds.",
-          "image": null,
+          "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
           "other_news": true
         },
         {
@@ -1510,39 +1580,6 @@
           "language": "en",
           "summary": "KANCHANABURI &#38; RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14103356/IMG_8783-resized-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
-          "link": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
-          "published": "2026-12-14T04:18:31+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14041411/OT_DEFORESTATION_-PT-INDOSUBUR-SUKSES-MAKMUR_SEPTEMBER-2026_01-1-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
-          "link": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
-          "published": "2026-12-14T00:45:24+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country s",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11062535/Amanullah_Porag2_holding_banner_COP31_calling_on_countries_to_resist_petrodollar_interests-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
-          "link": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
-          "published": "2026-12-12T04:32:46+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The West African nation of Benin ranks second only to Finland on the Nature Relationship Index (NRI), a newly developed measure that seeks to capture",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-768x512.jpg",
           "other_news": true
         }
       ]

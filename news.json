@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:58:36.152283+00:00",
+  "generated_at": "2026-12-16T05:56:28.886587+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -212,17 +212,6 @@
           "language": "en",
           "summary": "The Pacific Arctic is acidifying up to four times faster than the global ocean, the Arctic Report Card finds, with corrosive waters potentially threat",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "700,000-year-old poop reveals the Arctic’s lost world",
-          "link": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
-          "published": "2026-12-11T14:25:05+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Scientists found DNA from woolly mammoths, ancient predators, and more than 200 groups of plants and other organisms … in the 700,000-year-old poop of",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11142343/Mongabay_Thumbnail_Poop_Featured-338x512.jpg",
           "other_news": false
         }
       ],
@@ -547,6 +536,17 @@
           "other_news": false
         },
         {
+          "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
+          "link": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+          "published": "2026-12-16T03:50:49+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15105928/Caleb-Choi-Traditional-Water-Gate-Mai-Po-Alex-Howlett-scaled-e1797332681555-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
           "link": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
           "published": "2026-12-16T01:46:14+00:00",
@@ -803,17 +803,6 @@
           "type": "news",
           "language": "en",
           "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Sweden made history with its feminist foreign policy – a decade later it’s gone",
-          "link": "https://theconversation.com/sweden-made-history-with-its-feminist-foreign-policy-a-decade-later-its-gone-298170",
-          "published": "2026-12-15T09:48:39+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Sweden launched the world’s first official feminist foreign policy in 2014.",
           "image": null,
           "other_news": true
         }
@@ -1356,6 +1345,17 @@
           "language": "en",
           "summary": "The forecaster expects global temperatures to reach 1.7°C above pre-industrial levels next year, with a record-breaking Pacific El Niño adding to the",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Dix idées de livres jeunesse pleins d’espoir pour la nature et les humains à offrir à Noël",
+          "link": "https://www.lemonde.fr/intimites/article/2026/12/16/dix-idees-de-livres-jeunesse-pleins-d-espoir-pour-la-nature-et-les-humains-a-offrir-a-noel_6822134_6190330.html",
+          "published": "2026-12-16T05:30:06+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "« Chaud devant ». Voici une sélection d’œuvres de fiction dont les héros – humains, animaux et végétaux – font alliance avec d’autres êtres vivants po",
+          "image": "https://img.lemde.fr/2026/12/04/145/0/1270/635/644/322/60/0/ea7214b_upload-1-oqwrbrm2th77-un-abri.jpg",
           "other_news": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:01:17.473619+00:00",
+  "generated_at": "2026-12-16T06:36:41.151007+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -24,6 +24,17 @@
           "type": "news",
           "language": "en",
           "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "India ratifies High Seas Treaty weeks before first global meeting",
+          "link": "https://oceanographicmagazine.com/news/india-ratifies-high-seas-treaty-weeks-before-first-global-meeting/",
+          "published": "2026-12-11T16:29:12+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "India has formally joined the UN agreement to protect marine life on the high seas, securing a voice as countries prepare to decide how the treaty wil",
           "image": null,
           "other_news": false
         },
@@ -101,6 +112,39 @@
           "other_news": false
         },
         {
+          "title": "Guess who? Octopus change disguises on Caribbean coral reef",
+          "link": "https://oceanographicmagazine.com/news/guess-who-octopus-change-disguises-on-caribbean-coral-reef/",
+          "published": "2026-12-15T11:36:43+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Eight years of Caribbean fieldwork reveal how the common octopus switches between background matching, masquerade and disruptive patterns within secon",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Hawai’i’s humpbacks are using their flippers to avoid overheating",
+          "link": "https://oceanographicmagazine.com/news/hawaiis-humpbacks-are-using-their-flippers-to-avoid-overheating/",
+          "published": "2026-12-15T10:57:03+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "New calculations suggest humpbacks' flippers and flukes account for almost 80% of their potential heat loss, but the largest whales may be close to ov",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Florida’s ivory tree coral reefs face return of shrimp trawlers",
+          "link": "https://oceanographicmagazine.com/news/floridas-ivory-tree-coral-reefs-face-return-of-shrimp-trawlers/",
+          "published": "2026-12-14T16:14:32+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A petition seeks Endangered Species Act protection for Florida's ivory tree coral, whose deepwater reefs have shrunk about 90%, as federal managers we",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "What We Learned About the Ocean in 2026",
           "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
           "published": "2026-12-04T18:51:53+00:00",
@@ -155,6 +199,19 @@
           "language": "en",
           "summary": "In January 2026, a camera trained on the floor of a patch of mangroves on South Africa’s Indian Ocean coastline filmed a tiny crab sidling across the",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0-768x512.jpg",
+          "other_news": false
+        }
+      ],
+      "Polar & Reef Ecosystems & Resilience": [
+        {
+          "title": "Pacific Arctic acidifying up to four times faster than the global ocean",
+          "link": "https://oceanographicmagazine.com/news/pacific-arctic-acidifying-up-to-four-times-faster-than-the-global-ocean/",
+          "published": "2026-12-14T12:39:06+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The Pacific Arctic is acidifying up to four times faster than the global ocean, the Arctic Report Card finds, with corrosive waters potentially threat",
+          "image": null,
           "other_news": false
         }
       ],
@@ -424,6 +481,17 @@
           "other_news": false
         },
         {
+          "title": "How much warming would tip Antarctica’s largest ice shelves?",
+          "link": "https://oceanographicmagazine.com/news/how-much-warming-would-tip-antarcticas-largest-ice-shelves/",
+          "published": "2026-12-11T10:00:25+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Antarctica's two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds,",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas",
           "link": "https://vert.eco/politique/la-france-nous-meprise-dans-les-sondages-les-francais-doutre-mer-nexistent-pas/",
           "published": "2026-12-14T09:21:25+00:00",
@@ -650,6 +718,17 @@
           "type": "news",
           "language": "en",
           "summary": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Green turtle protections stalled as conservationists take US to court",
+          "link": "https://oceanographicmagazine.com/news/green-turtle-protections-stalled-as-conservationists-take-us-to-court/",
+          "published": "2026-12-10T16:33:16+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Two conservation groups have sued US wildlife agencies over habitat protections for six green turtle populations, covering nesting beaches, feeding gr",
           "image": null,
           "other_news": true
         },
@@ -1233,6 +1312,39 @@
           "language": "fr",
           "summary": "La Commission européenne a transmis, lundi 7 décembre, une « lettre de confort » à la France, qui confirme un accord politique s",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bruxelles_-_commission_europeenne_berlaymont__23191436909__resized-2-0354f.jpg?1796728065",
+          "other_news": true
+        },
+        {
+          "title": "New Zealand’s climate plan ruled unlawful by High Court",
+          "link": "https://oceanographicmagazine.com/news/new-zealands-climate-plan-ruled-unlawful-by-high-court/",
+          "published": "2026-12-14T15:08:26+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A judge has found the government’s plan to cut emissions to 2030 too weak to give confidence that the country will stay within its legal carbon budget",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Green turtle’s recovery hides struggling populations, experts warn",
+          "link": "https://oceanographicmagazine.com/news/green-turtles-recovery-hides-struggling-populations-experts-warn/",
+          "published": "2026-12-11T16:00:27+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A year after green turtles were declared Least Concern, turtle specialists say several regional populations are still declining, as conservation group",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "‘Virtually certain’ 2027 hottest year yet, as emissions reach record levels",
+          "link": "https://oceanographicmagazine.com/news/virtually-certain-2027-hottest-year-yet-as-emissions-reach-record-levels/",
+          "published": "2026-12-10T13:52:03+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The forecaster expects global temperatures to reach 1.7°C above pre-industrial levels next year, with a record-breaking Pacific El Niño adding to the",
+          "image": null,
           "other_news": true
         },
         {

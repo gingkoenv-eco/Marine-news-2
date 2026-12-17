@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-17T14:26:28.874220+00:00",
+  "generated_at": "2026-12-17T17:55:02.664233+00:00",
   "categories": {
     "Politics & Policy": {
+      "Sustainable Fisheries": [
+        {
+          "title": "EU holds Mediterranean trawling levels; fails on overfishing",
+          "link": "https://oceanographicmagazine.com/news/eu-holds-mediterranean-trawling-levels-fails-on-overfishing/",
+          "published": "2026-12-16T09:59:56+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "EU ministers have kept Western Mediterranean trawling at broadly current levels for 2027, offering fleets stability but, conservationists warn, failin",
+          "image": null,
+          "other_news": false
+        }
+      ],
       "Polar & Reef Ecosystems & Resilience": [
         {
           "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -77,6 +90,17 @@
           "other_news": false
         },
         {
+          "title": "Undersea avalanches funnel tonnes of microplastic down the Congo Canyon",
+          "link": "https://oceanographicmagazine.com/news/undersea-avalanches-funnel-tonnes-of-microplastic-down-the-congo-canyon/",
+          "published": "2026-12-17T09:00:33+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Sediment-laden currents carry an estimated 120 tonnes of microplastic a year past a single point more than 2,000 metres deep, a new study finds\nThe p",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
           "link": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
           "published": "2026-12-15T23:44:33+00:00",
@@ -145,6 +169,39 @@
           "other_news": false
         },
         {
+          "title": "Guess who? Octopus change disguises on Caribbean coral reef",
+          "link": "https://oceanographicmagazine.com/news/guess-who-octopus-change-disguises-on-caribbean-coral-reef/",
+          "published": "2026-12-15T11:36:43+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Eight years of Caribbean fieldwork reveal how the common octopus switches between background matching, masquerade and disruptive patterns within secon",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Hawai’i’s humpbacks are using their flippers to avoid overheating",
+          "link": "https://oceanographicmagazine.com/news/hawaiis-humpbacks-are-using-their-flippers-to-avoid-overheating/",
+          "published": "2026-12-15T10:57:03+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "New calculations suggest humpbacks' flippers and flukes account for almost 80% of their potential heat loss, but the largest whales may be close to ov",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Florida’s ivory tree coral reefs face return of shrimp trawlers",
+          "link": "https://oceanographicmagazine.com/news/floridas-ivory-tree-coral-reefs-face-return-of-shrimp-trawlers/",
+          "published": "2026-12-14T16:14:32+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A petition seeks Endangered Species Act protection for Florida's ivory tree coral, whose deepwater reefs have shrunk about 90%, as federal managers we",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "What We Learned About the Ocean in 2026",
           "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
           "published": "2026-12-04T18:51:53+00:00",
@@ -158,6 +215,17 @@
       ],
       "Sustainable Fisheries": [
         {
+          "title": "UK–Faroe Islands fishing pact criticised for silence on dolphin hunts",
+          "link": "https://oceanographicmagazine.com/news/uk-faroe-islands-fishing-pact-criticised-for-silence-on-dolphin-hunts/",
+          "published": "2026-12-17T13:33:59+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The UK has agreed closer fishing and trade ties with the Faroe Islands, but campaigners say the deal secures nothing on dolphin hunts beyond a promise",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
           "link": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
           "published": "2026-12-16T10:31:53+00:00",
@@ -170,6 +238,17 @@
         }
       ],
       "Nature-Based Solutions & Restoration": [
+        {
+          "title": "Jeremy Irons narrates Solent animation on seagrass, oyster reefs",
+          "link": "https://oceanographicmagazine.com/news/jeremy-irons-narrates-solent-animation-on-seagrass-oyster-reefs/",
+          "published": "2026-12-17T13:50:38+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Jeremy Irons narrates an animation by Isle of Wight graduate Erin Longford, celebrating the Solent's seascape and accompanying an album whose proceeds",
+          "image": null,
+          "other_news": false
+        },
         {
           "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
           "link": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
@@ -305,6 +384,17 @@
           "other_news": false
         },
         {
+          "title": "Five countries to receive first loss and damage payouts from UN climate fund",
+          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T16:38:34+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+          "other_news": false
+        },
+        {
           "title": "Comment les activités humaines peuvent réduire la diversité de formes des poissons d’eau douce",
           "link": "https://theconversation.com/comment-les-activites-humaines-peuvent-reduire-la-diversite-de-formes-des-poissons-deau-douce-298034",
           "published": "2026-12-16T14:46:06+00:00",
@@ -437,14 +527,25 @@
           "other_news": false
         },
         {
-          "title": "« Le nucléaire tue des milliards de poissons en silence : dénonçons-le ! »",
-          "link": "https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le",
-          "published": "2026-12-10T09:31:43+00:00",
-          "source": "Reporterre",
+          "title": "US clears first commercial deep-sea mining bid for environmental review",
+          "link": "https://oceanographicmagazine.com/news/us-clears-first-commercial-deep-sea-mining-bid-for-environmental-review/",
+          "published": "2026-12-17T13:00:35+00:00",
+          "source": "Oceanographic",
           "type": "news",
-          "language": "fr",
-          "summary": "Une trentaine d'associations environnementales, élus et personnalités exigent dans cette tribune de faire toute la lumière sur l",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241005__doucelin-deadfish241004_npbyy__v1__highres__deadfishatthecollangesdam_1_-7d184.jpg?1796895115",
+          "language": "en",
+          "summary": "Conservationists condemn NOAA’s certification of The Metals Company’s application to mine the Clarion-Clipperton Zone, warning it undermines internati",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Scientists mystified as nearly 160 sea turtles wash up dead in Philippines",
+          "link": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/",
+          "published": "2026-12-16T12:00:56+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Dead turtles have been washing up across Romblon province since late November, and investigators have yet to find the cause\nThe post Scientists mystif",
+          "image": null,
           "other_news": false
         },
         {
@@ -654,25 +755,14 @@
           "other_news": true
         },
         {
-          "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour des excès de nitrates",
+          "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
           "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
           "published": "2026-12-17T14:13:17+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a pas respecté",
-          "image": "https://img.lemde.fr/2026/06/04/226/0/2712/1356/644/322/60/0/c15ace2_upload-1-cdjljx5ip6c6-frame-1135.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
-          "published": "2026-12-15T06:00:30+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d",
-          "image": "https://img.lemde.fr/2026/12/14/203/0/2138/1069/644/322/60/0/3a1d039_upload-1-2slxuntshy7y-image0-21.jpeg",
+          "summary": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a « pas pris le",
+          "image": "https://img.lemde.fr/2026/12/17/654/0/7849/3924/644/322/60/0/2e3483a_upload-1-g9ouu3ptobji-afp-20260410-a7db8hv-v2-highres-franceagriculture.jpg",
           "other_news": true
         },
         {
@@ -695,6 +785,17 @@
           "language": "en",
           "summary": "If you’ve ever driven down a road or walked along a crosswalk, you’ve probably noticed painted dividing lines. But did you know that paint is actually",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+          "link": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+          "published": "2026-12-17T17:22:03+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17170243/Picture-1-718x512.png",
           "other_news": true
         }
       ],
@@ -730,17 +831,6 @@
           "language": "en",
           "summary": "De-extinction creates an organism that mimics an extinct species. Any conservation benefit will only come if its ecological function is similar to the",
           "image": null,
-          "other_news": true
-        },
-        {
-          "title": "New dog-faced bat species adds to Atlantic Forest’s remarkable biodiversity",
-          "link": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
-          "published": "2026-12-15T15:02:57+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A new bat species in South America is a member of a genus colorfully known as the dog-faced bats, for their dog-shaped heads and snouts. Dubbed the so",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14110336/IMG_9361_edit-768x512.jpg",
           "other_news": true
         }
       ],
@@ -897,6 +987,17 @@
           "other_news": true
         },
         {
+          "title": "Les insectes peuvent-ils vraiment traiter efficacement les déchets ?",
+          "link": "https://theconversation.com/les-insectes-peuvent-ils-vraiment-traiter-efficacement-les-dechets-297878",
+          "published": "2026-12-17T15:42:32+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "À la suite de diverses faillites, une partie de la filière d'élevages d'insectes ne se présente plus comme une source de protéines alternatives, mais",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Agents de la propreté urbaine : des experts de la ville trop invisibilisés",
           "link": "https://theconversation.com/agents-de-la-proprete-urbaine-des-experts-de-la-ville-trop-invisibilises-297097",
           "published": "2026-12-09T15:17:42+00:00",
@@ -959,17 +1060,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Ce règlement constitue pourtant un effort nécessaire si l’Union européenne souhaite tenir ses engagements pris lors de la COP26, en 2021, à travers le",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Fabriquer du fer à partir d’urine et de soleil pour sortir de notre dépendance au carbone",
-          "link": "https://theconversation.com/fabriquer-du-fer-a-partir-durine-et-de-soleil-pour-sortir-de-notre-dependance-au-carbone-296990",
-          "published": "2026-11-24T15:06:15+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Des chercheurs ont réussi à produire du fer à partir d’énergie solaire et d’urine. Un procédé low-tech et à faible impact en comparaison des procédés",
           "image": null,
           "other_news": true
         },
@@ -1271,6 +1361,17 @@
           "other_news": true
         },
         {
+          "title": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
+          "published": "2026-12-17T17:25:11+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le gouvernement veut mettre un terme à 220 000 contrats accusés de peser trop lourd sur les finances publiques. Le groupe parlementaire Ensemble pour",
+          "image": "https://img.lemde.fr/2026/11/10/0/0/5297/2648/644/322/60/0/438eb66_ftp-1-7y27ntoutkc3-2026-11-10t161647z-1711319009-rc22loakrzxv-rtrmadp-3-france-politics-parliament.JPG",
+          "other_news": true
+        },
+        {
           "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
           "link": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
           "published": "2026-12-16T18:19:09+01:00",
@@ -1284,7 +1385,7 @@
         {
           "title": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
           "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
-          "published": "2026-12-16T14:45:18+01:00",
+          "published": "2026-12-16T14:45:17+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1326,17 +1427,6 @@
           "other_news": true
         },
         {
-          "title": "Les émissions carbonées des 50 sites industriels les plus polluants de France diminuent, surtout en raison du déclin de l’activité",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html",
-          "published": "2026-12-15T06:00:08+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le Réseau Action Climat a documenté l’évolution des rejets de gaz à effet de serre du secteur entre 2019 et 2025. Son rapport est publié mardi alors q",
-          "image": "https://img.lemde.fr/2026/12/14/661/0/7935/3967/644/322/60/0/ffb5d12_upload-1-fnx6crv4pm3p-afp-20260320-a463366-v1-highres-franceiranusisraelenergyoilwar.jpg",
-          "other_news": true
-        },
-        {
           "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
           "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
           "published": "2026-12-17T13:44:57+00:00",
@@ -1356,6 +1446,28 @@
           "language": "fr",
           "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord",
           "image": "https://r2.vert.eco/2026/12/16104747/image-43826cde-a248-80f5-8eac-c8b6656a0338-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Recreation and wildlife: How we enjoy and protect nature",
+          "link": "https://theconversation.com/recreation-and-wildlife-how-we-enjoy-and-protect-nature-296223",
+          "published": "2026-12-17T17:18:16+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Recreation can affect and disturb wildlife. Land managers need better-integrated data to understand how human and animal activities overlap.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Can we power AI data centres without burning more fossil fuels?",
+          "link": "https://theconversation.com/can-we-power-ai-data-centres-without-burning-more-fossil-fuels-299206",
+          "published": "2026-12-17T16:01:56+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "As AI drive a surge in global electricity demand, The Conversation Weekly podcast explores the challenges of powering data centres with renewables – a",
+          "image": null,
           "other_news": true
         },
         {
@@ -1389,6 +1501,17 @@
           "language": "en",
           "summary": "If catastrophic stories keep seeping into our consciousness, how can we veer away from so-called “inevitable” outcomes?",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
+          "link": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
+          "published": "2026-12-17T17:40:03+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them co",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/10/29224057/National-Weighted-rarity-of-Imperiled-Species-768x512.jpg",
           "other_news": true
         },
         {
@@ -1433,17 +1556,6 @@
           "language": "en",
           "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "The women tracking jaguars in Mexico’s last rainforests",
-          "link": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
-          "published": "2026-12-15T07:44:14+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Usi",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15074349/Mongabay_Thumbnail_WomenJaguar_Featured-338x512.jpg",
           "other_news": true
         }
       ]

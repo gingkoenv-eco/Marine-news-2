@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-17T13:07:14.168965+00:00",
+  "generated_at": "2026-12-17T14:26:28.874220+00:00",
   "categories": {
     "Politics & Policy": {
-      "Sustainable Fisheries": [
-        {
-          "title": "EU holds Mediterranean trawling levels; fails on overfishing",
-          "link": "https://oceanographicmagazine.com/news/eu-holds-mediterranean-trawling-levels-fails-on-overfishing/",
-          "published": "2026-12-16T09:59:56+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "EU ministers have kept Western Mediterranean trawling at broadly current levels for 2027, offering fleets stability but, conservationists warn, failin",
-          "image": null,
-          "other_news": false
-        }
-      ],
       "Polar & Reef Ecosystems & Resilience": [
         {
           "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -90,17 +77,6 @@
           "other_news": false
         },
         {
-          "title": "Undersea avalanches funnel tonnes of microplastic down the Congo Canyon",
-          "link": "https://oceanographicmagazine.com/news/undersea-avalanches-funnel-tonnes-of-microplastic-down-the-congo-canyon/",
-          "published": "2026-12-17T09:00:33+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Sediment-laden currents carry an estimated 120 tonnes of microplastic a year past a single point more than 2,000 metres deep, a new study finds\nThe p",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
           "link": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
           "published": "2026-12-15T23:44:33+00:00",
@@ -169,39 +145,6 @@
           "other_news": false
         },
         {
-          "title": "Guess who? Octopus change disguises on Caribbean coral reef",
-          "link": "https://oceanographicmagazine.com/news/guess-who-octopus-change-disguises-on-caribbean-coral-reef/",
-          "published": "2026-12-15T11:36:43+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Eight years of Caribbean fieldwork reveal how the common octopus switches between background matching, masquerade and disruptive patterns within secon",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Hawai’i’s humpbacks are using their flippers to avoid overheating",
-          "link": "https://oceanographicmagazine.com/news/hawaiis-humpbacks-are-using-their-flippers-to-avoid-overheating/",
-          "published": "2026-12-15T10:57:03+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "New calculations suggest humpbacks' flippers and flukes account for almost 80% of their potential heat loss, but the largest whales may be close to ov",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Florida’s ivory tree coral reefs face return of shrimp trawlers",
-          "link": "https://oceanographicmagazine.com/news/floridas-ivory-tree-coral-reefs-face-return-of-shrimp-trawlers/",
-          "published": "2026-12-14T16:14:32+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A petition seeks Endangered Species Act protection for Florida's ivory tree coral, whose deepwater reefs have shrunk about 90%, as federal managers we",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "What We Learned About the Ocean in 2026",
           "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
           "published": "2026-12-04T18:51:53+00:00",
@@ -236,19 +179,6 @@
           "language": "en",
           "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast,",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
-          "other_news": false
-        }
-      ],
-      "Polar & Reef Ecosystems & Resilience": [
-        {
-          "title": "Pacific Arctic acidifying up to four times faster than the global ocean",
-          "link": "https://oceanographicmagazine.com/news/pacific-arctic-acidifying-up-to-four-times-faster-than-the-global-ocean/",
-          "published": "2026-12-14T12:39:06+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "The Pacific Arctic is acidifying up to four times faster than the global ocean, the Arctic Report Card finds, with corrosive waters potentially threat",
-          "image": null,
           "other_news": false
         }
       ],
@@ -419,6 +349,17 @@
           "other_news": false
         },
         {
+          "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
+          "link": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
+          "published": "2026-12-17T13:50:41+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Decorator crabs will use all sorts of materials to cover their shells.",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
           "link": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049",
           "published": "2026-12-15T13:42:21+00:00",
@@ -507,28 +448,6 @@
           "other_news": false
         },
         {
-          "title": "US clears first commercial deep-sea mining bid for environmental review",
-          "link": "https://oceanographicmagazine.com/news/us-clears-first-commercial-deep-sea-mining-bid-for-environmental-review/",
-          "published": "2026-12-17T13:00:35+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Conservationists condemn NOAA’s certification of The Metals Company’s application to mine the Clarion-Clipperton Zone, warning it undermines internati",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Scientists mystified as nearly 160 sea turtles wash up dead in Philippines",
-          "link": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/",
-          "published": "2026-12-16T12:00:56+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Dead turtles have been washing up across Romblon province since late November, and investigators have yet to find the cause\nThe post Scientists mystif",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
           "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
           "published": "2026-12-16T10:46:07+01:00",
@@ -547,7 +466,7 @@
           "type": "news",
           "language": "fr",
           "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte c",
-          "image": null,
+          "image": "https://r2.vert.eco/2026/12/16135441/image-43026cde-a248-808b-b7fc-e5e6399a237c-1024x768.jpg",
           "other_news": false
         },
         {
@@ -558,7 +477,7 @@
           "type": "news",
           "language": "fr",
           "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la",
-          "image": null,
+          "image": "https://r2.vert.eco/2026/12/16095748/Tofu-fauxmon-Melanie-1024x683.jpg",
           "other_news": false
         },
         {
@@ -680,6 +599,17 @@
           "other_news": true
         },
         {
+          "title": "Tech and data centers’ insatiable need for critical minerals mining is fueling river pollution around the world",
+          "link": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173",
+          "published": "2026-12-17T13:46:51+00:00",
+          "source": "The Conversation US",
+          "type": "news",
+          "language": "en",
+          "summary": "A river researcher travels from Thailand to Nigeria and the US to examine how the mining boom for copper, lithium and other critical materials is thre",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Un village soufflé par l'explosion d'une usine d'explosifs : en Serbie, les habitants s'inquiètent de la pollution",
           "link": "https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l",
           "published": "2026-12-16T10:20:07+00:00",
@@ -724,6 +654,17 @@
           "other_news": true
         },
         {
+          "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour des excès de nitrates",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
+          "published": "2026-12-17T14:13:17+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a pas respecté",
+          "image": "https://img.lemde.fr/2026/06/04/226/0/2712/1356/644/322/60/0/c15ace2_upload-1-cdjljx5ip6c6-frame-1135.jpg",
+          "other_news": true
+        },
+        {
           "title": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
           "link": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
           "published": "2026-12-15T06:00:30+01:00",
@@ -732,6 +673,17 @@
           "language": "fr",
           "summary": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d",
           "image": "https://img.lemde.fr/2026/12/14/203/0/2138/1069/644/322/60/0/3a1d039_upload-1-2slxuntshy7y-image0-21.jpeg",
+          "other_news": true
+        },
+        {
+          "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
+          "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
+          "published": "2026-12-17T12:07:53+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Après les révélations de Vert sur la contamination massive de l’environnement autour de l’usine Balsan Moquette à Arthon (Indre), la Fédération de pêc",
+          "image": "https://r2.vert.eco/2026/12/17105036/Sans-titre-45-1024x683.png",
           "other_news": true
         },
         {
@@ -767,17 +719,6 @@
           "language": "en",
           "summary": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could",
           "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Comment on a construit un habitat collectif en Loire-Atlantique sans artificialiser",
-          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/15/comment-on-a-construit-un-habitat-collectif-sans-artificialiser_6821766_6125299.html",
-          "published": "2026-12-15T05:15:10+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. Aujourd’hui,",
-          "image": "https://img.lemde.fr/2026/12/09/251/0/2997/1498/644/322/60/0/ba013a0_upload-1-qa1veutxfrrn-lqn-024.jpeg",
           "other_news": true
         },
         {
@@ -851,17 +792,6 @@
           "type": "news",
           "language": "en",
           "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
-          "link": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
-          "published": "2026-12-16T13:58:45+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Gadi Eisenkot has cobbled together a disparate coalition with many competing policy aims.",
           "image": null,
           "other_news": true
         }
@@ -1143,17 +1073,6 @@
           "other_news": true
         },
         {
-          "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
-          "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
-          "published": "2026-11-28T10:44:20+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Satellites burning up in the atmosphere could soon release more material than meteorites, threatening the ozone layer.",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "American car buyers like EVs, but shifting government policies and corporate plans mean there aren’t enough to know how many would sell",
           "link": "https://theconversation.com/american-car-buyers-like-evs-but-shifting-government-policies-and-corporate-plans-mean-there-arent-enough-to-know-how-many-would-sell-296552",
           "published": "2026-12-08T13:11:25+00:00",
@@ -1183,17 +1102,6 @@
           "type": "news",
           "language": "en",
           "summary": "It’s not always like you see in the movies. Sometimes it’s slow and gradual – but inexorable.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Army’s plan to blow up aging explosives in Iowa risks spreading lead for miles – here’s what you need to know about the risks",
-          "link": "https://theconversation.com/armys-plan-to-blow-up-aging-explosives-in-iowa-risks-spreading-lead-for-miles-heres-what-you-need-to-know-about-the-risks-297225",
-          "published": "2026-11-21T13:14:31+00:00",
-          "source": "The Conversation US",
-          "type": "news",
-          "language": "en",
-          "summary": "An environmental health expert whose University of Iowa team will be testing the air downwind of the detonation site explains the risks people, pets a",
           "image": null,
           "other_news": true
         },
@@ -1363,17 +1271,6 @@
           "other_news": true
         },
         {
-          "title": "New Zealand’s climate plan ruled unlawful by High Court",
-          "link": "https://oceanographicmagazine.com/news/new-zealands-climate-plan-ruled-unlawful-by-high-court/",
-          "published": "2026-12-14T15:08:26+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A judge has found the government’s plan to cut emissions to 2030 too weak to give confidence that the country will stay within its legal carbon budget",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
           "link": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
           "published": "2026-12-16T18:19:09+01:00",
@@ -1440,6 +1337,17 @@
           "other_news": true
         },
         {
+          "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
+          "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
+          "published": "2026-12-17T13:44:57+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
+          "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
+          "other_news": true
+        },
+        {
           "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
           "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
           "published": "2026-12-16T11:00:27+00:00",
@@ -1447,17 +1355,17 @@
           "type": "news",
           "language": "fr",
           "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord",
-          "image": null,
+          "image": "https://r2.vert.eco/2026/12/16104747/image-43826cde-a248-80f5-8eac-c8b6656a0338-1024x683.jpg",
           "other_news": true
         },
         {
-          "title": "ArcelorMittal à Dunkerque, TotalEnergies à Gonfreville… Notre carte des 50 usines qui émettent le plus de gaz à effet de serre en France",
-          "link": "https://vert.eco/climat/y-a-t-il-un-site-industriel-polluant-pres-de-chez-vous-decouvrez-notre-carte-de-france-interactive/",
-          "published": "2026-12-15T05:00:00+00:00",
-          "source": "Vert Eco Articles",
+          "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+          "link": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
+          "published": "2026-12-17T13:48:15+00:00",
+          "source": "The Conversation",
           "type": "news",
-          "language": "fr",
-          "summary": "Les 50 sites industriels qui relâchent le plus de gaz à effet de serre en France ont diminué leurs émissions en 2025, mais de manière encore trop part",
+          "language": "en",
+          "summary": "Scientists have found lots of potential exomoons, but since they’re so distant and small, they can be hard to definitively detect.",
           "image": null,
           "other_news": true
         },

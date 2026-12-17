@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:55:02.664233+00:00",
+  "generated_at": "2026-12-17T18:28:28.778139+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -29,17 +29,6 @@
         }
       ],
       "Other Marine News": [
-        {
-          "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-          "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-          "published": "2026-11-30T16:53:56+00:00",
-          "source": "Carbonbrief",
-          "type": "news",
-          "language": "en",
-          "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;\nThe post Q&amp;A: What does",
-          "image": null,
-          "other_news": false
-        },
         {
           "title": "Plus de 83 millions de dollars seront versés à cinq pays par le fonds international pour les pertes et dommages causés par le dérèglement climatique",
           "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
@@ -384,7 +373,7 @@
           "other_news": false
         },
         {
-          "title": "Five countries to receive first loss and damage payouts from UN climate fund",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T16:38:34+00:00",
           "source": "BBC Ocean & Marine",
@@ -457,6 +446,17 @@
           "type": "news",
           "language": "en",
           "summary": "Today’s king tide is tomorrow’s ordinary high tide.",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+          "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+          "published": "2026-12-17T17:56:27+00:00",
+          "source": "Carbonbrief",
+          "type": "news",
+          "language": "en",
+          "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”&#8230;\nThe post Q&amp;A:",
           "image": null,
           "other_news": false
         },
@@ -1363,7 +1363,7 @@
         {
           "title": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
           "link": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
-          "published": "2026-12-17T17:25:11+01:00",
+          "published": "2026-12-17T17:25:10+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",

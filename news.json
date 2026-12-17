@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:01:06.967237+00:00",
+  "generated_at": "2026-12-17T13:07:14.168965+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -41,14 +41,14 @@
           "other_news": false
         },
         {
-          "title": "India ratifies High Seas Treaty weeks before first global meeting",
-          "link": "https://oceanographicmagazine.com/news/india-ratifies-high-seas-treaty-weeks-before-first-global-meeting/",
-          "published": "2026-12-11T16:29:12+00:00",
-          "source": "Oceanographic",
+          "title": "Plus de 83 millions de dollars seront versés à cinq pays par le fonds international pour les pertes et dommages causés par le dérèglement climatique",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
+          "published": "2026-12-17T12:29:15+01:00",
+          "source": "Le Monde Planète",
           "type": "news",
-          "language": "en",
-          "summary": "India has formally joined the UN agreement to protect marine life on the high seas, securing a voice as countries prepare to decide how the treaty wil",
-          "image": null,
+          "language": "fr",
+          "summary": "Avec ces indemnisations, l’Arménie, la Côte d’Ivoire, la Jamaïque, la Somalie et le Vanuatu vont pouvoir renforcer leurs infrastructures ou tenter de",
+          "image": "https://img.lemde.fr/2026/12/17/291/0/5500/2750/644/322/60/0/708e2a2_upload-1-ow3zjcw7hhsl-2022-06-20t092935z-1968172780-rc2weu9zubq2-rtrmadp-3-climate-change-somalia-crisis.JPG",
           "other_news": false
         },
         {
@@ -87,6 +87,17 @@
           "language": "en",
           "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
           "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
+          "other_news": false
+        },
+        {
+          "title": "Undersea avalanches funnel tonnes of microplastic down the Congo Canyon",
+          "link": "https://oceanographicmagazine.com/news/undersea-avalanches-funnel-tonnes-of-microplastic-down-the-congo-canyon/",
+          "published": "2026-12-17T09:00:33+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Sediment-laden currents carry an estimated 120 tonnes of microplastic a year past a single point more than 2,000 metres deep, a new study finds\nThe p",
+          "image": null,
           "other_news": false
         },
         {
@@ -452,7 +463,7 @@
           "other_news": false
         },
         {
-          "title": "Sardines, maquereaux et merlans : les nouveaux quotas de pêche de l'UE manquent d'ambition",
+          "title": "Sardines, maquereaux et merlans : l'UE s'accorde sur de nouveaux quotas de pêche",
           "link": "https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition",
           "published": "2026-12-16T14:10:30+00:00",
           "source": "Reporterre",
@@ -493,6 +504,17 @@
           "language": "fr",
           "summary": "Une trentaine d'associations environnementales, élus et personnalités exigent dans cette tribune de faire toute la lumière sur l",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241005__doucelin-deadfish241004_npbyy__v1__highres__deadfishatthecollangesdam_1_-7d184.jpg?1796895115",
+          "other_news": false
+        },
+        {
+          "title": "US clears first commercial deep-sea mining bid for environmental review",
+          "link": "https://oceanographicmagazine.com/news/us-clears-first-commercial-deep-sea-mining-bid-for-environmental-review/",
+          "published": "2026-12-17T13:00:35+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Conservationists condemn NOAA’s certification of The Metals Company’s application to mine the Clarion-Clipperton Zone, warning it undermines internati",
+          "image": null,
           "other_news": false
         },
         {
@@ -611,6 +633,17 @@
           "language": "en",
           "summary": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’A treaty document released ahead",
           "image": "https://i.guim.co.uk/img/media/4b3541f798e09dc81923055c26e86717a5abe124/0_70_2828_2263/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=f3f9aff2ecfa3b10c56cc30a8f5f9da6",
+          "other_news": true
+        },
+        {
+          "title": "Feu de cheminée : une pollution méconnue qu’il faut rendre visible",
+          "link": "https://theconversation.com/feu-de-cheminee-une-pollution-meconnue-quil-faut-rendre-visible-298670",
+          "published": "2026-12-17T09:32:52+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "En France, le chauffage au bois est le premier émetteur de particules fines PM2.5, le polluant de l’air le plus meurtrier. Mais les feux de cheminée s",
+          "image": null,
           "other_news": true
         },
         {
@@ -1011,17 +1044,6 @@
           "other_news": true
         },
         {
-          "title": "La COP31 s’est achevée sans accord formel : et maintenant ?",
-          "link": "https://theconversation.com/la-cop31-sest-achevee-sans-accord-formel-et-maintenant-297342",
-          "published": "2026-11-23T16:05:05+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Les divergences concernant les énergies fossiles lors du sommet des Nations unies sur le climat de cette année ont anéanti tout espoir d’accord.",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "A natural health service: how national parks can improve health and wellbeing",
           "link": "https://theconversation.com/a-natural-health-service-how-national-parks-can-improve-health-and-wellbeing-297557",
           "published": "2026-12-10T15:19:38+00:00",
@@ -1220,7 +1242,7 @@
           "other_news": true
         },
         {
-          "title": "Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF",
+          "title": "Un commissaire-enquêteur non renouvelé après un avis défavorable sur un projet éolien d'EDF",
           "link": "https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF",
           "published": "2026-12-16T16:13:03+00:00",
           "source": "Reporterre",
@@ -1352,17 +1374,6 @@
           "other_news": true
         },
         {
-          "title": "Green turtle’s recovery hides struggling populations, experts warn",
-          "link": "https://oceanographicmagazine.com/news/green-turtles-recovery-hides-struggling-populations-experts-warn/",
-          "published": "2026-12-11T16:00:27+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A year after green turtles were declared Least Concern, turtle specialists say several regional populations are still declining, as conservation group",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
           "link": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
           "published": "2026-12-16T18:19:09+01:00",
@@ -1398,12 +1409,12 @@
         {
           "title": "Dix idées de livres jeunesse pleins d’espoir pour la nature et les humains à offrir à Noël",
           "link": "https://www.lemonde.fr/intimites/article/2026/12/16/dix-idees-de-livres-jeunesse-pleins-d-espoir-pour-la-nature-et-les-humains-a-offrir-a-noel_6822134_6190330.html",
-          "published": "2026-12-16T05:30:06+01:00",
+          "published": "2026-12-16T05:30:01+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
           "summary": "« Chaud devant ». Voici une sélection d’œuvres de fiction dont les héros – humains, animaux et végétaux – font alliance avec d’autres êtres vivants po",
-          "image": "https://img.lemde.fr/2026/12/04/145/0/1270/635/644/322/60/0/ea7214b_upload-1-oqwrbrm2th77-un-abri.jpg",
+          "image": "https://img.lemde.fr/2026/12/04/641/0/1435/717/644/322/60/0/54e333b_upload-1-e06blah3fsba-160736-couverture-hres-0.jpg",
           "other_news": true
         },
         {
@@ -1525,17 +1536,6 @@
           "language": "en",
           "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Usi",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15074349/Mongabay_Thumbnail_WomenJaguar_Featured-338x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
-          "link": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
-          "published": "2026-12-15T03:00:01+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "KANCHANABURI &#38; RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14103356/IMG_8783-resized-768x512.jpg",
           "other_news": true
         }
       ]

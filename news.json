@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:47:18.453578+00:00",
+  "generated_at": "2026-12-18T13:57:52.998214+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -76,6 +76,17 @@
           "language": "en",
           "summary": "Sediment-laden currents carry an estimated 120 tonnes of microplastic a year past a single point more than 2,000 metres deep, a new study finds\nThe p",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
+          "link": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+          "published": "2026-12-18T13:54:38+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "COLOMBO — For generations, Sri Lankan households have relied on the traditional lunu polkatta, a salt container made from a coconut shell. The salt po",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18132146/image-1-768x512.png",
           "other_news": false
         }
       ],
@@ -191,17 +202,6 @@
           "summary": "The UK has agreed closer fishing and trade ties with the Faroe Islands, but campaigners say the deal secures nothing on dolphin hunts beyond a promise",
           "image": null,
           "other_news": false
-        },
-        {
-          "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
-          "link": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
-          "published": "2026-12-16T10:31:53+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have fou",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16102636/AD6I0988-manta-gigante-768x512.jpeg",
-          "other_news": false
         }
       ],
       "Nature-Based Solutions & Restoration": [
@@ -214,17 +214,6 @@
           "language": "en",
           "summary": "Jeremy Irons narrates an animation by Isle of Wight graduate Erin Longford, celebrating the Solent's seascape and accompanying an album whose proceeds",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
-          "link": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
-          "published": "2026-12-16T09:33:27+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast,",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
           "other_news": false
         }
       ],
@@ -1416,6 +1405,39 @@
           "other_news": true
         },
         {
+          "title": "After Iran war began, Americans sought transportation options less dependent on costly gas",
+          "link": "https://theconversation.com/after-iran-war-began-americans-sought-transportation-options-less-dependent-on-costly-gas-294004",
+          "published": "2026-12-18T13:32:35+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Public transit ridership, bike-sharing use and electric vehicle use all climbed after the US and Israel attacked Iran.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "How wildland managers in US and Europe are adapting to a changing climate",
+          "link": "https://theconversation.com/how-wildland-managers-in-us-and-europe-are-adapting-to-a-changing-climate-293416",
+          "published": "2026-12-18T13:32:26+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "As climate change transforms landscapes, there are 3 basic choices for wildlands managers: resist the changes, accept them or seek to direct them.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer",
+          "link": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
+          "published": "2026-12-18T13:32:18+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "We heard a lot about El Niño in 2026, but humans are an even bigger part of the answer behind global warming, as an atmospheric scientist explains.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
           "link": "https://theconversation.com/thousands-of-new-potential-planets-outside-the-solar-system-announced-with-one-huge-data-drop-from-the-gaia-telescope-299042",
           "published": "2026-12-17T21:56:26+00:00",
@@ -1457,6 +1479,17 @@
           "language": "en",
           "summary": "Scientists have found lots of potential exomoons, but since they’re so distant and small, they can be hard to definitively detect.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
+          "link": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+          "published": "2026-12-18T12:47:59+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) a",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17203535/01-Mongabay-Huamachuco-12-scaled-1-768x512.jpg",
           "other_news": true
         },
         {

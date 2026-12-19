@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:01:10.820321+00:00",
+  "generated_at": "2026-12-19T12:10:26.337551+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -201,6 +201,17 @@
           "language": "en",
           "summary": "The UK has agreed closer fishing and trade ties with the Faroe Islands, but campaigners say the deal secures nothing on dolphin hunts beyond a promise",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "When the Amazon is your aquarium",
+          "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+          "published": "2026-12-19T09:56:31+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, o",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/19095133/Mongabay_Thumbnail_FishCatch_Featured-768x512.jpg",
           "other_news": false
         }
       ],
@@ -1240,7 +1251,18 @@
           "other_news": true
         },
         {
-          "title": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
+          "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
+          "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
+          "published": "2026-12-19T06:10:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Tro",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1797660602",
+          "other_news": true
+        },
+        {
+          "title": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
           "link": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
           "published": "2026-12-18T15:37:34+00:00",
           "source": "Reporterre",

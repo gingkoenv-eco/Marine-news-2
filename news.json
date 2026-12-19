@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:09:37.632777+00:00",
+  "generated_at": "2026-12-19T06:01:10.820321+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -579,6 +579,17 @@
           "language": "en",
           "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+          "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+          "published": "2026-12-18T18:11:18+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lig",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18103006/galerazamba-saltworks-768x512.jpg",
           "other_news": false
         }
       ]
@@ -1339,6 +1350,17 @@
           "other_news": true
         },
         {
+          "title": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
+          "published": "2026-12-19T06:00:17+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Chaque semaine, l’équipe du podcast « Chaleur humaine » répond à vos questions sur la transition climatique",
+          "image": "https://img.lemde.fr/2025/10/23/250/0/3000/1500/644/322/60/0/269a2c5_upload-1-unixw4s49jcr-frame-70.jpg",
+          "other_news": true
+        },
+        {
           "title": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
           "link": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
           "published": "2026-12-18T11:30:03+01:00",
@@ -1369,28 +1391,6 @@
           "language": "fr",
           "summary": "Le gouvernement veut mettre un terme à 220 000 contrats accusés de peser trop lourd sur les finances publiques. Le groupe parlementaire Ensemble pour",
           "image": "https://img.lemde.fr/2026/11/10/0/0/5297/2648/644/322/60/0/438eb66_ftp-1-7y27ntoutkc3-2026-11-10t161647z-1711319009-rc22loakrzxv-rtrmadp-3-france-politics-parliament.JPG",
-          "other_news": true
-        },
-        {
-          "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
-          "published": "2026-12-16T18:19:09+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Les eurodéputés ont adopté, mardi 15 décembre, un amendement permettant aux constructeurs de voitures de luxe de déroger à la trajectoire de réduction",
-          "image": "https://img.lemde.fr/2026/12/16/431/0/6000/3000/644/322/60/0/4544ee3_upload-1-ltkptwnwzmx0-2025-10-07t083303z-78333213-rc2s3ha0m18z-rtrmadp-3-autos-ferrari.JPG",
-          "other_news": true
-        },
-        {
-          "title": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
-          "published": "2026-12-16T14:45:17+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombre",
-          "image": "https://img.lemde.fr/2026/12/16/623/0/7471/3735/644/322/60/0/3594126_upload-1-8ishz7jrlj1p-afp-20260218-97m37jl-v3-highres-topshotindiaeconomytechnologyenvironmentmineral-1.jpg",
           "other_news": true
         },
         {
@@ -1545,28 +1545,6 @@
           "language": "en",
           "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vin",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
-          "link": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
-          "published": "2026-12-16T22:22:26+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful project",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16173631/01-Banner-waterway-Amazon-Copia-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
-          "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
-          "published": "2026-12-16T17:38:22+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Va",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18154213/Cervus_elaphus_Luc_Viatour_2-e1797346302688-768x512.jpg",
           "other_news": true
         }
       ]

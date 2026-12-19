@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:10:26.337551+00:00",
+  "generated_at": "2026-12-19T13:18:59.029323+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -768,17 +768,6 @@
       ],
       "Marine Biodiversity & Conservation": [
         {
-          "title": "Heath's restoration to 'cut fire and flood risk'",
-          "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T06:15:31+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b995/live/85f1c510-fa2e-11f1-89f2-4ff09550d950.jpg",
-          "other_news": true
-        },
-        {
           "title": "Chemical diversity may matter more than biodiversity for healthy ecosystems – new study",
           "link": "https://theconversation.com/chemical-diversity-may-matter-more-than-biodiversity-for-healthy-ecosystems-new-study-297382",
           "published": "2026-12-14T14:33:34+00:00",
@@ -929,6 +918,17 @@
           "language": "en",
           "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T13:01:23+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
           "other_news": true
         },
         {

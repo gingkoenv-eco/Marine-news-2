@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:40:14.905216+00:00",
+  "generated_at": "2026-12-20T06:01:10.748358+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -29,17 +29,6 @@
         }
       ],
       "Other Marine News": [
-        {
-          "title": "Plus de 83 millions de dollars seront versés à cinq pays par le fonds international pour les pertes et dommages causés par le dérèglement climatique",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
-          "published": "2026-12-17T12:29:15+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Avec ces indemnisations, l’Arménie, la Côte d’Ivoire, la Jamaïque, la Somalie et le Vanuatu vont pouvoir renforcer leurs infrastructures ou tenter de",
-          "image": "https://img.lemde.fr/2026/12/17/291/0/5500/2750/644/322/60/0/708e2a2_upload-1-ow3zjcw7hhsl-2022-06-20t092935z-1968172780-rc2weu9zubq2-rtrmadp-3-climate-change-somalia-crisis.JPG",
-          "other_news": false
-        },
         {
           "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
           "link": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
@@ -538,6 +527,17 @@
           "other_news": false
         },
         {
+          "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+          "published": "2026-12-20T06:00:41+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la",
+          "image": "https://img.lemde.fr/2026/12/18/420/0/5040/2520/644/322/60/0/16ab9dc_upload-1-v0fktdeap2ip-vias-mantovaniandrea-14.jpg",
+          "other_news": false
+        },
+        {
           "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
           "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
           "published": "2026-12-17T05:00:00+00:00",
@@ -722,17 +722,6 @@
           "other_news": true
         },
         {
-          "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
-          "published": "2026-12-17T14:13:17+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a « pas pris le",
-          "image": "https://img.lemde.fr/2026/12/17/654/0/7849/3924/644/322/60/0/2e3483a_upload-1-g9ouu3ptobji-afp-20260410-a7db8hv-v2-highres-franceagriculture.jpg",
-          "other_news": true
-        },
-        {
           "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
           "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
           "published": "2026-12-17T12:07:53+00:00",
@@ -910,17 +899,6 @@
           "other_news": true
         },
         {
-          "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-          "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T14:10:23+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
-          "other_news": true
-        },
-        {
           "title": "Sydney to host William's environmental Earthshot Prize in 2027",
           "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T13:01:23+00:00",
@@ -932,6 +910,17 @@
           "other_news": true
         },
         {
+          "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+          "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T14:10:23+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+          "other_news": true
+        },
+        {
           "title": "New environment minister appointed to tackle climate change challenge",
           "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T19:30:30+00:00",
@@ -940,17 +929,6 @@
           "language": "en",
           "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cdc/live/014b68d0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T11:22:42+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
           "other_news": true
         },
         {

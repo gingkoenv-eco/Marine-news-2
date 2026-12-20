@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:18:45.721080+00:00",
+  "generated_at": "2026-12-20T13:27:58.942722+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -1467,17 +1467,6 @@
           "type": "news",
           "language": "en",
           "summary": "Recreation can affect and disturb wildlife. Land managers need better-integrated data to understand how human and animal activities overlap.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Can we power AI data centres without burning more fossil fuels?",
-          "link": "https://theconversation.com/can-we-power-ai-data-centres-without-burning-more-fossil-fuels-299206",
-          "published": "2026-12-17T16:01:56+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Today on The Conversation Weekly podcast: the challenges of powering data centres with renewables, and how clean energy could reshape where they’re bu",
           "image": null,
           "other_news": true
         },

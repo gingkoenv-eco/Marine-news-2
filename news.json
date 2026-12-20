@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:01:10.748358+00:00",
+  "generated_at": "2026-12-20T12:18:45.721080+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -529,7 +529,7 @@
         {
           "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
           "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-          "published": "2026-12-20T06:00:41+01:00",
+          "published": "2026-12-20T06:00:32+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -896,6 +896,28 @@
           "language": "en",
           "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+          "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T09:23:15+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e3/live/29fb0550-fa15-11f1-837e-c9a263082d10.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Ancient woodland purchase expands nature reserve",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T07:05:49+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
           "other_news": true
         },
         {
@@ -1424,17 +1446,6 @@
           "language": "fr",
           "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
           "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
-          "other_news": true
-        },
-        {
-          "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
-          "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
-          "published": "2026-12-16T11:00:27+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord",
-          "image": "https://r2.vert.eco/2026/12/16104747/image-43826cde-a248-80f5-8eac-c8b6656a0338-1024x683.jpg",
           "other_news": true
         },
         {

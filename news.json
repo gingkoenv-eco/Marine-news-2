@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:48:46.704979+00:00",
+  "generated_at": "2026-12-21T06:01:19.792230+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -25,19 +25,6 @@
           "language": "en",
           "summary": "The Arctic Report Card has been tracking changes in a region vital to the health of the entire planet for over 20 years. The US government tried to ca",
           "image": null,
-          "other_news": false
-        }
-      ],
-      "Other Marine News": [
-        {
-          "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
-          "link": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
-          "published": "2026-12-16T23:40:41+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A planned U.S. government lease sale to auction off rights to seabed resources in the waters surrounding the Commonwealth of the Northern Mariana Isla",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16230556/l.-38827990125_857b7eb23f_o-1-768x512.jpg",
           "other_news": false
         }
       ]
@@ -571,17 +558,6 @@
           "other_news": false
         },
         {
-          "title": "We excavated fireplaces deep in the Gulf of Carpentaria, and found evidence of Indonesian seafarers from 275 years ago",
-          "link": "https://theconversation.com/we-excavated-fireplaces-deep-in-the-gulf-of-carpentaria-and-found-evidence-of-indonesian-seafarers-from-275-years-ago-298733",
-          "published": "2026-12-17T19:09:25+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "New archaeological evidence shows Yanyuwa Country, 970 km southeast of Darwin, was the farthest place regularly visited by the Makassans.",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Celebrating Pantone’s 2027 Color of the Year: Aqua Splash",
           "link": "https://oceanconservancy.org/blog/2026/12/04/pantone-2027-aqua-splash/",
           "published": "2026-12-04T21:06:42+00:00",
@@ -896,6 +872,17 @@
           "language": "en",
           "summary": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings",
           "image": "https://i.guim.co.uk/img/media/a5af3b79b9cab3ac80dea720738690cda8ef2125/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=e2d08ed20627d2b792464edf3c94cf1d",
+          "other_news": true
+        },
+        {
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T02:09:25+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
           "other_news": true
         },
         {
@@ -1405,28 +1392,6 @@
           "other_news": true
         },
         {
-          "title": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
-          "published": "2026-12-18T11:30:03+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "La Cour administrative suprême finlandaise a donné raison, jeudi 17 décembre, à deux ONG environnementales qui reprochaient à la coalition au pouvoir",
-          "image": "https://img.lemde.fr/2026/11/20/468/0/5616/2808/644/322/60/0/4b344c6_ftp-1-7gsjniey8igh-66c24e05b1f74909a15f6e083a311b88-0-cf002901800c429f905260ba20ce76f2.jpg",
-          "other_news": true
-        },
-        {
-          "title": "La transition énergétique toujours difficilement accessible aux moins aisés, selon l’Institut de l’économie pour le climat",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/18/la-transition-energetique-toujours-difficilement-accessible-aux-moins-aises-selon-l-institut-de-l-economie-pour-le-climat_6822775_3244.html",
-          "published": "2026-12-18T07:00:10+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "S’équiper d’une voiture électrique, rénover thermiquement son logement ou installer une pompe à chaleur reste très onéreux pour les ménages les moins",
-          "image": "https://img.lemde.fr/2026/12/17/578/0/4624/2312/644/322/60/0/269c6b6_upload-1-flufwvrtuby1-maxnewsspecialtwo819674.jpg",
-          "other_news": true
-        },
-        {
           "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
           "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
           "published": "2026-12-18T10:03:00+00:00",
@@ -1457,6 +1422,28 @@
           "language": "en",
           "summary": "Many of these planets were detected using an unconventional method called astrometry.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
+          "link": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
+          "published": "2026-12-21T05:43:08+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly be",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512-1.jpg",
+          "other_news": true
+        },
+        {
+          "title": "In memoriam: 94 lives devoted to nature",
+          "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+          "published": "2026-12-21T01:36:55+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1-768x512.jpg",
           "other_news": true
         },
         {

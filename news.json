@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:24:35.247838+00:00",
+  "generated_at": "2026-12-21T16:55:30.091624+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -130,6 +130,17 @@
           "type": "news",
           "language": "en",
           "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise:",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Did the giant shark Megalodon swim as far north as the Arctic? A fossil tooth from over 100 years ago may hold the key",
+          "link": "https://theconversation.com/did-the-giant-shark-megalodon-swim-as-far-north-as-the-arctic-a-fossil-tooth-from-over-100-years-ago-may-hold-the-key-295994",
+          "published": "2026-12-21T15:12:16+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "A century-old report of a Megalodon tooth found on Spitsbergen sparked a recent debate.",
           "image": null,
           "other_news": false
         },
@@ -470,6 +481,17 @@
           "other_news": false
         },
         {
+          "title": "Harmful algal blooms are moving north, satellite study finds",
+          "link": "https://oceanographicmagazine.com/news/harmful-algal-blooms-are-moving-north-satellite-study-finds/",
+          "published": "2026-12-21T16:00:53+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty years of satellite images show toxic blooms shifting towards cooler northern coasts rather than becoming more common worldwide\nThe post Harmful",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Aerial penguin survey maps hundreds of colonies across Antarctica",
           "link": "https://oceanographicmagazine.com/news/aerial-penguin-survey-maps-hundreds-of-colonies-across-antarctica/",
           "published": "2026-12-18T09:51:37+00:00",
@@ -621,6 +643,17 @@
           "other_news": true
         },
         {
+          "title": "Neige industrielle, neige de pollution, neige de culture… Quand les mots racontent un monde qui change",
+          "link": "https://theconversation.com/neige-industrielle-neige-de-pollution-neige-de-culture-quand-les-mots-racontent-un-monde-qui-change-299204",
+          "published": "2026-12-21T14:51:14+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Tous ces termes en disent long sur le cadrage que l’on souhaite donner à ces diverses neiges, explique la sémiologue Anne Parizot.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Feu de cheminée : une pollution méconnue qu’il faut rendre visible",
           "link": "https://theconversation.com/feu-de-cheminee-une-pollution-meconnue-quil-faut-rendre-visible-298670",
           "published": "2026-12-17T09:32:52+00:00",
@@ -722,17 +755,6 @@
           "other_news": true
         },
         {
-          "title": "Humans are driving Earth’s second-fastest mass extinction – but could become its greatest ever force for biodiversity recovery",
-          "link": "https://theconversation.com/humans-are-driving-earths-second-fastest-mass-extinction-but-could-become-its-greatest-ever-force-for-biodiversity-recovery-298158",
-          "published": "2026-12-02T15:23:04+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
           "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
           "published": "2026-12-18T16:41:21+00:00",
@@ -805,6 +827,17 @@
           "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
           "image": null,
           "other_news": true
+        },
+        {
+          "title": "Did the king over-step by intervening in plans to scrap the Lords? A constitutional expert explains what all the fuss is about",
+          "link": "https://theconversation.com/did-the-king-over-step-by-intervening-in-plans-to-scrap-the-lords-a-constitutional-expert-explains-what-all-the-fuss-is-about-299469",
+          "published": "2026-12-21T15:09:48+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Charles is free to express concern about policy decisions but typically does so privately.",
+          "image": null,
+          "other_news": true
         }
       ],
       "Other Marine News": [
@@ -842,13 +875,13 @@
           "other_news": true
         },
         {
-          "title": "US braces for storm that could bring Christmas travel disruption",
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T12:46:25+00:00",
+          "published": "2026-12-21T16:45:04+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
           "other_news": true
         },
@@ -974,13 +1007,13 @@
           "other_news": true
         },
         {
-          "title": "L’Europe reporte le contrôle des émissions de méthane de ses importations, au risque de ne pas tenir ses promesses climatiques",
-          "link": "https://theconversation.com/leurope-reporte-le-controle-des-emissions-de-methane-de-ses-importations-au-risque-de-ne-pas-tenir-ses-promesses-climatiques-296607",
-          "published": "2026-11-24T15:06:31+00:00",
-          "source": "The Conversation FR",
+          "title": "The UK media is increasingly discussing net zero without explaining why it matters – new report",
+          "link": "https://theconversation.com/the-uk-media-is-increasingly-discussing-net-zero-without-explaining-why-it-matters-new-report-299462",
+          "published": "2026-12-21T16:10:15+00:00",
+          "source": "The Conversation UK",
           "type": "news",
-          "language": "fr",
-          "summary": "Ce règlement constitue pourtant un effort nécessaire si l’Union européenne souhaite tenir ses engagements pris lors de la COP26, en 2021, à travers le",
+          "language": "en",
+          "summary": "Only 41% of newspaper articles that mention ‘net zero’ also mention ‘climate change’ or similar terms, finds new research.",
           "image": null,
           "other_news": true
         },
@@ -1190,7 +1223,7 @@
           "type": "news",
           "language": "fr",
           "summary": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l",
-          "image": "https://asset.lemde.fr/medias/img/social-network/default.png",
+          "image": "https://img.lemde.fr/2026/12/21/180/0/1226/613/644/322/60/0/504f807_upload-1-ax66vklmvcpl-capture-d-e-cran-2026-12-21-a-16-21-53.png",
           "other_news": true
         },
         {
@@ -1213,17 +1246,6 @@
           "language": "fr",
           "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation a",
           "image": "https://img.lemde.fr/2026/12/18/554/0/4500/2250/644/322/60/0/e0e2a4d_upload-1-gzbjzzcm42if-mfache-08122026-le-monde-enjeux-de-modernisation-du-systeme-neste-hautes-pyrenees-044.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
-          "published": "2026-12-19T06:00:17+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Chaque semaine, l’équipe du podcast « Chaleur humaine » répond à vos questions sur la transition climatique",
-          "image": "https://img.lemde.fr/2025/10/23/250/0/3000/1500/644/322/60/0/269a2c5_upload-1-unixw4s49jcr-frame-70.jpg",
           "other_news": true
         },
         {

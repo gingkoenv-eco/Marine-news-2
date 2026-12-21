@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:55:30.091624+00:00",
+  "generated_at": "2026-12-21T21:02:59.598440+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -729,17 +729,6 @@
           "summary": "If you’ve ever driven down a road or walked along a crosswalk, you’ve probably noticed painted dividing lines. But did you know that paint is actually",
           "image": null,
           "other_news": true
-        },
-        {
-          "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
-          "link": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
-          "published": "2026-12-17T17:22:03+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17170243/Picture-1-718x512.png",
-          "other_news": true
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -877,12 +866,12 @@
         {
           "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T16:45:04+00:00",
+          "published": "2026-12-21T19:12:03+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
           "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
           "other_news": true
         },
         {
@@ -1007,8 +996,8 @@
           "other_news": true
         },
         {
-          "title": "The UK media is increasingly discussing net zero without explaining why it matters – new report",
-          "link": "https://theconversation.com/the-uk-media-is-increasingly-discussing-net-zero-without-explaining-why-it-matters-new-report-299462",
+          "title": "The UK media is increasingly discussing net zero without even mentioning climate change – new report",
+          "link": "https://theconversation.com/the-uk-media-is-increasingly-discussing-net-zero-without-even-mentioning-climate-change-new-report-299462",
           "published": "2026-12-21T16:10:15+00:00",
           "source": "The Conversation UK",
           "type": "news",
@@ -1216,6 +1205,17 @@
           "other_news": true
         },
         {
+          "title": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
+          "published": "2026-12-21T18:42:38+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "L’an dernier à la même époque, 54 accidents de chasse, dont trois mortels, avaient été constatés par l’organisme public. La saison complète 2025-2026",
+          "image": "https://img.lemde.fr/2026/12/21/1350/0/8100/4050/644/322/60/0/1320fb9_upload-1-w2udkcz79fe3-afp-20261122-d8a73zl-v1-highres-francehuntinganimal.jpg",
+          "other_news": true
+        },
+        {
           "title": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
           "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
           "published": "2026-12-21T15:32:26+01:00",
@@ -1268,6 +1268,39 @@
           "language": "fr",
           "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
           "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
+          "link": "https://theconversation.com/the-little-known-story-of-how-germ-warfare-against-rabbits-in-australia-backfired-in-europe-295980",
+          "published": "2026-12-21T19:11:53+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Myxomatosis decimated Austalia’s wild rabbits. But it led to many unintended consequences for nature and for people.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
+          "link": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+          "published": "2026-12-21T18:25:45+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Cont",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21180448/FishingLakeVictoria_1-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
+          "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
+          "published": "2026-12-21T07:00:44+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey th",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512-1.jpg",
           "other_news": true
         },
         {
@@ -1356,17 +1389,6 @@
           "language": "en",
           "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17172013/ELMS_-_Estoril_-_4_Horas_15540743839-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
-          "link": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
-          "published": "2026-12-17T17:40:03+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them co",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/10/29224057/National-Weighted-rarity-of-Imperiled-Species-768x512.jpg",
           "other_news": true
         }
       ]

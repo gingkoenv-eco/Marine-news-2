@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:01:19.792230+00:00",
+  "generated_at": "2026-12-21T15:24:35.247838+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -41,6 +41,17 @@
           "language": "en",
           "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
           "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
+          "other_news": false
+        },
+        {
+          "title": "Judge rules Thames Water deliberately underinvested before sewage spills killed thousands of fish",
+          "link": "https://oceanographicmagazine.com/news/judge-rules-thames-water-deliberately-underinvested-before-sewage-spills-killed-thousands-of-fish/",
+          "published": "2026-12-21T13:34:21+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A court has rejected Thames Water's attempt to blame the regulator for years of sewage pollution, finding that it chose not to maintain failing pipes",
+          "image": null,
           "other_news": false
         },
         {
@@ -123,13 +134,13 @@
           "other_news": false
         },
         {
-          "title": "Guess who? Octopus change disguises on Caribbean coral reef",
-          "link": "https://oceanographicmagazine.com/news/guess-who-octopus-change-disguises-on-caribbean-coral-reef/",
-          "published": "2026-12-15T11:36:43+00:00",
-          "source": "Oceanographic",
+          "title": "Benin’s 12 native palms have 246 uses. First-ever inventory shows some face threat of extinction",
+          "link": "https://theconversation.com/benins-12-native-palms-have-246-uses-first-ever-inventory-shows-some-face-threat-of-extinction-296300",
+          "published": "2026-12-21T07:00:44+00:00",
+          "source": "The Conversation",
           "type": "news",
           "language": "en",
-          "summary": "Eight years of Caribbean fieldwork reveal how the common octopus switches between background matching, masquerade and disruptive patterns within secon",
+          "summary": "People in Benin use native palms in 246 ways, from weaving fish traps to making wine. The first ever inventory finds that some are at risk.",
           "image": null,
           "other_news": false
         },
@@ -327,6 +338,17 @@
           "other_news": false
         },
         {
+          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+          "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T12:47:35+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+          "other_news": false
+        },
+        {
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T16:38:34+00:00",
@@ -448,39 +470,6 @@
           "other_news": false
         },
         {
-          "title": "Sardines, maquereaux et merlans : l'UE s'accorde sur de nouveaux quotas de pêche",
-          "link": "https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition",
-          "published": "2026-12-16T14:10:30+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Après de longues heures de négociation, les pays de l'Union européenne ont trouvé un accord, dans la nuit de mardi à mercredi 16",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/pexels-ana-hidalgo-burgos-4848204-21814856-c5a8a.jpg?1797430233",
-          "other_news": false
-        },
-        {
-          "title": "« C'est un scandale absolu » : l'Europe pourrait subventionner la surpêche et les méganavires",
-          "link": "https://reporterre.net/C-est-un-scandale-absolu-l-Europe-pourrait-subventionner-la-surpeche-et-les-meganavires",
-          "published": "2026-12-15T18:37:53+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une vingtaine d'eurodéputés, des socialistes à l'extrême droite, se sont accordés pour augmenter les subventions à la surpêche e",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/kl_749_margiris_klaipeda_imo_8301187-7c89c.jpg?1797359880",
-          "other_news": false
-        },
-        {
-          "title": "« On ne mange pas que du sucre ! » : le plan du RN fait grincer des dents à La Réunion",
-          "link": "https://reporterre.net/Le-RN-en-pleine-promo-de-son-plan-derisoire-et-colonial-pour-La-Reunion",
-          "published": "2026-12-14T16:37:56+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Alors que Marine Le Pen est arrivée à La Réunion le 14 décembre pour trois jours, Reporterre a épluché son programme présidentie",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261213__e2e68kz__v1__highres__france2027politicselection_1_-a81a6.jpg?1797266284",
-          "other_news": false
-        },
-        {
           "title": "Aerial penguin survey maps hundreds of colonies across Antarctica",
           "link": "https://oceanographicmagazine.com/news/aerial-penguin-survey-maps-hundreds-of-colonies-across-antarctica/",
           "published": "2026-12-18T09:51:37+00:00",
@@ -514,6 +503,17 @@
           "other_news": false
         },
         {
+          "title": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+          "link": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
+          "published": "2026-12-21T12:03:04+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les pertur",
+          "image": "https://img.lemde.fr/2026/12/21/319/0/3828/1914/644/322/60/0/0935a08_ftp-1-k3sivhbowxgp-afp-e34g8u8.jpg",
+          "other_news": false
+        },
+        {
           "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
           "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
           "published": "2026-12-20T06:00:32+01:00",
@@ -536,14 +536,14 @@
           "other_news": false
         },
         {
-          "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
-          "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
-          "published": "2026-12-16T12:03:09+00:00",
-          "source": "Vert Eco Articles",
+          "title": "The NHS faces a winter crisis — so why does A&E demand fall on Christmas Day?",
+          "link": "https://theconversation.com/the-nhs-faces-a-winter-crisis-so-why-does-aande-demand-fall-on-christmas-day-298680",
+          "published": "2026-12-21T10:42:06+00:00",
+          "source": "The Conversation",
           "type": "news",
-          "language": "fr",
-          "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la",
-          "image": "https://r2.vert.eco/2026/12/16095748/Tofu-fauxmon-Melanie-1024x683.jpg",
+          "language": "en",
+          "summary": "Illness and injury don’t take holidays. Here’s what can we learn from the fall in A&amp;E attendances on Christmas Day.",
+          "image": null,
           "other_news": false
         },
         {
@@ -673,39 +673,6 @@
           "language": "en",
           "summary": "A river researcher travels from Thailand to Nigeria and the US to examine how the mining boom for copper, lithium and other critical materials is thre",
           "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Un village soufflé par l'explosion d'une usine d'explosifs : en Serbie, les habitants s'inquiètent de la pollution",
-          "link": "https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l",
-          "published": "2026-12-16T10:20:07+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "L'explosion d'une usine d'explosifs en Serbie a soufflé un village dans la nuit du 11 au 12 décembre et fait 14 morts et près de",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261215__e2kc4g3__v1__highres__serbiaexplosionfactoryweaponry-e81a5.jpg?1797416414",
-          "other_news": true
-        },
-        {
-          "title": "Exploitation et pollution : la face cachée de l'empire du luxe LVMH",
-          "link": "https://reporterre.net/Exploitation-et-pollution-la-face-cachee-de-l-empire-du-luxe-LVMH",
-          "published": "2026-12-16T06:01:00+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Sacs Dior confectionnés par des ouvriers exploités, Sephora et son label « clean » trompeur, des ateliers qui polluent... Report",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/lvmh_1_-bab29.jpg?1797400862",
-          "other_news": true
-        },
-        {
-          "title": "« On a eu raison de douter » : ces femmes enceintes et nourrissons affectés par une pollution de l'eau du robinet",
-          "link": "https://reporterre.net/On-a-eu-raison-de-douter-ces-femmes-enceintes-et-nourrissons-affectes-par-une-pollution",
-          "published": "2026-12-15T15:26:22+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une pollution de l'eau potable par les nitrates affecte particulièrement les femmes enceintes et les bébés de moins de 6 mois. E",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bebe_eau-13bd9.jpg?1797348383",
           "other_news": true
         },
         {
@@ -877,23 +844,12 @@
         {
           "title": "US braces for storm that could bring Christmas travel disruption",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T02:09:25+00:00",
+          "published": "2026-12-21T12:46:25+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
           "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Charting a comeback for one of Scotland's rarest birds",
-          "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T16:45:38+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
           "other_news": true
         },
         {
@@ -916,17 +872,6 @@
           "language": "en",
           "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T13:01:23+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
           "other_news": true
         },
         {
@@ -1040,6 +985,17 @@
           "other_news": true
         },
         {
+          "title": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside",
+          "link": "https://theconversation.com/david-attenborough-is-on-the-cover-of-the-bbc-white-paper-but-climate-change-isnt-inside-299410",
+          "published": "2026-12-21T10:38:55+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "The government’s plan for the BBC uses ‘sustainable’ more than 50 times. Not once does it mean the environment.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Dune’s vision of engineering the climate is a relic from the 1960s – when humans thought they were still in control",
           "link": "https://theconversation.com/dunes-vision-of-engineering-the-climate-is-a-relic-from-the-1960s-when-humans-thought-they-were-still-in-control-299341",
           "published": "2026-12-18T09:58:39+00:00",
@@ -1113,28 +1069,6 @@
           "type": "news",
           "language": "en",
           "summary": "Hidden among the needles and branches of a Christmas tree, can be  a miniature ecosystem of insects, spiders and other tiny creatures.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "12 Statues of Liberty or 1,200 Olympic swimming pools? Why climate reporters need to choose their analogies carefully",
-          "link": "https://theconversation.com/12-statues-of-liberty-or-1-200-olympic-swimming-pools-why-climate-reporters-need-to-choose-their-analogies-carefully-296619",
-          "published": "2026-12-02T11:02:46+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "A familiar unit of measurement ceases to be imaginable when it is multiplied beyond the scale of people’s experience.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "UN has scored nations based on environmental stewardship – here’s why the UK ranked 20th",
-          "link": "https://theconversation.com/un-has-scored-nations-based-on-environmental-stewardship-heres-why-the-uk-ranked-20th-297571",
-          "published": "2026-12-01T14:22:32+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Countries at similar levels of human and economic development can differ widely in how they relate to nature.",
           "image": null,
           "other_news": true
         },
@@ -1249,130 +1183,31 @@
           "other_news": true
         },
         {
-          "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
-          "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
-          "published": "2026-12-19T06:10:00+00:00",
-          "source": "Reporterre",
+          "title": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
+          "published": "2026-12-21T15:32:26+01:00",
+          "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Tro",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1797660602",
+          "summary": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l",
+          "image": "https://asset.lemde.fr/medias/img/social-network/default.png",
           "other_news": true
         },
         {
-          "title": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
-          "link": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
-          "published": "2026-12-18T15:37:34+00:00",
-          "source": "Reporterre",
+          "title": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+          "published": "2026-12-21T11:00:12+01:00",
+          "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
-          "summary": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nation",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1797608258",
-          "other_news": true
-        },
-        {
-          "title": "Un commissaire-enquêteur non renouvelé après un avis défavorable sur un projet éolien d'EDF",
-          "link": "https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF",
-          "published": "2026-12-16T16:13:03+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Gabriel Ullmann semble décidément être un commissaire-enquêteur qui dérange. Cette fonction essentielle à la démocratie environn",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241127__hl_qtop_2590520__v1__highres__francewindturbinescountrysidecoteopale_1_-e7a65.jpg?1797437636",
-          "other_news": true
-        },
-        {
-          "title": "Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d'un territoire",
-          "link": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
-          "published": "2026-12-16T15:07:52+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Un centre de données et/ou supercalculateur pourrait être construit à proximité de Bure, dans la Meuse, où est déjà prévu Cigéo,",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20180419__pitton-notitle180419_npfj1__v1__highres__protestdayagainstfrenchpresi_1_-48195.jpg?1797433756",
-          "other_news": true
-        },
-        {
-          "title": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
-          "link": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
-          "published": "2026-12-16T12:24:33+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le Brésil a été le seul membre du G20 à ne pas signer la déclaration finale. Le pays a justifié sa décision par le « silence » d",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2md79b__v1__midres__usbrazilpoliticsdiplomacyg20-9e145.jpg?1797423876",
-          "other_news": true
-        },
-        {
-          "title": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
-          "link": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite",
-          "published": "2026-12-15T20:38:25+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Les émissions de gaz à effet de serre du secteur industriel ont diminué de 5,2 % en 2025 en France, selon un rapport du Réseau A",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260325__a4pa4qj__v1__highres__francerefineryindustryoil-c51c1.jpg?1797367106",
-          "other_news": true
-        },
-        {
-          "title": "69 millions d'euros de coupes dans les agences de l'environnement",
-          "link": "https://reporterre.net/69-millions-d-euros-de-coupes-dans-les-agences-de-l-environnement",
-          "published": "2026-12-15T13:23:44+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Et 69 millions d'euros en moins pour l'écologie ! Dans l'ultime version du projet de loi de finances pour 2027, plusieurs opérat",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260723__c2zt7nq__v1__highres__franceenvironmentecosystem-ae1af.jpg?1797341024",
-          "other_news": true
-        },
-        {
-          "title": "15 ans de dissimulation : une étude révèle les dangers d'un pesticide pour le développement du cerveau",
-          "link": "https://reporterre.net/15-ans-de-dissimulation-une-etude-revele-les-dangers-d-un-pesticide-pour-le-developpement",
-          "published": "2026-12-14T14:33:13+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Selon une étude publiée dans la revue Environmental Health et relayée par Le Monde, le fabricant japonais ISK Biosciences aurait",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dscf4074-e0e09.jpg?1797259033",
-          "other_news": true
-        },
-        {
-          "title": "« Ils ont fait changer les serrures » : une association d'écologie populaire évincée par une ville de gauche",
-          "link": "https://reporterre.net/Ils-ont-fait-changer-les-serrures-une-association-d-ecologie-populaire-evincee-par-une",
-          "published": "2026-12-14T13:19:52+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "En conflit avec le maire Karim Bouamrane, l'association Banlieues Climat a perdu ses locaux en Seine-Saint-Denis. Un rassembleme",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/20_-_-2-e3b96.jpg?1797254403",
-          "other_news": true
-        },
-        {
-          "title": "Cidre, comté, champagne... Les produits d'origine protégée sont affectés par le dérèglement climatique",
-          "link": "https://reporterre.net/Cidre-comte-champagne-Les-produits-d-origine-protegee-sont-affectes-par-le-dereglement",
-          "published": "2026-12-13T23:30:00+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Champagne, crémant, comté… Le changement climatique pourrait (aussi) ruiner nos repas de fête. Une analyse de l'Energy and Clima",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH468/durdecomtesurlavenir-98e43.jpg?1796990068",
-          "other_news": true
-        },
-        {
-          "title": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
-          "link": "https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte",
-          "published": "2026-12-11T17:54:07+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "La sixième étape des négociations, terminée jeudi 10 décembre, n'a pas fait grand bruit. Ces discussions pendant dix jours à Nai",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261118__d7vv363__v1__highres__turkeyuncop31climatesummit_1_-66f4e.jpg?1797011692",
+          "summary": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, p",
+          "image": "https://img.lemde.fr/2026/01/06/1000/0/6000/3000/644/322/60/0/5cdd537_upload-1-7ze6mjcfdytz-000-36wj4x9.jpg",
           "other_news": true
         },
         {
           "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
           "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-          "published": "2026-12-19T15:00:08+01:00",
+          "published": "2026-12-19T15:00:06+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1411,17 +1246,6 @@
           "language": "fr",
           "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
           "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-          "link": "https://theconversation.com/thousands-of-new-potential-planets-outside-the-solar-system-announced-with-one-huge-data-drop-from-the-gaia-telescope-299042",
-          "published": "2026-12-17T21:56:26+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Many of these planets were detected using an unconventional method called astrometry.",
-          "image": null,
           "other_news": true
         },
         {
@@ -1521,17 +1345,6 @@
           "language": "en",
           "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them co",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/10/29224057/National-Weighted-rarity-of-Imperiled-Species-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
-          "link": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
-          "published": "2026-12-17T03:30:52+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vin",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-768x512.jpg",
           "other_news": true
         }
       ]

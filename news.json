@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:03:09.469933+00:00",
+  "generated_at": "2026-12-22T19:18:55.336729+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -19,6 +19,17 @@
     "Research & Science": {},
     "General News": {
       "Plastic & Ocean Pollution": [
+        {
+          "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+          "link": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+          "published": "2026-12-22T16:53:01+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research findsMother sea turtles are pas",
+          "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=140&quality=85&auto=format&fit=max&s=580e5f7153286fa6c30ca44fcb0fdc2a",
+          "other_news": false
+        },
         {
           "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
           "link": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
@@ -50,6 +61,17 @@
           "language": "en",
           "summary": "Sediment-laden currents carry an estimated 120 tonnes of microplastic a year past a single point more than 2,000 metres deep, a new study finds\nThe p",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+          "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+          "published": "2026-12-22T15:47:44+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18130052/Rajesh_going_to_middle_river_for_cleaning-768x512.jpg",
           "other_news": false
         },
         {
@@ -193,7 +215,7 @@
         {
           "title": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
           "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
-          "published": "2026-12-22T05:00:11+01:00",
+          "published": "2026-12-22T05:00:09+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -512,6 +534,17 @@
           "other_news": false
         },
         {
+          "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+          "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+          "published": "2026-12-22T18:37:00+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévèr",
+          "image": "https://img.lemde.fr/2026/12/22/546/0/6553/3276/644/322/60/0/1ab39cc_upload-1-x0keo069g0ge-2022-09-05t000000z-707687625-rc20bw9qvtv3-rtrmadp-3-health-coronavirus-china.JPG",
+          "other_news": false
+        },
+        {
           "title": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
           "link": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
           "published": "2026-12-21T12:03:04+01:00",
@@ -520,17 +553,6 @@
           "language": "fr",
           "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les pertur",
           "image": "https://img.lemde.fr/2026/12/21/319/0/3828/1914/644/322/60/0/0935a08_ftp-1-k3sivhbowxgp-afp-e34g8u8.jpg",
-          "other_news": false
-        },
-        {
-          "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-          "published": "2026-12-20T06:00:32+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la",
-          "image": "https://img.lemde.fr/2026/12/18/420/0/5040/2520/644/322/60/0/16ab9dc_upload-1-v0fktdeap2ip-vias-mantovaniandrea-14.jpg",
           "other_news": false
         },
         {
@@ -731,6 +753,28 @@
           "other_news": true
         },
         {
+          "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
+          "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
+          "published": "2026-12-22T18:52:53+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "As New Zealand gets hotter, cities will need more urban biodiversity to reduce heat exposure and protect people’s health.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
+          "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+          "published": "2026-12-22T15:08:59+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seaso",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17115810/swift-parrot-hollow-e1797508706629-768x512.jpg",
+          "other_news": true
+        },
+        {
           "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
           "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
           "published": "2026-12-18T16:41:21+00:00",
@@ -739,17 +783,6 @@
           "language": "en",
           "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153403/youth-at-COP17-Yerevan-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Why are tropical insects being ignored by science?",
-          "link": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
-          "published": "2026-12-18T04:07:17+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in tem",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18040706/Orange_oakleaf1_butterfly_Kallima_inachus_open_wing_position_revealing_dramatic_coloring_gailhampshire-1-768x512.jpg",
           "other_news": true
         }
       ],
@@ -846,17 +879,6 @@
           "language": "en",
           "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
-          "other_news": true
-        },
-        {
-          "title": "New environment minister appointed to tackle climate change challenge",
-          "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T19:30:30+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cdc/live/014b68d0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
           "other_news": true
         },
         {
@@ -1146,6 +1168,17 @@
           "other_news": true
         },
         {
+          "title": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
+          "published": "2026-12-22T16:32:18+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau bu",
+          "image": "https://img.lemde.fr/2026/12/22/493/0/5917/2958/644/322/60/0/7cb5b97_upload-1-wthnqzittjbd-afp-20250717-673v7au-v1-highres-francepoliticsgovernmentindustryenvironment.jpg",
+          "other_news": true
+        },
+        {
           "title": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
           "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
           "published": "2026-12-22T12:24:22+01:00",
@@ -1319,17 +1352,6 @@
           "language": "en",
           "summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, su",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17183035/terreiros-2-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Nepal’s ‘Pure as Paradise’ tourism hub struggles with a waste crisis",
-          "link": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/",
-          "published": "2026-12-18T06:11:12+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal&#8217;s main tourism hub, are littered with piles of garbage. Vis",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18044102/photo-credit_yunish-Gurung-_Pokhara-768x512.jpeg",
           "other_news": true
         }
       ]

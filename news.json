@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:02:50.390631+00:00",
+  "generated_at": "2026-12-22T15:03:09.469933+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -151,17 +151,6 @@
           "language": "en",
           "summary": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help giv",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18084040/Mongabay_Thumbnail_CoralSperm_Featured-338x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
-          "link": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
-          "published": "2026-12-18T01:59:57+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The Mesoamerican Reef stretches more than a thousand kilometers along the Caribbean coast from Mexico to Belize, Guatemala and Honduras. It’s the larg",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18014716/OceanImageBank_NoemiMerz_18-768x512.jpg",
           "other_news": false
         }
       ],
@@ -553,17 +542,6 @@
           "language": "fr",
           "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte c",
           "image": "https://r2.vert.eco/2026/12/16135441/image-43026cde-a248-808b-b7fc-e5e6399a237c-1024x768.jpg",
-          "other_news": false
-        },
-        {
-          "title": "The NHS faces a winter crisis — so why does A&E demand fall on Christmas Day?",
-          "link": "https://theconversation.com/the-nhs-faces-a-winter-crisis-so-why-does-aande-demand-fall-on-christmas-day-298680",
-          "published": "2026-12-21T10:42:06+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Illness and injury don’t take holidays. Here’s what can we learn from the fall in A&amp;E attendances on Christmas Day.",
-          "image": null,
           "other_news": false
         },
         {
@@ -959,6 +937,17 @@
           "other_news": true
         },
         {
+          "title": "Why Christmas is the most unique day of the year for the electricity grid",
+          "link": "https://theconversation.com/why-christmas-is-the-most-unique-day-of-the-year-for-the-electricity-grid-299553",
+          "published": "2026-12-22T13:55:29+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "25 years of data shows Christmas Day is the only winter day with a lunchtime electricity demand peak.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "The UK media is increasingly discussing net zero without even mentioning climate change – new report",
           "link": "https://theconversation.com/the-uk-media-is-increasingly-discussing-net-zero-without-even-mentioning-climate-change-new-report-299462",
           "published": "2026-12-21T16:10:15+00:00",
@@ -1043,17 +1032,6 @@
           "type": "news",
           "language": "en",
           "summary": "The pleasure of securing a discount can become part of the reward itself, sometimes overshadowing the question of whether the purchase was necessary.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
-          "link": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444",
-          "published": "2026-12-04T13:18:34+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Hidden among the needles and branches of a Christmas tree, can be  a miniature ecosystem of insects, spiders and other tiny creatures.",
           "image": null,
           "other_news": true
         },
@@ -1312,7 +1290,7 @@
         },
         {
           "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-          "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+          "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/",
           "published": "2026-12-18T14:21:35+00:00",
           "source": "Mongabay Marine",
           "type": "news",

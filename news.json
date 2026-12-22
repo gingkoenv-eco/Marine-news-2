@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:41:54.231319+00:00",
+  "generated_at": "2026-12-22T06:01:12.780863+00:00",
   "categories": {
     "Politics & Policy": {
       "Sustainable Fisheries": [
@@ -223,6 +223,17 @@
           "language": "en",
           "summary": "Jeremy Irons narrates an animation by Isle of Wight graduate Erin Longford, celebrating the Solent's seascape and accompanying an album whose proceeds",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
+          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
+          "published": "2026-12-22T05:00:11+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-",
+          "image": "https://img.lemde.fr/2026/12/18/199/0/3000/1500/644/322/60/0/4b57010_upload-1-eyglohdlbkb5-dmy-3479.jpg",
           "other_news": false
         }
       ],
@@ -602,6 +613,17 @@
           "other_news": false
         },
         {
+          "title": "Caribbean fish conservation must look beyond reefs (commentary)",
+          "link": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+          "published": "2026-12-21T21:54:50+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal ha",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21145237/1280px-Sergeant_Major_fish_or_pintano_Abudefduf_saxatilis_a_species_of_damselfish_in_Curacao-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
           "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
           "published": "2026-12-18T18:11:18+00:00",
@@ -732,6 +754,17 @@
         }
       ],
       "Marine Biodiversity & Conservation": [
+        {
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T23:06:49+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+          "other_news": true
+        },
         {
           "title": "Chemical diversity may matter more than biodiversity for healthy ecosystems – new study",
           "link": "https://theconversation.com/chemical-diversity-may-matter-more-than-biodiversity-for-healthy-ecosystems-new-study-297382",
@@ -864,14 +897,14 @@
           "other_news": true
         },
         {
-          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T19:12:03+00:00",
+          "published": "2026-12-22T03:36:05+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
           "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
           "other_news": true
         },
         {
@@ -883,17 +916,6 @@
           "language": "en",
           "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e3/live/29fb0550-fa15-11f1-837e-c9a263082d10.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Ancient woodland purchase expands nature reserve",
-          "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T07:05:49+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
           "other_news": true
         },
         {
@@ -1238,17 +1260,6 @@
           "other_news": true
         },
         {
-          "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-          "published": "2026-12-19T15:00:06+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation a",
-          "image": "https://img.lemde.fr/2026/12/18/554/0/4500/2250/644/322/60/0/e0e2a4d_upload-1-gzbjzzcm42if-mfache-08122026-le-monde-enjeux-de-modernisation-du-systeme-neste-hautes-pyrenees-044.jpg",
-          "other_news": true
-        },
-        {
           "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
           "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
           "published": "2026-12-18T10:03:00+00:00",
@@ -1300,7 +1311,7 @@
           "type": "news",
           "language": "en",
           "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey th",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512-1.jpg",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512.jpg",
           "other_news": true
         },
         {
@@ -1311,7 +1322,7 @@
           "type": "news",
           "language": "en",
           "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly be",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512-1.jpg",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512.jpg",
           "other_news": true
         },
         {

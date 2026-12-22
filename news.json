@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-22T06:01:12.780863+00:00",
+  "generated_at": "2026-12-22T14:02:50.390631+00:00",
   "categories": {
     "Politics & Policy": {
-      "Sustainable Fisheries": [
-        {
-          "title": "EU holds Mediterranean trawling levels; fails on overfishing",
-          "link": "https://oceanographicmagazine.com/news/eu-holds-mediterranean-trawling-levels-fails-on-overfishing/",
-          "published": "2026-12-16T09:59:56+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "EU ministers have kept Western Mediterranean trawling at broadly current levels for 2027, offering fleets stability but, conservationists warn, failin",
-          "image": null,
-          "other_news": false
-        }
-      ],
       "Polar & Reef Ecosystems & Resilience": [
         {
           "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -145,17 +132,6 @@
           "other_news": false
         },
         {
-          "title": "Benin’s 12 native palms have 246 uses. First-ever inventory shows some face threat of extinction",
-          "link": "https://theconversation.com/benins-12-native-palms-have-246-uses-first-ever-inventory-shows-some-face-threat-of-extinction-296300",
-          "published": "2026-12-21T07:00:44+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "People in Benin use native palms in 246 ways, from weaving fish traps to making wine. The first ever inventory finds that some are at risk.",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "What We Learned About the Ocean in 2026",
           "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
           "published": "2026-12-04T18:51:53+00:00",
@@ -238,6 +214,28 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "California faces more destructive king tides, peaking over holiday weekend",
+          "link": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
+          "published": "2026-12-22T14:00:08+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate floodingCalifornia is facing another round of potent",
+          "image": "https://i.guim.co.uk/img/media/375a9a10cb64cf1c3d9c6a914bff1534cac0c717/0_0_10243_8192/master/10243.jpg?width=140&quality=85&auto=format&fit=max&s=b8ad8a2a0e045131346cdc0e26d9c983",
+          "other_news": false
+        },
+        {
+          "title": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
+          "link": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+          "published": "2026-12-22T09:00:03+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The Wildlife Trusts’ annual marine review offers reasons to be cheerful amid growing pressures on UK seas, with warm-water arrivals and ambitious habi",
+          "image": "https://i.guim.co.uk/img/media/61c4ea26e17009949ca19c6528454a6b7fd4d0cf/0_61_2100_1679/master/2100.jpg?width=140&quality=85&auto=format&fit=max&s=44e006e07f7e5e5c90285f1a4c728f5a",
+          "other_news": false
+        },
         {
           "title": "Jumbo squid may invade California waters warmed by El Niño",
           "link": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
@@ -335,28 +333,6 @@
           "language": "en",
           "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030A fund set up after Sir David Attenboroug",
           "image": "https://i.guim.co.uk/img/media/2a84bce99e56f1e7db5bbc289d4113bd16ea68c2/0_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=c2a18d76741e7c962b8e152bb3df6d34",
-          "other_news": false
-        },
-        {
-          "title": "Oregon man and dog narrowly escape being swept away by high tides as officials urge caution at beaches",
-          "link": "https://www.theguardian.com/us-news/2026/nov/25/oregon-man-dog-escape-waves-king-tides",
-          "published": "2026-11-25T20:03:53+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Record-breaking king tides have prompted west coast authorities to warn residents to stay away from beaches The US west coast has seen record-breaking",
-          "image": "https://i.guim.co.uk/img/media/ef6af85495b81c7ebc8b95c8a3494fc818211960/8_87_1029_823/master/1029.jpg?width=140&quality=85&auto=format&fit=max&s=6ad48c4bcb698c0715dfb78e1ef453e7",
-          "other_news": false
-        },
-        {
-          "title": "How a new way of measuring tides could make flood forecasts more accurate",
-          "link": "https://www.theguardian.com/science/2026/nov/25/new-way-of-measuring-tides-flood-forecasts-accurate",
-          "published": "2026-11-25T06:00:08+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Analysis of differences in tidal height across beaches could lead to more localised tide and flood forecastsThe sea might look level, but it turns out",
-          "image": "https://i.guim.co.uk/img/media/7548f6a8133b1a477bb852a6fe8b18a254c394ff/960_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=c2ff33e5869655deb05af50dbc5564da",
           "other_news": false
         },
         {
@@ -492,6 +468,28 @@
           "other_news": false
         },
         {
+          "title": "New national map pinpoints where Australia’s dugongs feed",
+          "link": "https://oceanographicmagazine.com/news/new-national-map-pinpoints-where-australias-dugongs-feed/",
+          "published": "2026-12-22T13:17:14+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty-five years of aerial sightings have been used to pinpoint where the vulnerable marine mammals are likely to graze, giving planners an early wa",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Narwhals’ narrow diet could leave them exposed as seals and southern fish move into Greenland’s fjords",
+          "link": "https://oceanographicmagazine.com/news/narwhals-narrow-diet-could-leave-them-exposed-as-seals-and-southern-fish-move-into-greenlands-fjords/",
+          "published": "2026-12-22T10:47:15+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A study of more than 120 marine mammals in north-west Greenland finds narwhals and seals chasing much the same prey, with fish from farther south alre",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Harmful algal blooms are moving north, satellite study finds",
           "link": "https://oceanographicmagazine.com/news/harmful-algal-blooms-are-moving-north-satellite-study-finds/",
           "published": "2026-12-21T16:00:53+00:00",
@@ -521,17 +519,6 @@
           "type": "news",
           "language": "en",
           "summary": "Conservationists condemn NOAA’s certification of The Metals Company’s application to mine the Clarion-Clipperton Zone, warning it undermines internati",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Scientists mystified as nearly 160 sea turtles wash up dead in Philippines",
-          "link": "https://oceanographicmagazine.com/news/scientists-mystified-as-nearly-160-sea-turtles-wash-up-dead-in-philippines/",
-          "published": "2026-12-16T12:00:56+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Dead turtles have been washing up across Romblon province since late November, and investigators have yet to find the cause\nThe post Scientists mystif",
           "image": null,
           "other_news": false
         },
@@ -576,17 +563,6 @@
           "type": "news",
           "language": "en",
           "summary": "Illness and injury don’t take holidays. Here’s what can we learn from the fall in A&amp;E attendances on Christmas Day.",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Christmas in Keralam: How Portugal tried to govern a church with deep roots in India",
-          "link": "https://theconversation.com/christmas-in-keralam-how-portugal-tried-to-govern-a-church-with-deep-roots-in-india-287662",
-          "published": "2026-12-20T16:21:04+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Christians on India’s Malabar Coast prayed in Syriac before Portuguese colonizers arrived. In 1599, a council ordered pages of Christmas prayers torn",
           "image": null,
           "other_news": false
         },
@@ -757,7 +733,7 @@
         {
           "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
           "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T23:06:49+00:00",
+          "published": "2026-12-22T12:25:25+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
@@ -825,19 +801,6 @@
           "other_news": true
         }
       ],
-      "Polar & Reef Ecosystems & Resilience": [
-        {
-          "title": "Nuisance Bear: a polar bear film that is really about people",
-          "link": "https://theconversation.com/nuisance-bear-a-polar-bear-film-that-is-really-about-people-298211",
-          "published": "2026-12-04T11:06:07+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "By foregrounding the voices of the Inuit, Nuisance Bear provides a thoughtful and affecting portrait of the changing nature of human and polar bear re",
-          "image": null,
-          "other_news": true
-        }
-      ],
       "Marine Protected Areas & Policy": [
         {
           "title": "Why the US ranks 17th in human development but 124th in its relationship with nature",
@@ -897,28 +860,6 @@
           "other_news": true
         },
         {
-          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T03:36:05+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
-          "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T09:23:15+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e3/live/29fb0550-fa15-11f1-837e-c9a263082d10.jpg",
-          "other_news": true
-        },
-        {
           "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
           "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T14:10:23+00:00",
@@ -958,7 +899,7 @@
           "source": "The Conversation FR",
           "type": "news",
           "language": "fr",
-          "summary": "À la suite de diverses faillites, une partie de la filière d'élevages d'insectes ne se présente plus comme une source de protéines alternatives, mais",
+          "summary": "À la suite de diverses faillites, une partie de la filière d’élevage d’insectes ne se présente plus comme une source de protéines alternatives, mais c",
           "image": null,
           "other_news": true
         },
@@ -1227,6 +1168,28 @@
           "other_news": true
         },
         {
+          "title": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
+          "published": "2026-12-22T12:24:22+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire gé",
+          "image": "https://img.lemde.fr/2026/12/18/487/0/5845/2922/644/322/60/0/653db5c_ftp-1-ysahasrnzoo1-afp-e2vt4af.jpg",
+          "other_news": true
+        },
+        {
+          "title": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
+          "published": "2026-12-22T09:00:04+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres d",
+          "image": "https://img.lemde.fr/2026/12/16/464/0/5572/2786/644/322/60/0/181b13c_upload-1-ed3w5sa5zv4k-maxnewsspecialtwo733565.jpg",
+          "other_news": true
+        },
+        {
           "title": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
           "link": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
           "published": "2026-12-21T18:42:38+01:00",
@@ -1290,6 +1253,17 @@
           "language": "en",
           "summary": "Myxomatosis decimated Austalia’s wild rabbits. But it led to many unintended consequences for nature and for people.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "10 notable books on conservation and the environment published in 2026",
+          "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+          "published": "2026-12-22T09:00:20+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Monga",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly-768x512.jpg",
           "other_news": true
         },
         {
@@ -1378,17 +1352,6 @@
           "language": "en",
           "summary": "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal&#8217;s main tourism hub, are littered with piles of garbage. Vis",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18044102/photo-credit_yunish-Gurung-_Pokhara-768x512.jpeg",
-          "other_news": true
-        },
-        {
-          "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
-          "link": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
-          "published": "2026-12-17T20:45:01+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird has a flamboyant blue he",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16155418/3840px-Southern_Cassowary_Chester_Zoo_England-768x512.jpg",
           "other_news": true
         }
       ]

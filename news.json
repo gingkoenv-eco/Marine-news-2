@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:50:29.517381+00:00",
+  "generated_at": "2026-12-23T14:56:41.335056+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -543,17 +543,6 @@
           "summary": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal ha",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21145237/1280px-Sergeant_Major_fish_or_pintano_Abudefduf_saxatilis_a_species_of_damselfish_in_Curacao-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
-          "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
-          "published": "2026-12-18T18:11:18+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lig",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18103006/galerazamba-saltworks-768x512.jpg",
-          "other_news": false
         }
       ]
     },
@@ -829,6 +818,17 @@
           "other_news": true
         },
         {
+          "title": "Comment la loi d’urgence agricole déstabilise la gouvernance participative de l’eau en France",
+          "link": "https://theconversation.com/comment-la-loi-durgence-agricole-destabilise-la-gouvernance-participative-de-leau-en-france-297697",
+          "published": "2026-12-23T13:47:56+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Sur le plan de la gouvernance de l’eau, cette loi introduit des modifications qui risquent de modifier les rapports de force, en accordant notamment d",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Les insectes peuvent-ils vraiment traiter efficacement les déchets ?",
           "link": "https://theconversation.com/les-insectes-peuvent-ils-vraiment-traiter-efficacement-les-dechets-297878",
           "published": "2026-12-17T15:42:32+00:00",
@@ -880,17 +880,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Même si les technologies de captage du CO₂ sont prometteuses, la priorité demeure la réduction à la source des émissions de gaz à effet de serre.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Changement climatique : pourquoi certains insectes prospèrent-ils quand beaucoup d’autres agonisent ?",
-          "link": "https://theconversation.com/changement-climatique-pourquoi-certains-insectes-prosperent-ils-quand-beaucoup-dautres-agonisent-292167",
-          "published": "2026-11-28T07:43:11+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Contrairement aux mammifères, les insectes ne peuvent pas conserver une température interne stable. Cela les rend particulièrement vulnérables aux alé",
           "image": null,
           "other_news": true
         },
@@ -1200,6 +1189,17 @@
           "language": "fr",
           "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
           "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+          "link": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+          "published": "2026-12-23T14:49:58+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "&#8220;I have no doubt that Jeff and Lauren deeply care about nature,&#8221; Cristián Samper, a managing director at the Bezos Earth Fund, says of the",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17152154/Image-2-768x512.jpg",
           "other_news": true
         },
         {

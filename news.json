@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:01:17.484830+00:00",
+  "generated_at": "2026-12-23T13:50:29.517381+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -53,17 +53,6 @@
           "other_news": false
         },
         {
-          "title": "Undersea avalanches funnel tonnes of microplastic down the Congo Canyon",
-          "link": "https://oceanographicmagazine.com/news/undersea-avalanches-funnel-tonnes-of-microplastic-down-the-congo-canyon/",
-          "published": "2026-12-17T09:00:33+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Sediment-laden currents carry an estimated 120 tonnes of microplastic a year past a single point more than 2,000 metres deep, a new study finds\nThe p",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
           "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
           "published": "2026-12-22T15:47:44+00:00",
@@ -84,17 +73,6 @@
           "type": "news",
           "language": "en",
           "summary": "Scientists had never seen a living smoothtooth blacktip shark. Until they popped up in videos filmed by anglers and divers.",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Four shark myths Hollywood keeps swimming back to",
-          "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
-          "published": "2026-12-04T14:45:32+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real s",
           "image": null,
           "other_news": false
         },
@@ -192,6 +170,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+          "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+          "published": "2026-12-23T11:00:30+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recordedMillions of Californians are bracing for a major",
+          "image": "https://i.guim.co.uk/img/media/d4591498818e032cc1f38953c9d4f8b2a09c443d/251_0_7562_6048/master/7562.jpg?width=140&quality=85&auto=format&fit=max&s=81f71a6db475b993cd5cf1d55ad444a7",
+          "other_news": false
+        },
         {
           "title": "California faces more destructive king tides, peaking over holiday weekend",
           "link": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
@@ -300,17 +289,6 @@
           "language": "en",
           "summary": "Four women have become the first to be granted pwo in Hawaii, a sacred role that involves steering much more than a canoeSqualls roiled the dark sea a",
           "image": "https://i.guim.co.uk/img/media/19d956bd09b736753d2f37a108d919f333f21826/0_21_4570_3656/master/4570.jpg?width=140&quality=85&auto=format&fit=max&s=fd49fdb9ec3e3d9db73e26f942b8b69b",
-          "other_news": false
-        },
-        {
-          "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
-          "link": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
-          "published": "2026-11-29T08:00:04+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030A fund set up after Sir David Attenboroug",
-          "image": "https://i.guim.co.uk/img/media/2a84bce99e56f1e7db5bbc289d4113bd16ea68c2/0_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=c2a18d76741e7c962b8e152bb3df6d34",
           "other_news": false
         },
         {
@@ -509,17 +487,6 @@
           "language": "fr",
           "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les pertur",
           "image": "https://img.lemde.fr/2026/12/21/319/0/3828/1914/644/322/60/0/0935a08_ftp-1-k3sivhbowxgp-afp-e34g8u8.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
-          "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
-          "published": "2026-12-17T05:00:00+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte c",
-          "image": "https://r2.vert.eco/2026/12/16135441/image-43026cde-a248-808b-b7fc-e5e6399a237c-1024x768.jpg",
           "other_news": false
         },
         {
@@ -764,17 +731,6 @@
           "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia&#8217;s island state, another",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17115810/swift-parrot-hollow-e1797508706629-768x512.jpg",
           "other_news": true
-        },
-        {
-          "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-          "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
-          "published": "2026-12-18T16:41:21+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153403/youth-at-COP17-Yerevan-768x512.jpg",
-          "other_news": true
         }
       ],
       "Sustainable Fisheries": [
@@ -939,6 +895,17 @@
           "other_news": true
         },
         {
+          "title": "Five ways climate change could affect your teeth and gums",
+          "link": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
+          "published": "2026-12-23T12:31:25+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "From sugary drinks in a heatwave to flooded dental surgeries, here’s what we know so far about how climate change could affect your oral health.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Why Christmas is the most unique day of the year for the electricity grid",
           "link": "https://theconversation.com/why-christmas-is-the-most-unique-day-of-the-year-for-the-electricity-grid-299553",
           "published": "2026-12-22T13:55:29+00:00",
@@ -1023,17 +990,6 @@
           "type": "news",
           "language": "en",
           "summary": "Before air conditioning and flood barriers, here’s how Europeans learned to live with climate extremes.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Feeling the pressure of festive shopping? Here’s how to avoid the financial and environmental costs of ‘holiday bargains’",
-          "link": "https://theconversation.com/feeling-the-pressure-of-festive-shopping-heres-how-to-avoid-the-financial-and-environmental-costs-of-holiday-bargains-298257",
-          "published": "2026-12-07T10:21:00+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "The pleasure of securing a discount can become part of the reward itself, sometimes overshadowing the question of whether the purchase was necessary.",
           "image": null,
           "other_news": true
         },
@@ -1148,6 +1104,17 @@
           "other_news": true
         },
         {
+          "title": "England sets a 10-year plan to save its vanishing wild salmon",
+          "link": "https://oceanographicmagazine.com/news/england-sets-a-10-year-plan-to-save-its-vanishing-wild-salmon/",
+          "published": "2026-12-23T12:00:12+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "With salmon populations in 95% of England's main salmon rivers at risk, the Environment Agency has set 2037 as its deadline to turn the decline around",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
           "published": "2026-12-22T16:32:18+01:00",
@@ -1236,14 +1203,14 @@
           "other_news": true
         },
         {
-          "title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
-          "link": "https://theconversation.com/the-little-known-story-of-how-germ-warfare-against-rabbits-in-australia-backfired-in-europe-295980",
-          "published": "2026-12-21T19:11:53+00:00",
-          "source": "The Conversation",
+          "title": "This ancient plant is saving Mali’s herds",
+          "link": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+          "published": "2026-12-23T10:47:32+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Myxomatosis decimated Austalia’s wild rabbits. But it led to many unintended consequences for nature and for people.",
-          "image": null,
+          "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In nor",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23104632/Mongabay_Thumbnail_MaliHerds_Featured-338x512.jpg",
           "other_news": true
         },
         {

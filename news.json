@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:58:56.839408+00:00",
+  "generated_at": "2026-12-23T19:37:14.660465+00:00",
   "categories": {
     "Politics & Policy": {
       "Polar & Reef Ecosystems & Resilience": [
@@ -468,14 +468,14 @@
           "other_news": false
         },
         {
-          "title": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
-          "link": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
-          "published": "2026-12-21T12:03:04+01:00",
-          "source": "Le Monde Planète",
+          "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
+          "link": "https://theconversation.com/think-you-know-your-fave-beach-survey-finds-many-nz-swimmers-are-overconfident-297043",
+          "published": "2026-12-23T19:12:20+00:00",
+          "source": "The Conversation",
           "type": "news",
-          "language": "fr",
-          "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les pertur",
-          "image": "https://img.lemde.fr/2026/12/21/319/0/3828/1914/644/322/60/0/0935a08_ftp-1-k3sivhbowxgp-afp-e34g8u8.jpg",
+          "language": "en",
+          "summary": "Relying on past experience isn’t always the best way to gauge how safe it is to swim. Here’s what we learned from our survey of lifeguards and beachgo",
+          "image": null,
           "other_news": false
         },
         {
@@ -770,6 +770,17 @@
           "type": "news",
           "language": "en",
           "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Vet bills can take a bite out of your budget – but is pet insurance worth it?",
+          "link": "https://theconversation.com/vet-bills-can-take-a-bite-out-of-your-budget-but-is-pet-insurance-worth-it-290817",
+          "published": "2026-12-23T19:11:26+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Vet bills can bite, but pet insurance isn’t right for everyone. Here are five questions to ask if you’re thinking about taking out a policy.",
           "image": null,
           "other_news": true
         }
@@ -1125,17 +1136,6 @@
           "language": "fr",
           "summary": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau bu",
           "image": "https://img.lemde.fr/2026/12/22/493/0/5917/2958/644/322/60/0/7cb5b97_upload-1-wthnqzittjbd-afp-20250717-673v7au-v1-highres-francepoliticsgovernmentindustryenvironment.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
-          "published": "2026-12-22T12:24:22+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire gé",
-          "image": "https://img.lemde.fr/2026/12/18/487/0/5845/2922/644/322/60/0/653db5c_ftp-1-ysahasrnzoo1-afp-e2vt4af.jpg",
           "other_news": true
         },
         {

@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-24T06:01:12.983808+00:00",
+  "generated_at": "2026-12-24T13:54:30.811132+00:00",
   "categories": {
     "Politics & Policy": {
+      "Marine Biodiversity & Conservation": [
+        {
+          "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+          "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+          "published": "2026-12-24T12:00:22+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costsSending datacenters out",
+          "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
+          "other_news": false
+        }
+      ],
       "Polar & Reef Ecosystems & Resilience": [
         {
           "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -145,17 +158,6 @@
           "summary": "Jeremy Irons narrates an animation by Isle of Wight graduate Erin Longford, celebrating the Solent's seascape and accompanying an album whose proceeds",
           "image": null,
           "other_news": false
-        },
-        {
-          "title": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
-          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
-          "published": "2026-12-22T05:00:09+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-",
-          "image": "https://img.lemde.fr/2026/12/18/199/0/3000/1500/644/322/60/0/4b57010_upload-1-eyglohdlbkb5-dmy-3479.jpg",
-          "other_news": false
         }
       ],
       "Other Marine News": [
@@ -281,17 +283,6 @@
           "other_news": false
         },
         {
-          "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
-          "link": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
-          "published": "2026-11-30T12:00:54+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Four women have become the first to be granted pwo in Hawaii, a sacred role that involves steering much more than a canoeSqualls roiled the dark sea a",
-          "image": "https://i.guim.co.uk/img/media/19d956bd09b736753d2f37a108d919f333f21826/0_21_4570_3656/master/4570.jpg?width=140&quality=85&auto=format&fit=max&s=fd49fdb9ec3e3d9db73e26f942b8b69b",
-          "other_news": false
-        },
-        {
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T16:38:34+00:00",
@@ -413,6 +404,17 @@
           "other_news": false
         },
         {
+          "title": "Rising seas turn 25,000 acres of US farmland into marsh",
+          "link": "https://oceanographicmagazine.com/news/rising-seas-turn-25000-acres-of-us-farmland-into-marsh/",
+          "published": "2026-12-24T12:00:08+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Salt marsh is spreading into coastal fields around Chesapeake and Delaware bays nearly twice as fast as into forests, and farmers' levees have only sl",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "New national map pinpoints where Australia’s dugongs feed",
           "link": "https://oceanographicmagazine.com/news/new-national-map-pinpoints-where-australias-dugongs-feed/",
           "published": "2026-12-22T13:17:14+00:00",
@@ -453,17 +455,6 @@
           "type": "news",
           "language": "en",
           "summary": "British Antarctic Survey scientists have completed the largest aerial penguin survey ever, photographing hundreds of Antarctic Peninsula colonies to c",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "US clears first commercial deep-sea mining bid for environmental review",
-          "link": "https://oceanographicmagazine.com/news/us-clears-first-commercial-deep-sea-mining-bid-for-environmental-review/",
-          "published": "2026-12-17T13:00:35+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Conservationists condemn NOAA’s certification of The Metals Company’s application to mine the Clarion-Clipperton Zone, warning it undermines internati",
           "image": null,
           "other_news": false
         },
@@ -686,17 +677,6 @@
           "language": "en",
           "summary": "A river researcher travels from Thailand to Nigeria and the US to examine how the mining boom for copper, lithium and other critical materials is thre",
           "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
-          "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
-          "published": "2026-12-17T12:07:53+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "Après les révélations de Vert sur la contamination massive de l’environnement autour de l’usine Balsan Moquette à Arthon (Indre), la Fédération de pêc",
-          "image": "https://r2.vert.eco/2026/12/17105036/Sans-titre-45-1024x683.png",
           "other_news": true
         },
         {
@@ -1150,6 +1130,17 @@
           "other_news": true
         },
         {
+          "title": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
+          "published": "2026-12-24T10:00:09+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est. Quelque 1,4",
+          "image": "https://img.lemde.fr/2026/12/22/150/0/1801/900/644/322/60/0/b032106_upload-1-ev72wbgt463u-media-appel-villes-renouvelables-3x.png",
+          "other_news": true
+        },
+        {
           "title": "« La première chose que j’ai voulu faire, c’est partir en courant. Mais on s’est endettés, on ne peut pas partir. Et puis, qui voudrait d’un jardin pollué ? » : à Toulouse, le plomb empoisonne la vie d’un quartier",
           "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/24/la-premiere-chose-que-j-ai-voulu-faire-c-est-partir-en-courant-mais-on-s-est-endettes-on-ne-peut-pas-partir-et-puis-qui-voudrait-d-un-jardin-pollue-a-toulouse-le-plomb-empoisonne-la-vie-d-un-quartier_6825040_4500055.html",
           "published": "2026-12-24T05:45:09+01:00",
@@ -1169,17 +1160,6 @@
           "language": "fr",
           "summary": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau bu",
           "image": "https://img.lemde.fr/2026/12/22/493/0/5917/2958/644/322/60/0/7cb5b97_upload-1-wthnqzittjbd-afp-20250717-673v7au-v1-highres-francepoliticsgovernmentindustryenvironment.jpg",
-          "other_news": true
-        },
-        {
-          "title": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
-          "published": "2026-12-22T09:00:04+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres d",
-          "image": "https://img.lemde.fr/2026/12/16/464/0/5572/2786/644/322/60/0/181b13c_upload-1-ed3w5sa5zv4k-maxnewsspecialtwo733565.jpg",
           "other_news": true
         },
         {
@@ -1268,17 +1248,6 @@
           "language": "en",
           "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Cont",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21180448/FishingLakeVictoria_1-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
-          "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
-          "published": "2026-12-21T07:00:44+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey th",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512.jpg",
           "other_news": true
         }
       ]

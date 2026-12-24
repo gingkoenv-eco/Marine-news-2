@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:53:41.051940+00:00",
+  "generated_at": "2026-12-24T18:43:41.563873+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -131,6 +131,17 @@
           "language": "en",
           "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "From shark meat to turtle eggs, stories that helped make a difference",
+          "link": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
+          "published": "2026-12-24T18:03:33+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased pu",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/08/29185950/Photo-3-scaled-e1756494548105-768x512.jpg",
           "other_news": false
         }
       ],
@@ -844,6 +855,17 @@
           "other_news": true
         },
         {
+          "title": "Des matériaux plus légers, mais des émissions de CO₂ qui augmentent : le paradoxe au cœur du transport routier et aérien",
+          "link": "https://theconversation.com/des-materiaux-plus-legers-mais-des-emissions-de-co-qui-augmentent-le-paradoxe-au-coeur-du-transport-routier-et-aerien-295094",
+          "published": "2026-12-24T15:05:31+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "En automobile comme en aéronautique, les matériaux de fabrication s’allègent, mais les émissions explosent. En cause, l’augmentation du poids des SUV",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Comment la loi d’urgence agricole déstabilise la gouvernance participative de l’eau en France",
           "link": "https://theconversation.com/comment-la-loi-durgence-agricole-destabilise-la-gouvernance-participative-de-leau-en-france-297697",
           "published": "2026-12-23T13:47:56+00:00",
@@ -1130,6 +1152,17 @@
           "other_news": true
         },
         {
+          "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
+          "link": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
+          "published": "2026-12-24T18:00:09+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les",
+          "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc0e248_upload-1-6oyyppysqvd6-frame-807.jpg",
+          "other_news": true
+        },
+        {
           "title": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
           "link": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
           "published": "2026-12-24T10:00:09+01:00",
@@ -1152,17 +1185,6 @@
           "other_news": true
         },
         {
-          "title": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
-          "published": "2026-12-22T16:32:18+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau bu",
-          "image": "https://img.lemde.fr/2026/12/22/493/0/5917/2958/644/322/60/0/7cb5b97_upload-1-wthnqzittjbd-afp-20250717-673v7au-v1-highres-francepoliticsgovernmentindustryenvironment.jpg",
-          "other_news": true
-        },
-        {
           "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
           "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
           "published": "2026-12-18T10:03:00+00:00",
@@ -1182,6 +1204,17 @@
           "language": "fr",
           "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
           "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Five extreme weather events in 2026 where climate change played a central role",
+          "link": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
+          "published": "2026-12-24T15:14:29+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Throughout 2026, scientists at the World Weather Attribution collective found that human-induced climate change helped amplify extreme weather events",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24050509/Indonesia_Wildfires_2026-08-29_optimized_4000-768x512.png",
           "other_news": true
         },
         {
@@ -1248,17 +1281,6 @@
           "language": "en",
           "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Monga",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
-          "link": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
-          "published": "2026-12-21T18:25:45+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Cont",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21180448/FishingLakeVictoria_1-768x512.jpg",
           "other_news": true
         }
       ]

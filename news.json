@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T13:54:30.811132+00:00",
+  "generated_at": "2026-12-24T14:53:41.051940+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
         {
-          "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+          "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
           "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
           "published": "2026-12-24T12:00:22+00:00",
           "source": "The Guardian Ocean & Marine",
@@ -1182,6 +1182,17 @@
           "language": "fr",
           "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
           "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+          "link": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+          "published": "2026-12-24T14:13:48+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and ba",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22230528/BANNER-PanoHoodoos_Pat-Morrow-768x512.jpg",
           "other_news": true
         },
         {

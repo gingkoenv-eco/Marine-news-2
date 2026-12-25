@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:01:09.796005+00:00",
+  "generated_at": "2026-12-25T13:48:33.180575+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -123,6 +123,17 @@
           "other_news": false
         },
         {
+          "title": "Drowned ancient forests off Mozambique have become thriving reefs",
+          "link": "https://oceanographicmagazine.com/news/drowned-ancient-forests-off-mozambique-have-become-thriving-reefs/",
+          "published": "2026-12-25T12:53:57+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Peat from coastal forests submerged thousands of years ago now supports as many small fish species as nearby coral reefs, and may hold a store of anci",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "What We Learned About the Ocean in 2026",
           "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
           "published": "2026-12-04T18:51:53+00:00",
@@ -131,6 +142,17 @@
           "language": "en",
           "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Congo’s endangered gorillas get a ray of hope",
+          "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+          "published": "2026-12-25T09:22:07+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg",
           "other_news": false
         },
         {
@@ -147,14 +169,14 @@
       ],
       "Sustainable Fisheries": [
         {
-          "title": "UK–Faroe Islands fishing pact criticised for silence on dolphin hunts",
-          "link": "https://oceanographicmagazine.com/news/uk-faroe-islands-fishing-pact-criticised-for-silence-on-dolphin-hunts/",
-          "published": "2026-12-17T13:33:59+00:00",
-          "source": "Oceanographic",
+          "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+          "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+          "published": "2026-12-25T07:00:39+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "The UK has agreed closer fishing and trade ties with the Faroe Islands, but campaigners say the deal secures nothing on dolphin hunts beyond a promise",
-          "image": null,
+          "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
           "other_news": false
         }
       ],
@@ -168,6 +190,19 @@
           "language": "en",
           "summary": "Jeremy Irons narrates an animation by Isle of Wight graduate Erin Longford, celebrating the Solent's seascape and accompanying an album whose proceeds",
           "image": null,
+          "other_news": false
+        }
+      ],
+      "Species Migration & Habitat Change": [
+        {
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T09:14:22+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
           "other_news": false
         }
       ],
@@ -294,6 +329,17 @@
           "other_news": false
         },
         {
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T13:26:26+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+          "other_news": false
+        },
+        {
           "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-25T01:21:15+00:00",
@@ -302,17 +348,6 @@
           "language": "en",
           "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-          "other_news": false
-        },
-        {
-          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-          "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T22:02:12+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
           "other_news": false
         },
         {
@@ -500,17 +535,6 @@
           "language": "fr",
           "summary": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les v",
           "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
-          "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
-          "published": "2026-12-22T18:37:00+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévèr",
-          "image": "https://img.lemde.fr/2026/12/22/546/0/6553/3276/644/322/60/0/1ab39cc_upload-1-x0keo069g0ge-2022-09-05t000000z-707687625-rc20bw9qvtv3-rtrmadp-3-health-coronavirus-china.JPG",
           "other_news": false
         },
         {
@@ -756,17 +780,6 @@
           "language": "en",
           "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
-          "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
-          "published": "2026-12-22T15:08:59+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia&#8217;s island state, another",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17115810/swift-parrot-hollow-e1797508706629-768x512.jpg",
           "other_news": true
         }
       ],
@@ -1097,17 +1110,6 @@
           "other_news": true
         },
         {
-          "title": "Ancient Cahokia was transformed amid droughts and flooding – climate change is reshaping modern communities in similar ways",
-          "link": "https://theconversation.com/ancient-cahokia-was-transformed-amid-droughts-and-flooding-climate-change-is-reshaping-modern-communities-in-similar-ways-294435",
-          "published": "2026-11-25T13:39:48+00:00",
-          "source": "The Conversation US",
-          "type": "news",
-          "language": "en",
-          "summary": "It’s not always like you see in the movies. Sometimes it’s slow and gradual – but inexorable.",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
           "link": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
           "published": "2026-12-18T12:10:52+00:00",
@@ -1207,6 +1209,17 @@
           "other_news": true
         },
         {
+          "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
+          "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
+          "published": "2026-12-25T06:30:00+00:00",
+          "source": "Vert Eco Articles",
+          "type": "news",
+          "language": "fr",
+          "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nou",
+          "image": "https://r2.vert.eco/2026/12/18142657/meilleures-nouvelles-1024x683.png",
+          "other_news": true
+        },
+        {
           "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
           "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
           "published": "2026-12-18T10:03:00+00:00",
@@ -1215,17 +1228,6 @@
           "language": "fr",
           "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement in",
           "image": "https://r2.vert.eco/2026/12/17161258/AFP__20261129__D8XJ6CR__v1__HighRes__PeruClimateWeatherFloodElNino-1-1024x683.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
-          "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
-          "published": "2026-12-17T13:44:57+00:00",
-          "source": "Vert Eco Articles",
-          "type": "news",
-          "language": "fr",
-          "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de quest",
-          "image": "https://r2.vert.eco/2026/12/17132143/image-43726cde-a248-803c-ab10-f70eca87783f-1024x683.jpg",
           "other_news": true
         },
         {
@@ -1303,17 +1305,6 @@
           "language": "en",
           "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time w",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22094500/peatland-deforestation-in-west-kalimantan-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "10 notable books on conservation and the environment published in 2026",
-          "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
-          "published": "2026-12-22T09:00:20+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Monga",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly-768x512.jpg",
           "other_news": true
         }
       ]

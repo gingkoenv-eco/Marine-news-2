@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:50:03.678166+00:00",
+  "generated_at": "2026-12-25T18:42:52.440939+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -63,17 +63,6 @@
           "language": "en",
           "summary": "A court has rejected Thames Water's attempt to blame the regulator for years of sewage pollution, finding that it chose not to maintain failing pipes",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
-          "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
-          "published": "2026-12-22T15:47:44+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18130052/Rajesh_going_to_middle_river_for_cleaning-768x512.jpg",
           "other_news": false
         }
       ],
@@ -329,17 +318,6 @@
           "other_news": false
         },
         {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T13:26:26+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-          "other_news": false
-        },
-        {
           "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-25T01:21:15+00:00",
@@ -568,6 +546,17 @@
           "language": "en",
           "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+          "link": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+          "published": "2026-12-25T04:26:48+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. H",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
           "other_news": false
         },
         {
@@ -1176,6 +1165,17 @@
           "other_news": true
         },
         {
+          "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
+          "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
+          "published": "2026-12-25T16:05:48+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés",
+          "image": "https://img.lemde.fr/2026/12/23/250/0/3000/1500/644/322/60/0/840fb72_ftp-1-vn2j8zadoiwf-b34cde718aaf4ad6873e5eb9de9892aa-0-a7a85c04da7345ffa0d53cd839b47d26.jpg",
+          "other_news": true
+        },
+        {
           "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
           "link": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
           "published": "2026-12-24T18:00:09+01:00",
@@ -1228,6 +1228,17 @@
           "language": "fr",
           "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement in",
           "image": "https://r2.vert.eco/2026/12/17161258/AFP__20261129__D8XJ6CR__v1__HighRes__PeruClimateWeatherFloodElNino-1-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+          "link": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+          "published": "2026-12-25T14:43:02+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environme",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25052142/View-of-collapsed-tailings-dam-in-Kitwe.-Image-courtesy-of-the-Zambian-Ministry-of-Green-Economy-and-Environment-768x512.jpeg",
           "other_news": true
         },
         {

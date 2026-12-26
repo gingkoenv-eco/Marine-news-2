@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:20:53.451424+00:00",
+  "generated_at": "2026-12-26T06:01:11.058224+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -53,6 +53,17 @@
           "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
           "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
           "other_news": false
+        },
+        {
+          "title": "Judge rules Thames Water deliberately underinvested before sewage spills killed thousands of fish",
+          "link": "https://oceanographicmagazine.com/news/judge-rules-thames-water-deliberately-underinvested-before-sewage-spills-killed-thousands-of-fish/",
+          "published": "2026-12-21T13:34:21+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A court has rejected Thames Water's attempt to blame the regulator for years of sewage pollution, finding that it chose not to maintain failing pipes",
+          "image": null,
+          "other_news": false
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -101,6 +112,17 @@
           "other_news": false
         },
         {
+          "title": "Drowned ancient forests off Mozambique have become thriving reefs",
+          "link": "https://oceanographicmagazine.com/news/drowned-ancient-forests-off-mozambique-have-become-thriving-reefs/",
+          "published": "2026-12-25T12:53:57+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Peat from coastal forests submerged thousands of years ago now supports as many small fish species as nearby coral reefs, and may hold a store of anci",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "What We Learned About the Ocean in 2026",
           "link": "https://oceanconservancy.org/blog/2026/12/04/what-we-learned-about-ocean-2026/",
           "published": "2026-12-04T18:51:53+00:00",
@@ -144,6 +166,19 @@
           "language": "en",
           "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
+          "other_news": false
+        }
+      ],
+      "Nature-Based Solutions & Restoration": [
+        {
+          "title": "Jeremy Irons narrates Solent animation on seagrass, oyster reefs",
+          "link": "https://oceanographicmagazine.com/news/jeremy-irons-narrates-solent-animation-on-seagrass-oyster-reefs/",
+          "published": "2026-12-17T13:50:38+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Jeremy Irons narrates an animation by Isle of Wight graduate Erin Longford, celebrating the Solent's seascape and accompanying an album whose proceeds",
+          "image": null,
           "other_news": false
         }
       ],
@@ -411,6 +446,61 @@
           "type": "news",
           "language": "en",
           "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim&#8230;\nThe post Q&amp;A: How the",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Rising seas turn 25,000 acres of US farmland into marsh",
+          "link": "https://oceanographicmagazine.com/news/rising-seas-turn-25000-acres-of-us-farmland-into-marsh/",
+          "published": "2026-12-24T12:00:08+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Salt marsh is spreading into coastal fields around Chesapeake and Delaware bays nearly twice as fast as into forests, and farmers' levees have only sl",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "New national map pinpoints where Australia’s dugongs feed",
+          "link": "https://oceanographicmagazine.com/news/new-national-map-pinpoints-where-australias-dugongs-feed/",
+          "published": "2026-12-22T13:17:14+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty-five years of aerial sightings have been used to pinpoint where the vulnerable marine mammals are likely to graze, giving planners an early wa",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Narwhals’ narrow diet could leave them exposed as seals and southern fish move into Greenland’s fjords",
+          "link": "https://oceanographicmagazine.com/news/narwhals-narrow-diet-could-leave-them-exposed-as-seals-and-southern-fish-move-into-greenlands-fjords/",
+          "published": "2026-12-22T10:47:15+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A study of more than 120 marine mammals in north-west Greenland finds narwhals and seals chasing much the same prey, with fish from farther south alre",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Harmful algal blooms are moving north, satellite study finds",
+          "link": "https://oceanographicmagazine.com/news/harmful-algal-blooms-are-moving-north-satellite-study-finds/",
+          "published": "2026-12-21T16:00:53+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty years of satellite images show toxic blooms shifting towards cooler northern coasts rather than becoming more common worldwide\nThe post Harmful",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Aerial penguin survey maps hundreds of colonies across Antarctica",
+          "link": "https://oceanographicmagazine.com/news/aerial-penguin-survey-maps-hundreds-of-colonies-across-antarctica/",
+          "published": "2026-12-18T09:51:37+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "British Antarctic Survey scientists have completed the largest aerial penguin survey ever, photographing hundreds of Antarctic Peninsula colonies to c",
           "image": null,
           "other_news": false
         },
@@ -1061,6 +1151,28 @@
           "language": "en",
           "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;\nThe post UN land r",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "England sets a 10-year plan to save its vanishing wild salmon",
+          "link": "https://oceanographicmagazine.com/news/england-sets-a-10-year-plan-to-save-its-vanishing-wild-salmon/",
+          "published": "2026-12-23T12:00:12+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "With salmon populations in 95% of England's main salmon rivers at risk, the Environment Agency has set 2037 as its deadline to turn the decline around",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+          "published": "2026-12-26T06:00:08+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux ef",
+          "image": "https://img.lemde.fr/2026/12/22/771/0/6154/3077/644/322/60/0/04fb164_upload-1-vlgitxwzw3k7-122026-ukraine-ferret-3.jpg",
           "other_news": true
         },
         {

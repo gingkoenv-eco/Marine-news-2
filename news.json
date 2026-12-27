@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:01:09.555851+00:00",
+  "generated_at": "2026-12-27T13:19:01.502232+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -67,6 +67,17 @@
         }
       ],
       "Marine Biodiversity & Conservation": [
+        {
+          "title": "The rare angels hiding on the seabeds of Lanzarote",
+          "link": "https://theconversation.com/the-rare-angels-hiding-on-the-seabeds-of-lanzarote-298672",
+          "published": "2026-12-27T08:08:36+00:00",
+          "source": "The Conversation UK",
+          "type": "news",
+          "language": "en",
+          "summary": "Critically-endangered angel sharks have found refuge in the Canary Islands.",
+          "image": null,
+          "other_news": false
+        },
         {
           "title": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
           "link": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
@@ -728,17 +739,6 @@
       ],
       "Marine Biodiversity & Conservation": [
         {
-          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-          "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T12:25:25+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-          "other_news": true
-        },
-        {
           "title": "Chemical diversity may matter more than biodiversity for healthy ecosystems – new study",
           "link": "https://theconversation.com/chemical-diversity-may-matter-more-than-biodiversity-for-healthy-ecosystems-new-study-297382",
           "published": "2026-12-14T14:33:34+00:00",
@@ -786,6 +786,17 @@
         }
       ],
       "Nature-Based Solutions & Restoration": [
+        {
+          "title": "New Manx scheme could pay landowners to help nature",
+          "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T07:17:44+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
+          "other_news": true
+        },
         {
           "title": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
           "link": "https://theconversation.com/how-long-does-it-take-for-a-tree-to-become-native-nature-restoration-in-devon-pushes-boundaries-296761",
@@ -865,6 +876,17 @@
           "language": "en",
           "summary": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings",
           "image": "https://i.guim.co.uk/img/media/a5af3b79b9cab3ac80dea720738690cda8ef2125/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=e2d08ed20627d2b792464edf3c94cf1d",
+          "other_news": true
+        },
+        {
+          "title": "Rise in rare bird sightings part of climate change",
+          "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T07:08:19+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9241/live/dcdf0e20-fd51-11f1-846a-eb263a05727a.jpg",
           "other_news": true
         },
         {
@@ -1022,28 +1044,6 @@
           "other_news": true
         },
         {
-          "title": "Why cleaner technology hasn’t cut emissions per worker in most countries",
-          "link": "https://theconversation.com/why-cleaner-technology-hasnt-cut-emissions-per-worker-in-most-countries-294513",
-          "published": "2026-12-07T15:27:47+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Only 15 of 89 countries cut emissions per worker over six decades, as rising production and more polluting industries often outweighed efficiency gain",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
-          "link": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003",
-          "published": "2026-12-07T11:40:38+00:00",
-          "source": "The Conversation UK",
-          "type": "news",
-          "language": "en",
-          "summary": "Before air conditioning and flood barriers, here’s how Europeans learned to live with climate extremes.",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "After Iran war began, Americans sought transportation options less dependent on costly gas",
           "link": "https://theconversation.com/after-iran-war-began-americans-sought-transportation-options-less-dependent-on-costly-gas-294004",
           "published": "2026-12-18T13:32:35+00:00",
@@ -1184,17 +1184,6 @@
           "language": "fr",
           "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les",
           "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc0e248_upload-1-6oyyppysqvd6-frame-807.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
-          "published": "2026-12-24T10:00:09+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est. Quelque 1,4",
-          "image": "https://img.lemde.fr/2026/12/22/150/0/1801/900/644/322/60/0/b032106_upload-1-ev72wbgt463u-media-appel-villes-renouvelables-3x.png",
           "other_news": true
         },
         {

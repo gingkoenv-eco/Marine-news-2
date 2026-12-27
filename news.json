@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:19:01.502232+00:00",
+  "generated_at": "2026-12-27T14:38:11.752533+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -723,6 +723,17 @@
           "language": "en",
           "summary": "A river researcher travels from Thailand to Nigeria and the US to examine how the mining boom for copper, lithium and other critical materials is thre",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
+          "published": "2026-12-27T15:00:10+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le",
+          "image": "https://img.lemde.fr/2026/12/27/232/0/2800/1400/644/322/60/0/a71924c_upload-1-tp6rwg2allxx-ironi-be-01-vue-aerienne-2800.jpg",
           "other_news": true
         },
         {

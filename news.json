@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:41:03.304914+00:00",
+  "generated_at": "2026-12-28T17:54:05.907078+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -153,17 +153,6 @@
           "language": "en",
           "summary": "Our ocean still offers plenty of surprises. It covers more than 70% of our planet, yet scientists estimate that roughly 90% of marine species remain u",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-          "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
-          "published": "2026-12-28T07:46:41+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostl",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24000759/NS118376653_NGSPS2015GALA_EnricSala_UW-2270_caption-768x512.jpg",
           "other_news": false
         },
         {
@@ -1161,7 +1150,7 @@
         {
           "title": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
           "link": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
-          "published": "2026-12-28T10:30:03+01:00",
+          "published": "2026-12-28T10:30:01+01:00",
           "source": "Le Monde Planète",
           "type": "news",
           "language": "fr",
@@ -1321,6 +1310,17 @@
           "language": "en",
           "summary": "&#8220;I have no doubt that Jeff and Lauren deeply care about nature,&#8221; Cristián Samper, a managing director at the Bezos Earth Fund, says of the",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17152154/Image-2-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "This ancient plant is saving Mali’s herds",
+          "link": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+          "published": "2026-12-23T10:47:32+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In nor",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23104632/Mongabay_Thumbnail_MaliHerds_Featured-338x512.jpg",
           "other_news": true
         }
       ]

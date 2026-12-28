@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:27:31.053596+00:00",
+  "generated_at": "2026-12-28T23:24:09.692066+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -52,6 +52,17 @@
           "language": "en",
           "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
           "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
+          "other_news": false
+        },
+        {
+          "title": "Judge rules Thames Water deliberately underinvested before sewage spills killed thousands of fish",
+          "link": "https://oceanographicmagazine.com/news/judge-rules-thames-water-deliberately-underinvested-before-sewage-spills-killed-thousands-of-fish/",
+          "published": "2026-12-21T13:34:21+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A court has rejected Thames Water's attempt to blame the regulator for years of sewage pollution, finding that it chose not to maintain failing pipes",
+          "image": null,
           "other_news": false
         }
       ],
@@ -108,6 +119,28 @@
           "type": "news",
           "language": "en",
           "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise:",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Shrinking sea ice is squeezing young krill as the fishing fleet closes in",
+          "link": "https://oceanographicmagazine.com/news/shrinking-sea-ice-is-squeezing-young-krill-as-the-fishing-fleet-closes-in/",
+          "published": "2026-12-28T12:00:26+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Habitat for young Antarctic krill has contracted since sea ice began its decline in 2016, while the krill fleet is catching its limit faster and in a",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Drowned ancient forests off Mozambique have become thriving reefs",
+          "link": "https://oceanographicmagazine.com/news/drowned-ancient-forests-off-mozambique-have-become-thriving-reefs/",
+          "published": "2026-12-25T12:53:57+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Peat from coastal forests submerged thousands of years ago now supports as many small fish species as nearby coral reefs, and may hold a store of anci",
           "image": null,
           "other_news": false
         },
@@ -433,6 +466,61 @@
           "type": "news",
           "language": "en",
           "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim&#8230;\nThe post Q&amp;A: How the",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Rising seas turn 25,000 acres of US farmland into marsh",
+          "link": "https://oceanographicmagazine.com/news/rising-seas-turn-25000-acres-of-us-farmland-into-marsh/",
+          "published": "2026-12-24T12:00:08+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Salt marsh is spreading into coastal fields around Chesapeake and Delaware bays nearly twice as fast as into forests, and farmers' levees have only sl",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "New national map pinpoints where Australia’s dugongs feed",
+          "link": "https://oceanographicmagazine.com/news/new-national-map-pinpoints-where-australias-dugongs-feed/",
+          "published": "2026-12-22T13:17:14+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty-five years of aerial sightings have been used to pinpoint where the vulnerable marine mammals are likely to graze, giving planners an early wa",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Narwhals’ narrow diet could leave them exposed as seals and southern fish move into Greenland’s fjords",
+          "link": "https://oceanographicmagazine.com/news/narwhals-narrow-diet-could-leave-them-exposed-as-seals-and-southern-fish-move-into-greenlands-fjords/",
+          "published": "2026-12-22T10:47:15+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A study of more than 120 marine mammals in north-west Greenland finds narwhals and seals chasing much the same prey, with fish from farther south alre",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Harmful algal blooms are moving north, satellite study finds",
+          "link": "https://oceanographicmagazine.com/news/harmful-algal-blooms-are-moving-north-satellite-study-finds/",
+          "published": "2026-12-21T16:00:53+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty years of satellite images show toxic blooms shifting towards cooler northern coasts rather than becoming more common worldwide\nThe post Harmful",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Aerial penguin survey maps hundreds of colonies across Antarctica",
+          "link": "https://oceanographicmagazine.com/news/aerial-penguin-survey-maps-hundreds-of-colonies-across-antarctica/",
+          "published": "2026-12-18T09:51:37+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "British Antarctic Survey scientists have completed the largest aerial penguin survey ever, photographing hundreds of Antarctic Peninsula colonies to c",
           "image": null,
           "other_news": false
         },
@@ -1056,6 +1144,17 @@
           "type": "news",
           "language": "en",
           "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;\nThe post UN land r",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "England sets a 10-year plan to save its vanishing wild salmon",
+          "link": "https://oceanographicmagazine.com/news/england-sets-a-10-year-plan-to-save-its-vanishing-wild-salmon/",
+          "published": "2026-12-23T12:00:12+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "With salmon populations in 95% of England's main salmon rivers at risk, the Environment Agency has set 2037 as its deadline to turn the decline around",
           "image": null,
           "other_news": true
         },

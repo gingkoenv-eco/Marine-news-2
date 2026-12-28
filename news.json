@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:29:37.458419+00:00",
+  "generated_at": "2026-12-28T06:01:09.971521+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -538,6 +538,28 @@
           "other_news": false
         },
         {
+          "title": "The ugly duckling of renewable energy can generate electricity – and save our beaches",
+          "link": "https://theconversation.com/the-ugly-duckling-of-renewable-energy-can-generate-electricity-and-save-our-beaches-296480",
+          "published": "2026-12-27T18:42:07+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Wave-energy converters are huge machines that generate electricity from ocean waves.",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Indigenous rangers and scientists have joined forces to care for a vast patch of Sea Country",
+          "link": "https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923",
+          "published": "2026-12-27T18:41:48+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "A cross-cultural research project is changing much of what we know about Australia’s understudied blue backyard.",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
           "link": "https://theconversation.com/think-you-know-your-fave-beach-survey-finds-many-nz-swimmers-are-overconfident-297043",
           "published": "2026-12-23T19:12:20+00:00",
@@ -601,17 +623,6 @@
           "language": "en",
           "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. T",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22092312/54855895591_1a59e291c2_o-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "What’s in a name? For little-known kelp forests, the chance at protection",
-          "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
-          "published": "2026-12-22T21:08:05+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Docu",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22210346/Kelp-1-Helen-Walne-768x512.jpg",
           "other_news": false
         }
       ]
@@ -757,17 +768,6 @@
           "type": "news",
           "language": "en",
           "summary": "Conservation usually focuses on maximising the number of species. Our 4,000-mile survey reveals the importance of variety in a hidden chemical world.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
-          "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
-          "published": "2026-12-22T18:52:53+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "As New Zealand gets hotter, cities will need more urban biodiversity to reduce heat exposure and protect people’s health.",
           "image": null,
           "other_news": true
         },
@@ -1165,6 +1165,17 @@
           "other_news": true
         },
         {
+          "title": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+          "published": "2026-12-28T06:00:13+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vi",
+          "image": "https://img.lemde.fr/2026/12/23/954/0/5721/2860/644/322/60/0/ade1a05_upload-1-ralqxelnxo1i-dsc07723.jpg",
+          "other_news": true
+        },
+        {
           "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
           "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
           "published": "2026-12-26T06:00:08+01:00",
@@ -1217,6 +1228,17 @@
           "language": "fr",
           "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement in",
           "image": "https://r2.vert.eco/2026/12/17161258/AFP__20261129__D8XJ6CR__v1__HighRes__PeruClimateWeatherFloodElNino-1-1024x683.jpg",
+          "other_news": true
+        },
+        {
+          "title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
+          "link": "https://theconversation.com/china-is-leading-the-way-on-electric-trucks-reducing-its-reliance-on-diesel-what-can-we-learn-293940",
+          "published": "2026-12-27T18:43:11+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Electrifying road freight has long made environmental sense. The Iran war makes the economic case harder to ignore.",
+          "image": null,
           "other_news": true
         },
         {

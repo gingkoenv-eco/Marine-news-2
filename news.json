@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:24:09.692066+00:00",
+  "generated_at": "2026-12-29T06:01:12.353538+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -179,6 +179,17 @@
         }
       ],
       "Sustainable Fisheries": [
+        {
+          "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+          "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+          "published": "2026-12-29T01:41:18+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots cons",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
+          "other_news": false
+        },
         {
           "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
           "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
@@ -622,35 +633,10 @@
           "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. H",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
-          "link": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/",
-          "published": "2026-12-23T15:34:56+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "About 247 sea turtles have washed up dead in central Philippines since Nov. 27, 2026, marking the largest recorded mass turtle mortality event in nati",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23062236/Tortuga_carey_Eretmochelys_imbricata_Anilao_Filipinas_2023-08-21_DD_27_optimized_4000-768x512.jpg",
-          "other_news": false
         }
       ]
     },
-    "To Watch / Read / Listen": {
-      "Polar & Reef Ecosystems & Resilience": [
-        {
-          "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-          "link": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
-          "published": "2026-12-23T15:14:20+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s Nationa",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/03/05193930/39575950054_e1c10872ac_k-768x512.jpg",
-          "other_news": false
-        }
-      ]
-    },
+    "To Watch / Read / Listen": {},
     "Other News": {
       "Plastic & Ocean Pollution": [
         {
@@ -801,6 +787,17 @@
           "type": "news",
           "language": "en",
           "summary": "A new global index shows that good relationships with nature are policy choices – and don’t have to come at the cost of development.",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+          "link": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
+          "published": "2026-12-28T23:34:29+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of:  ‘They will do as we say.’",
           "image": null,
           "other_news": true
         },
@@ -1159,6 +1156,28 @@
           "other_news": true
         },
         {
+          "title": "Davantage que le « super El Niño », le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
+          "published": "2026-12-29T06:00:38+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques d",
+          "image": "https://img.lemde.fr/2026/12/09/752/0/8640/4320/644/322/60/0/e9bc4fb_ftp-1-haiisalzh4v8-a2c0e7bad4124787bd6d7424783a9c95-1-a4234998ae8d45a68f634320b58f7932.jpg",
+          "other_news": true
+        },
+        {
+          "title": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
+          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
+          "published": "2026-12-29T06:00:15+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
+          "image": "https://img.lemde.fr/2026/12/18/215/0/3543/1771/644/322/60/0/4bd4232_upload-1-ngz0llgnykjd-b0014943-3543pix-print.jpg",
+          "other_news": true
+        },
+        {
           "title": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
           "link": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
           "published": "2026-12-28T10:30:01+01:00",
@@ -1236,6 +1255,17 @@
           "other_news": true
         },
         {
+          "title": "Climate change amplified most extreme weather events studied in 2026",
+          "link": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+          "published": "2026-12-29T05:12:19+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24172305/study_map_2026-768x512.png",
+          "other_news": true
+        },
+        {
           "title": "Four stories of elephants in 2026 and their conservation challenges",
           "link": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
           "published": "2026-12-28T16:10:56+00:00",
@@ -1255,6 +1285,17 @@
           "language": "en",
           "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile v",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23005414/n.-pexels-anntarazevich-5991456-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Conservation storytelling: lessons from the field",
+          "link": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+          "published": "2026-12-28T10:20:19+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenti",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28101955/Izzy_Sasada_BehindScenes-338x512.jpg",
           "other_news": true
         },
         {
@@ -1299,39 +1340,6 @@
           "language": "en",
           "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and ba",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22230528/BANNER-PanoHoodoos_Pat-Morrow-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Young people take on the challenges of protecting the natural world in 2026",
-          "link": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-          "published": "2026-12-23T16:00:33+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature.",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03041259/EBCI_NAIWADaughtersinLongperson-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
-          "link": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
-          "published": "2026-12-23T14:49:58+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "&#8220;I have no doubt that Jeff and Lauren deeply care about nature,&#8221; Cristián Samper, a managing director at the Bezos Earth Fund, says of the",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17152154/Image-2-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "This ancient plant is saving Mali’s herds",
-          "link": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
-          "published": "2026-12-23T10:47:32+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In nor",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23104632/Mongabay_Thumbnail_MaliHerds_Featured-338x512.jpg",
           "other_news": true
         }
       ]

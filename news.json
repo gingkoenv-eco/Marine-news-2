@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:50:01.129811+00:00",
+  "generated_at": "2026-12-29T19:57:18.277883+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -169,6 +169,17 @@
       ],
       "Sustainable Fisheries": [
         {
+          "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+          "link": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+          "published": "2026-12-29T16:44:17+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, cat",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27215235/Daniella-Fernandez-Realin-2656-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
           "link": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
           "published": "2026-12-29T13:08:51+00:00",
@@ -227,6 +238,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+          "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+          "published": "2026-12-29T16:00:04+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extre",
+          "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
+          "other_news": false
+        },
         {
           "title": "How curious Y-shaped dolosse protect coastlines around the world",
           "link": "https://www.theguardian.com/news/2026/dec/24/how-curious-y-shaped-dolosse-protect-coastlines-around-the-world",
@@ -349,6 +371,28 @@
           "other_news": false
         },
         {
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T18:33:55+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad we",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Flooding and power outages as storms hit US coasts",
+          "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T18:15:14+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a8/live/428d2ac0-03ad-11f2-83aa-1be806eb3ef7.jpg",
+          "other_news": false
+        },
+        {
           "title": "Cushendun teenager joins project to save hometown coastline",
           "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-29T06:58:34+00:00",
@@ -368,6 +412,17 @@
           "language": "en",
           "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Pourquoi est-il si difficile de prévoir le futur des océans ?",
+          "link": "https://theconversation.com/pourquoi-est-il-si-difficile-de-prevoir-le-futur-des-oceans-294827",
+          "published": "2026-12-29T15:21:34+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Anticiper les transformations de l’océan face au changement climatique est un défi de taille. Les modèles numériques, en palliant les lacunes des donn",
+          "image": null,
           "other_news": false
         },
         {
@@ -569,6 +624,17 @@
           "other_news": false
         },
         {
+          "title": "What will you read on the beach this summer? 6 expert readers share their book piles",
+          "link": "https://theconversation.com/what-will-you-read-on-the-beach-this-summer-6-expert-readers-share-their-book-piles-297821",
+          "published": "2026-12-29T18:38:29+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Beach reading can be anything you want it to be –  from the Brontës to poetry, science fiction and crime to buzzy literary fiction. Our expert readers",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
           "link": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
           "published": "2026-12-28T21:12:17+00:00",
@@ -602,17 +668,6 @@
           "other_news": false
         },
         {
-          "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
-          "link": "https://theconversation.com/think-you-know-your-fave-beach-survey-finds-many-nz-swimmers-are-overconfident-297043",
-          "published": "2026-12-23T19:12:20+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Relying on past experience isn’t always the best way to gauge how safe it is to swim. Here’s what we learned from our survey of lifeguards and beachgo",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Celebrating Pantone’s 2027 Color of the Year: Aqua Splash",
           "link": "https://oceanconservancy.org/blog/2026/12/04/pantone-2027-aqua-splash/",
           "published": "2026-12-04T21:06:42+00:00",
@@ -632,17 +687,6 @@
           "language": "en",
           "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
           "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-          "link": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-          "published": "2026-12-25T04:26:48+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. H",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
           "other_news": false
         }
       ]
@@ -764,17 +808,6 @@
           "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03093042/Osun-Sacred-Forest-768x512.jpg",
           "other_news": true
-        },
-        {
-          "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-          "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-          "published": "2026-12-24T21:12:24+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-768x512.jpg",
-          "other_news": true
         }
       ],
       "Sustainable Fisheries": [
@@ -834,17 +867,6 @@
           "type": "news",
           "language": "en",
           "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of:  ‘They will do as we say.’",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "The incoming gender equity policy that may change Aussie sport",
-          "link": "https://theconversation.com/the-incoming-gender-equity-policy-that-may-change-aussie-sport-292234",
-          "published": "2026-12-24T20:01:52+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Research shows gender balance on sports boards can strengthen governance and keep issues that matter to women and girls on the table.",
           "image": null,
           "other_news": true
         }
@@ -979,17 +1001,6 @@
           "type": "news",
           "language": "fr",
           "summary": "L’industrie est responsable d’un quart des émissions de CO₂ en Europe. Sa décarbonation est donc cruciale. Pour y parvenir, des taxes carbones ou des",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Bilans carbone : pourquoi les chiffres certifiés nous donnent l’illusion de maîtriser la crise climatique",
-          "link": "https://theconversation.com/bilans-carbone-pourquoi-les-chiffres-certifies-nous-donnent-lillusion-de-maitriser-la-crise-climatique-296971",
-          "published": "2026-12-02T15:02:25+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Les bilans carbone publiés par les entreprises, puis audités ne sont que des estimations très incertaines. Une enquête de terrain de neuf&nbsp;mois da",
           "image": null,
           "other_news": true
         },
@@ -1247,6 +1258,17 @@
           "other_news": true
         },
         {
+          "title": "How climate change is complicating lending to some of the world’s poorest",
+          "link": "https://theconversation.com/how-climate-change-is-complicating-lending-to-some-of-the-worlds-poorest-294563",
+          "published": "2026-12-29T18:37:59+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "Millions of people around the world rely on small loans issued by microfinance institutions. Climate change is putting these lenders under pressure.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Corncob waste can produce valuable industrial chemicals: how we turned trash to treasure",
           "link": "https://theconversation.com/corncob-waste-can-produce-valuable-industrial-chemicals-how-we-turned-trash-to-treasure-291859",
           "published": "2026-12-28T06:34:29+00:00",
@@ -1266,6 +1288,17 @@
           "language": "en",
           "summary": "Electrifying road freight has long made environmental sense. The Iran war makes the economic case harder to ignore.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "The EUDR is set to commence. Here’s what it will do.",
+          "link": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
+          "published": "2026-12-29T17:55:17+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “gam",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17201349/RS73878_bolivia_soy_190463-768x512.jpg",
           "other_news": true
         },
         {

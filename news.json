@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:01:12.353538+00:00",
+  "generated_at": "2026-12-29T15:01:32.747006+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -180,6 +180,28 @@
       ],
       "Sustainable Fisheries": [
         {
+          "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
+          "link": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
+          "published": "2026-12-29T13:08:51+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "There may be just a few dozen fishing cats left in Cambodia, according to a study recently published in the journal Oryx. Researchers carried out came",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
+          "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+          "published": "2026-12-29T12:06:25+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Bra",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29082444/Sao-Cristovao-beach-1-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
           "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
           "published": "2026-12-29T01:41:18+00:00",
@@ -338,6 +360,17 @@
           "other_news": false
         },
         {
+          "title": "Cushendun teenager joins project to save hometown coastline",
+          "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T06:58:34+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
+          "other_news": false
+        },
+        {
           "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-25T01:21:15+00:00",
@@ -346,17 +379,6 @@
           "language": "en",
           "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T16:38:34+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
           "other_news": false
         },
         {
@@ -636,7 +658,21 @@
         }
       ]
     },
-    "To Watch / Read / Listen": {},
+    "To Watch / Read / Listen": {
+      "Nature-Based Solutions & Restoration": [
+        {
+          "title": "Watch Mongabay’s top videos of 2026",
+          "link": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+          "published": "2026-12-29T08:30:31+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tel",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/15034603/Mongabay_Thumbnail_VuduBenin_Featured-768x512.jpg",
+          "other_news": false
+        }
+      ]
+    },
     "Other News": {
       "Plastic & Ocean Pollution": [
         {
@@ -730,6 +766,17 @@
           "other_news": true
         },
         {
+          "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+          "link": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+          "published": "2026-12-29T06:17:55+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03093042/Osun-Sacred-Forest-768x512.jpg",
+          "other_news": true
+        },
+        {
           "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
           "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
           "published": "2026-12-24T21:12:24+00:00",
@@ -809,17 +856,6 @@
           "type": "news",
           "language": "en",
           "summary": "Research shows gender balance on sports boards can strengthen governance and keep issues that matter to women and girls on the table.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Vet bills can take a bite out of your budget – but is pet insurance worth it?",
-          "link": "https://theconversation.com/vet-bills-can-take-a-bite-out-of-your-budget-but-is-pet-insurance-worth-it-290817",
-          "published": "2026-12-23T19:11:26+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Vet bills can bite, but pet insurance isn’t right for everyone. Here are five questions to ask if you’re thinking about taking out a policy.",
           "image": null,
           "other_news": true
         }
@@ -1156,7 +1192,7 @@
           "other_news": true
         },
         {
-          "title": "Davantage que le « super El Niño », le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026",
+          "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
           "published": "2026-12-29T06:00:38+01:00",
           "source": "Le Monde Planète",
@@ -1211,17 +1247,6 @@
           "other_news": true
         },
         {
-          "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
-          "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
-          "published": "2026-12-25T16:05:48+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés",
-          "image": "https://img.lemde.fr/2026/12/23/250/0/3000/1500/644/322/60/0/840fb72_ftp-1-vn2j8zadoiwf-b34cde718aaf4ad6873e5eb9de9892aa-0-a7a85c04da7345ffa0d53cd839b47d26.jpg",
-          "other_news": true
-        },
-        {
           "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
           "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
           "published": "2026-12-25T06:30:00+00:00",
@@ -1252,6 +1277,39 @@
           "language": "en",
           "summary": "Electrifying road freight has long made environmental sense. The Iran war makes the economic case harder to ignore.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+          "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+          "published": "2026-12-29T14:27:34+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and re",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29003324/98_EUDR_04_beige-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+          "link": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+          "published": "2026-12-29T10:58:53+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24014516/IMG_6857-768x512.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+          "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+          "published": "2026-12-29T09:12:42+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd o",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03053019/Foto-3-Rahmi-Carolina-768x512.jpeg",
           "other_news": true
         },
         {
@@ -1318,28 +1376,6 @@
           "language": "en",
           "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of t",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Five extreme weather events in 2026 where climate change played a central role",
-          "link": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
-          "published": "2026-12-24T15:14:29+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Throughout 2026, scientists at the World Weather Attribution collective found that human-induced climate change helped amplify extreme weather events",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24050509/Indonesia_Wildfires_2026-08-29_optimized_4000-768x512.png",
-          "other_news": true
-        },
-        {
-          "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-          "link": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-          "published": "2026-12-24T14:13:48+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and ba",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22230528/BANNER-PanoHoodoos_Pat-Morrow-768x512.jpg",
           "other_news": true
         }
       ]

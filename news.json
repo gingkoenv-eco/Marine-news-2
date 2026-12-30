@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:30:33.598488+00:00",
+  "generated_at": "2026-12-30T23:41:48.854728+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -447,17 +447,6 @@
           "language": "en",
           "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T01:21:15+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
           "other_news": false
         },
         {
@@ -1040,6 +1029,17 @@
           "other_news": true
         },
         {
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T21:31:57+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
+          "other_news": true
+        },
+        {
           "title": "California reels from another winter storm as New Year's parade faces uncertainty",
           "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-30T18:09:22+00:00",
@@ -1513,17 +1513,6 @@
           "other_news": true
         },
         {
-          "title": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
-          "published": "2026-12-28T06:00:09+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vi",
-          "image": "https://img.lemde.fr/2026/12/23/954/0/5721/2860/644/322/60/0/ade1a05_upload-1-ralqxelnxo1i-dsc07723.jpg",
-          "other_news": true
-        },
-        {
           "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
           "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
           "published": "2026-12-25T06:30:00+00:00",
@@ -1642,17 +1631,6 @@
           "language": "en",
           "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24172305/study_map_2026-768x512.png",
-          "other_news": true
-        },
-        {
-          "title": "Four stories of elephants in 2026 and their conservation challenges",
-          "link": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
-          "published": "2026-12-28T16:10:56+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "In 2026 Mongabay reported extensively on Earth’s largest land mammals across Africa and Asia, with a focus on their conservation challenges and confli",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/13085309/669648566_1559252276203308_6009203004774138240_n-768x512.jpg",
           "other_news": true
         }
       ]

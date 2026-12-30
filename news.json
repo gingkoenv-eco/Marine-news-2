@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:48:31.260368+00:00",
+  "generated_at": "2026-12-30T06:01:09.721408+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -25,6 +25,19 @@
           "language": "en",
           "summary": "The Arctic Report Card has been tracking changes in a region vital to the health of the entire planet for over 20 years. The US government tried to ca",
           "image": null,
+          "other_news": false
+        }
+      ],
+      "Other Marine News": [
+        {
+          "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+          "link": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+          "published": "2026-12-30T05:32:17+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significan",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30043037/RS97611_maui_170129-768x512.jpg",
           "other_news": false
         }
       ]
@@ -156,14 +169,25 @@
           "other_news": false
         },
         {
-          "title": "Congo’s endangered gorillas get a ray of hope",
-          "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-          "published": "2026-12-25T09:22:07+00:00",
+          "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+          "link": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+          "published": "2026-12-30T01:01:23+00:00",
           "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg",
+          "summary": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of B",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27031210/Bowhead_Whale_NOAA-768x512.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+          "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+          "published": "2026-12-28T07:46:41+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostl",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24000759/NS118376653_NGSPS2015GALA_EnricSala_UW-2270_caption-768x512.jpg",
           "other_news": false
         }
       ],
@@ -210,17 +234,6 @@
           "language": "en",
           "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots cons",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-          "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
-          "published": "2026-12-25T07:00:39+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
           "other_news": false
         }
       ],
@@ -371,9 +384,9 @@
           "other_news": false
         },
         {
-          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
           "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-29T18:33:55+00:00",
+          "published": "2026-12-30T02:28:36+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
@@ -1192,6 +1205,17 @@
           "other_news": true
         },
         {
+          "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
+          "published": "2026-12-30T06:30:04+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Cha",
+          "image": "https://img.lemde.fr/2026/12/21/750/0/3000/1500/644/322/60/0/c442e7d_upload-1-x74ndhi3mfz6-chaleur-humaine-motif-noel-carre.jpg",
+          "other_news": true
+        },
+        {
           "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
           "published": "2026-12-29T06:00:38+01:00",
@@ -1233,17 +1257,6 @@
           "language": "fr",
           "summary": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vi",
           "image": "https://img.lemde.fr/2026/12/23/954/0/5721/2860/644/322/60/0/ade1a05_upload-1-ralqxelnxo1i-dsc07723.jpg",
-          "other_news": true
-        },
-        {
-          "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-          "published": "2026-12-26T06:00:08+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux ef",
-          "image": "https://img.lemde.fr/2026/12/22/771/0/6154/3077/644/322/60/0/04fb164_upload-1-vlgitxwzw3k7-122026-ukraine-ferret-3.jpg",
           "other_news": true
         },
         {
@@ -1357,7 +1370,7 @@
           "other_news": true
         },
         {
-          "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+          "title": "H&M, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
           "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
           "published": "2026-12-28T13:30:36+00:00",
           "source": "Mongabay Marine",
@@ -1376,28 +1389,6 @@
           "language": "en",
           "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenti",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28101955/Izzy_Sasada_BehindScenes-338x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-          "link": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-          "published": "2026-12-25T14:43:02+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environme",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25052142/View-of-collapsed-tailings-dam-in-Kitwe.-Image-courtesy-of-the-Zambian-Ministry-of-Green-Economy-and-Environment-768x512.jpeg",
-          "other_news": true
-        },
-        {
-          "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-          "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-          "published": "2026-12-25T04:37:44+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of t",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-768x512.jpg",
           "other_news": true
         }
       ]

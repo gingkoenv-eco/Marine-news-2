@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:15:49.975237+00:00",
+  "generated_at": "2026-12-30T19:30:33.598488+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -77,6 +77,17 @@
           "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
           "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
           "other_news": false
+        },
+        {
+          "title": "Judge rules Thames Water deliberately underinvested before sewage spills killed thousands of fish",
+          "link": "https://oceanographicmagazine.com/news/judge-rules-thames-water-deliberately-underinvested-before-sewage-spills-killed-thousands-of-fish/",
+          "published": "2026-12-21T13:34:21+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A court has rejected Thames Water's attempt to blame the regulator for years of sewage pollution, finding that it chose not to maintain failing pipes",
+          "image": null,
+          "other_news": false
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -132,6 +143,39 @@
           "type": "news",
           "language": "en",
           "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise:",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Arctic ice provides critical shelter for base of the food web in winter",
+          "link": "https://oceanographicmagazine.com/news/as-arctic-ice-hits-record-lows-study-finds-it-shelters-the-base-of-the-food-web-through-winter/",
+          "published": "2026-12-30T14:06:09+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The water just beneath the sea ice is a winter lifeline for the tiny animals that feed Arctic fish, seals and whales, and it is disappearing\nThe post",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Shrinking sea ice is squeezing young krill as the fishing fleet closes in",
+          "link": "https://oceanographicmagazine.com/news/shrinking-sea-ice-is-squeezing-young-krill-as-the-fishing-fleet-closes-in/",
+          "published": "2026-12-28T12:00:26+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Habitat for young Antarctic krill has contracted since sea ice began its decline in 2016, while the krill fleet is catching its limit faster and in a",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Drowned ancient forests off Mozambique have become thriving reefs",
+          "link": "https://oceanographicmagazine.com/news/drowned-ancient-forests-off-mozambique-have-become-thriving-reefs/",
+          "published": "2026-12-25T12:53:57+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Peat from coastal forests submerged thousands of years ago now supports as many small fish species as nearby coral reefs, and may hold a store of anci",
           "image": null,
           "other_news": false
         },
@@ -225,6 +269,17 @@
           "language": "en",
           "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Australia’s forgotten Jewish pearl traders who helped transform a dusty colonial outpost into a boomtown",
+          "link": "https://theconversation.com/australias-forgotten-jewish-pearl-traders-who-helped-transform-a-dusty-colonial-outpost-into-a-boomtown-297743",
+          "published": "2026-12-30T18:39:15+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "New research on Broome’s pearl industry offers a different perspective on Jewish migration, as well as Australia’s role in the global gem trade.",
+          "image": null,
           "other_news": false
         }
       ],
@@ -538,6 +593,105 @@
           "other_news": false
         },
         {
+          "title": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
+          "link": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+          "published": "2026-12-30T17:25:51+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollut",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/huitres_thau_estellepereira-10-e982f.jpg?1798651552",
+          "other_news": false
+        },
+        {
+          "title": "Sardines, maquereaux et merlans : l'UE s'accorde sur de nouveaux quotas de pêche",
+          "link": "https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition",
+          "published": "2026-12-16T14:10:30+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Après de longues heures de négociation, les pays de l'Union européenne ont trouvé un accord, dans la nuit de mardi à mercredi 16",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/pexels-ana-hidalgo-burgos-4848204-21814856-c5a8a.jpg?1798648748",
+          "other_news": false
+        },
+        {
+          "title": "« C'est un scandale absolu » : l'Europe pourrait subventionner la surpêche et les méganavires",
+          "link": "https://reporterre.net/C-est-un-scandale-absolu-l-Europe-pourrait-subventionner-la-surpeche-et-les-meganavires",
+          "published": "2026-12-15T18:37:53+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Une vingtaine d'eurodéputés, des socialistes à l'extrême droite, se sont accordés pour augmenter les subventions à la surpêche e",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/kl_749_margiris_klaipeda_imo_8301187-7c89c.jpg?1798648749",
+          "other_news": false
+        },
+        {
+          "title": "« On ne mange pas que du sucre ! » : le plan du RN fait grincer des dents à La Réunion",
+          "link": "https://reporterre.net/Le-RN-en-pleine-promo-de-son-plan-derisoire-et-colonial-pour-La-Reunion",
+          "published": "2026-12-14T16:37:56+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Alors que Marine Le Pen est arrivée à La Réunion le 14 décembre pour trois jours, Reporterre a épluché son programme présidentie",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261213__e2e68kz__v1__highres__france2027politicselection_1_-a81a6.jpg?1798648750",
+          "other_news": false
+        },
+        {
+          "title": "Ship sunk to help South Australia’s reefs recover after algal bloom coming alive",
+          "link": "https://oceanographicmagazine.com/news/ship-sunk-to-help-south-australias-reefs-recover-after-algal-bloom-coming-alive/",
+          "published": "2026-12-30T11:57:47+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "hree months after it was scuttled off Adelaide, a former dredger is drawing fish and marine growth, but no one has yet measured what it adds to a gulf",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Rising seas turn 25,000 acres of US farmland into marsh",
+          "link": "https://oceanographicmagazine.com/news/rising-seas-turn-25000-acres-of-us-farmland-into-marsh/",
+          "published": "2026-12-24T12:00:08+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Salt marsh is spreading into coastal fields around Chesapeake and Delaware bays nearly twice as fast as into forests, and farmers' levees have only sl",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "New national map pinpoints where Australia’s dugongs feed",
+          "link": "https://oceanographicmagazine.com/news/new-national-map-pinpoints-where-australias-dugongs-feed/",
+          "published": "2026-12-22T13:17:14+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty-five years of aerial sightings have been used to pinpoint where the vulnerable marine mammals are likely to graze, giving planners an early wa",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Narwhals’ narrow diet could leave them exposed as seals and southern fish move into Greenland’s fjords",
+          "link": "https://oceanographicmagazine.com/news/narwhals-narrow-diet-could-leave-them-exposed-as-seals-and-southern-fish-move-into-greenlands-fjords/",
+          "published": "2026-12-22T10:47:15+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "A study of more than 120 marine mammals in north-west Greenland finds narwhals and seals chasing much the same prey, with fish from farther south alre",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Harmful algal blooms are moving north, satellite study finds",
+          "link": "https://oceanographicmagazine.com/news/harmful-algal-blooms-are-moving-north-satellite-study-finds/",
+          "published": "2026-12-21T16:00:53+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "Twenty years of satellite images show toxic blooms shifting towards cooler northern coasts rather than becoming more common worldwide\nThe post Harmful",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
           "link": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
           "published": "2026-12-30T11:00:08+01:00",
@@ -593,28 +747,6 @@
           "other_news": false
         },
         {
-          "title": "The ugly duckling of renewable energy can generate electricity – and save our beaches",
-          "link": "https://theconversation.com/the-ugly-duckling-of-renewable-energy-can-generate-electricity-and-save-our-beaches-296480",
-          "published": "2026-12-27T18:42:07+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Wave-energy converters are huge machines that generate electricity from ocean waves.",
-          "image": null,
-          "other_news": false
-        },
-        {
-          "title": "Indigenous rangers and scientists have joined forces to care for a vast patch of Sea Country",
-          "link": "https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923",
-          "published": "2026-12-27T18:41:48+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "A cross-cultural research project is changing much of what we know about Australia’s understudied blue backyard.",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Celebrating Pantone’s 2027 Color of the Year: Aqua Splash",
           "link": "https://oceanconservancy.org/blog/2026/12/04/pantone-2027-aqua-splash/",
           "published": "2026-12-04T21:06:42+00:00",
@@ -648,7 +780,7 @@
           "other_news": false
         },
         {
-          "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+          "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
           "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
           "published": "2026-12-30T06:10:50+00:00",
           "source": "Mongabay Marine",
@@ -733,14 +865,36 @@
           "other_news": true
         },
         {
-          "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
-          "published": "2026-12-27T15:00:09+01:00",
-          "source": "Le Monde Planète",
+          "title": "Un village soufflé par l'explosion d'une usine d'explosifs : en Serbie, les habitants s'inquiètent de la pollution",
+          "link": "https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l",
+          "published": "2026-12-16T10:20:07+00:00",
+          "source": "Reporterre",
           "type": "news",
           "language": "fr",
-          "summary": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le",
-          "image": "https://img.lemde.fr/2026/12/27/232/0/2800/1400/644/322/60/0/a71924c_upload-1-tp6rwg2allxx-ironi-be-01-vue-aerienne-2800.jpg",
+          "summary": "L'explosion d'une usine d'explosifs en Serbie a soufflé un village dans la nuit du 11 au 12 décembre et fait 14 morts et près de",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261215__e2kc4g3__v1__highres__serbiaexplosionfactoryweaponry-e81a5.jpg?1798648749",
+          "other_news": true
+        },
+        {
+          "title": "Exploitation et pollution : la face cachée de l'empire du luxe LVMH",
+          "link": "https://reporterre.net/Exploitation-et-pollution-la-face-cachee-de-l-empire-du-luxe-LVMH",
+          "published": "2026-12-16T06:01:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Sacs Dior confectionnés par des ouvriers exploités, Sephora et son label « clean » trompeur, des ateliers qui polluent... Report",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/lvmh_1_-bab29.jpg?1798648749",
+          "other_news": true
+        },
+        {
+          "title": "« On a eu raison de douter » : ces femmes enceintes et nourrissons affectés par une pollution de l'eau du robinet",
+          "link": "https://reporterre.net/On-a-eu-raison-de-douter-ces-femmes-enceintes-et-nourrissons-affectes-par-une-pollution",
+          "published": "2026-12-15T15:26:22+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Une pollution de l'eau potable par les nitrates affecte particulièrement les femmes enceintes et les bébés de moins de 6 mois. E",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bebe_eau-13bd9.jpg?1798648749",
           "other_news": true
         },
         {
@@ -886,6 +1040,17 @@
           "other_news": true
         },
         {
+          "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T18:09:22+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+          "other_news": true
+        },
+        {
           "title": "What is the state of wildlife and nature in the West?",
           "link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-30T06:20:43+00:00",
@@ -905,6 +1070,17 @@
           "language": "en",
           "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Quand l’État durcit les règles climatiques, les ONG intensifient leur pression sur les entreprises",
+          "link": "https://theconversation.com/quand-letat-durcit-les-regles-climatiques-les-ong-intensifient-leur-pression-sur-les-entreprises-298900",
+          "published": "2026-12-30T15:13:51+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "La montée en puissance de la régulation publique rend-elle la vigilance des ONG moins nécessaire ? Ou chaque nouvelle politique climatique s’accompagn",
+          "image": null,
           "other_news": true
         },
         {
@@ -959,17 +1135,6 @@
           "type": "news",
           "language": "fr",
           "summary": "Outre leur connaissance très technique de l’environnement, les agents de propreté jouent un rôle social auprès de la population. Ne faudrait-il pas mi",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Quelles politiques pour accompagner la décarbonation de l’industrie ?",
-          "link": "https://theconversation.com/quelles-politiques-pour-accompagner-la-decarbonation-de-lindustrie-296956",
-          "published": "2026-12-02T15:03:01+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "L’industrie est responsable d’un quart des émissions de CO₂ en Europe. Sa décarbonation est donc cruciale. Pour y parvenir, des taxes carbones ou des",
           "image": null,
           "other_news": true
         },
@@ -1150,6 +1315,138 @@
           "other_news": true
         },
         {
+          "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
+          "link": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
+          "published": "2026-12-21T06:00:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Dans une série d'articles, Reporterre décortique de grandes questions de l'écologie politique. Ici : pourquoi la lutte écologist",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/autochtone_climat_repoterre-2-1f189.jpg?1798648746",
+          "other_news": true
+        },
+        {
+          "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
+          "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
+          "published": "2026-12-19T06:10:00+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Tro",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1798648746",
+          "other_news": true
+        },
+        {
+          "title": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
+          "link": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
+          "published": "2026-12-18T15:37:34+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nation",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1798648746",
+          "other_news": true
+        },
+        {
+          "title": "Un commissaire-enquêteur non renouvelé après un avis défavorable sur un projet éolien d'EDF",
+          "link": "https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF",
+          "published": "2026-12-16T16:13:03+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Gabriel Ullmann semble décidément être un commissaire-enquêteur qui dérange. Cette fonction essentielle à la démocratie environn",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241127__hl_qtop_2590520__v1__highres__francewindturbinescountrysidecoteopale_1_-e7a65.jpg?1798648748",
+          "other_news": true
+        },
+        {
+          "title": "Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d'un territoire",
+          "link": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
+          "published": "2026-12-16T15:07:52+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Un centre de données et/ou supercalculateur pourrait être construit à proximité de Bure, dans la Meuse, où est déjà prévu Cigéo,",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20180419__pitton-notitle180419_npfj1__v1__highres__protestdayagainstfrenchpresi_1_-48195.jpg?1798648748",
+          "other_news": true
+        },
+        {
+          "title": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
+          "link": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
+          "published": "2026-12-16T12:24:33+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le Brésil a été le seul membre du G20 à ne pas signer la déclaration finale. Le pays a justifié sa décision par le « silence » d",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2md79b__v1__midres__usbrazilpoliticsdiplomacyg20-9e145.jpg?1798648748",
+          "other_news": true
+        },
+        {
+          "title": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
+          "link": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite",
+          "published": "2026-12-15T20:38:25+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Les émissions de gaz à effet de serre du secteur industriel ont diminué de 5,2 % en 2025 en France, selon un rapport du Réseau A",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260325__a4pa4qj__v1__highres__francerefineryindustryoil-c51c1.jpg?1798648749",
+          "other_news": true
+        },
+        {
+          "title": "69 millions d'euros de coupes dans les agences de l'environnement",
+          "link": "https://reporterre.net/69-millions-d-euros-de-coupes-dans-les-agences-de-l-environnement",
+          "published": "2026-12-15T13:23:44+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Et 69 millions d'euros en moins pour l'écologie ! Dans l'ultime version du projet de loi de finances pour 2027, plusieurs opérat",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260723__c2zt7nq__v1__highres__franceenvironmentecosystem-ae1af.jpg?1798648749",
+          "other_news": true
+        },
+        {
+          "title": "15 ans de dissimulation : une étude révèle les dangers d'un pesticide pour le développement du cerveau",
+          "link": "https://reporterre.net/15-ans-de-dissimulation-une-etude-revele-les-dangers-d-un-pesticide-pour-le-developpement",
+          "published": "2026-12-14T14:33:13+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Selon une étude publiée dans la revue Environmental Health et relayée par Le Monde, le fabricant japonais ISK Biosciences aurait",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dscf4074-e0e09.jpg?1798648750",
+          "other_news": true
+        },
+        {
+          "title": "« Ils ont fait changer les serrures » : une association d'écologie populaire évincée par une ville de gauche",
+          "link": "https://reporterre.net/Ils-ont-fait-changer-les-serrures-une-association-d-ecologie-populaire-evincee-par-une",
+          "published": "2026-12-14T13:19:52+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "En conflit avec le maire Karim Bouamrane, l'association Banlieues Climat a perdu ses locaux en Seine-Saint-Denis. Un rassembleme",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/20_-_-2-e3b96.jpg?1798648750",
+          "other_news": true
+        },
+        {
+          "title": "England sets a 10-year plan to save its vanishing wild salmon",
+          "link": "https://oceanographicmagazine.com/news/england-sets-a-10-year-plan-to-save-its-vanishing-wild-salmon/",
+          "published": "2026-12-23T12:00:12+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "With salmon populations in 95% of England's main salmon rivers at risk, the Environment Agency has set 2037 as its deadline to turn the decline around",
+          "image": null,
+          "other_news": true
+        },
+        {
+          "title": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
+          "link": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
+          "published": "2026-12-30T18:30:08+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les",
+          "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/f653c09_upload-1-rpl9hbdqijm1-frame-1484.jpg",
+          "other_news": true
+        },
+        {
           "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
           "link": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
           "published": "2026-12-30T15:00:03+01:00",
@@ -1238,6 +1535,17 @@
           "other_news": true
         },
         {
+          "title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
+          "link": "https://theconversation.com/shared-paths-can-get-busy-in-summer-how-cyclists-and-pedestrians-can-safely-co-exist-296827",
+          "published": "2026-12-30T18:40:01+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "They’re an increasingly common part of Australia’s active transport system. But with fewer laws and regulations, it’s important to follow key rules an",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "How climate change is complicating lending to some of the world’s poorest",
           "link": "https://theconversation.com/how-climate-change-is-complicating-lending-to-some-of-the-worlds-poorest-294563",
           "published": "2026-12-29T18:37:59+00:00",
@@ -1268,6 +1576,17 @@
           "language": "en",
           "summary": "Electrifying road freight has long made environmental sense. The Iran war makes the economic case harder to ignore.",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+          "link": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+          "published": "2026-12-30T17:56:23+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickl",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30172234/cacti-flower-2-James-Gaithers-photo-licensed-as-CC-BY-NC-ND-2.0.-768x512-1.jpg",
           "other_news": true
         },
         {
@@ -1334,17 +1653,6 @@
           "language": "en",
           "summary": "In 2026 Mongabay reported extensively on Earth’s largest land mammals across Africa and Asia, with a focus on their conservation challenges and confli",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/13085309/669648566_1559252276203308_6009203004774138240_n-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "H&M, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-          "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
-          "published": "2026-12-28T13:30:36+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile v",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23005414/n.-pexels-anntarazevich-5991456-768x512.jpg",
           "other_news": true
         }
       ]

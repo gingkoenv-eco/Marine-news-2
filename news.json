@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:01:09.721408+00:00",
+  "generated_at": "2026-12-30T14:20:44.220569+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -29,6 +29,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
+          "link": "https://www.lemonde.fr/idees/article/2026/12/30/le-droit-international-n-est-pas-affaibli-par-les-seules-puissances-predatrices-le-dereglement-climatique-contribue-aussi-a-son-erosion_6826591_3232.html",
+          "published": "2026-12-30T14:00:12+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur terr",
+          "image": "https://img.lemde.fr/2026/12/27/1864/0/8064/4032/644/322/60/0/920baa0_ftp-1-qxkjqnm5jun6-2026-12-27t195236z-1283357654-rc2agpam2mrk-rtrmadp-3-ecuador-landslides.JPG",
+          "other_news": false
+        },
         {
           "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
           "link": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
@@ -136,6 +147,17 @@
           "other_news": false
         },
         {
+          "title": "As Arctic ice hits record lows, study finds it shelters the base of the food web through winter",
+          "link": "https://oceanographicmagazine.com/news/as-arctic-ice-hits-record-lows-study-finds-it-shelters-the-base-of-the-food-web-through-winter/",
+          "published": "2026-12-30T14:06:09+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The water just beneath the sea ice is a winter lifeline for the tiny animals that feed Arctic fish, seals and whales, and it is disappearing\nThe post",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Shrinking sea ice is squeezing young krill as the fishing fleet closes in",
           "link": "https://oceanographicmagazine.com/news/shrinking-sea-ice-is-squeezing-young-krill-as-the-fishing-fleet-closes-in/",
           "published": "2026-12-28T12:00:26+00:00",
@@ -178,20 +200,20 @@
           "summary": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of B",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27031210/Bowhead_Whale_NOAA-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-          "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
-          "published": "2026-12-28T07:46:41+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostl",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24000759/NS118376653_NGSPS2015GALA_EnricSala_UW-2270_caption-768x512.jpg",
-          "other_news": false
         }
       ],
       "Sustainable Fisheries": [
+        {
+          "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+          "link": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
+          "published": "2026-12-30T06:10:41+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "This story is one in a three-part series on deep-sea discoveries off Canada&#8217;s west coast. Read the other stories about deep-sea nurseries holdin",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28112033/4_Alejandro-Frid-over-Halkett-Bioherm-768x512.jpg",
+          "other_news": false
+        },
         {
           "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
           "link": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
@@ -251,6 +273,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+          "published": "2026-12-30T14:00:25+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The cool water triggers something ancient in all of us – and connects us with other creatures great and smallWant to know the difference between an ea",
+          "image": "https://i.guim.co.uk/img/media/bdb8b0a918b6af2aac159a4d6cfdcdffe9c87f98/115_0_2117_1694/master/2117.jpg?width=140&quality=85&auto=format&fit=max&s=35cfd1c9c186aa015769f99a0e336fab",
+          "other_news": false
+        },
         {
           "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
           "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
@@ -373,24 +406,13 @@
           "other_news": false
         },
         {
-          "title": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
-          "link": "https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific",
-          "published": "2026-12-02T13:00:31+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Section of picturesque West Cliff Drive Road in Santa Cruz to be moved by 60ft in ‘managed retreat’ as sea levels riseThe city of Santa Cruz is pushin",
-          "image": "https://i.guim.co.uk/img/media/a1d2c4c12342a00ecde925075838d34c72562659/902_0_4037_3232/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=66bcc28955a39320b783d6614c23aeda",
-          "other_news": false
-        },
-        {
-          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+          "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
           "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T02:28:36+00:00",
+          "published": "2026-12-30T12:01:59+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad we",
+          "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
           "other_news": false
         },
@@ -560,6 +582,17 @@
           "other_news": false
         },
         {
+          "title": "Ship sunk to help South Australia’s reefs recover after algal bloom coming alive",
+          "link": "https://oceanographicmagazine.com/news/ship-sunk-to-help-south-australias-reefs-recover-after-algal-bloom-coming-alive/",
+          "published": "2026-12-30T11:57:47+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "hree months after it was scuttled off Adelaide, a former dredger is drawing fish and marine growth, but no one has yet measured what it adds to a gulf",
+          "image": null,
+          "other_news": false
+        },
+        {
           "title": "Rising seas turn 25,000 acres of US farmland into marsh",
           "link": "https://oceanographicmagazine.com/news/rising-seas-turn-25000-acres-of-us-farmland-into-marsh/",
           "published": "2026-12-24T12:00:08+00:00",
@@ -604,14 +637,14 @@
           "other_news": false
         },
         {
-          "title": "Aerial penguin survey maps hundreds of colonies across Antarctica",
-          "link": "https://oceanographicmagazine.com/news/aerial-penguin-survey-maps-hundreds-of-colonies-across-antarctica/",
-          "published": "2026-12-18T09:51:37+00:00",
-          "source": "Oceanographic",
+          "title": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
+          "published": "2026-12-30T11:00:08+01:00",
+          "source": "Le Monde Planète",
           "type": "news",
-          "language": "en",
-          "summary": "British Antarctic Survey scientists have completed the largest aerial penguin survey ever, photographing hundreds of Antarctic Peninsula colonies to c",
-          "image": null,
+          "language": "fr",
+          "summary": "Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas is",
+          "image": "https://img.lemde.fr/2026/12/29/504/0/4032/2016/644/322/60/0/514a3a7_upload-1-ol8wau2xp193-2023-10-04t111708z-1006132211-rc2yk3ap7vo2-rtrmadp-3-cocoa-ivorycoast-output.JPG",
           "other_news": false
         },
         {
@@ -700,6 +733,39 @@
           "language": "en",
           "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Why ‘storm’ is Japan’s kanji of the year",
+          "link": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
+          "published": "2026-12-30T06:10:55+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wre",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30061011/Mongabay_Thumbnail_JapanLetter_Featured-338x512.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+          "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+          "published": "2026-12-30T06:10:50+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "This story is one in a three-part series on deep-sea discoveries off Canada&#8217;s west coast. Read the other stories about an ancient reef threatene",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+          "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+          "published": "2026-12-30T06:10:31+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "This story is one in a three-part series on deep-sea discoveries off Canada&#8217;s west coast. Read the other stories about an ancient reef threatene",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29100149/6_Behind-the-scenes_2024-expedition_credit-overlaid_29-768x512.jpg",
           "other_news": false
         }
       ]
@@ -812,6 +878,17 @@
           "other_news": true
         },
         {
+          "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
+          "link": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
+          "published": "2026-12-30T08:43:35+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-know",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30083044/54129929696_d53afc9a0a_malayan-tapir-768x512.jpg",
+          "other_news": true
+        },
+        {
           "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
           "link": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
           "published": "2026-12-29T06:17:55+00:00",
@@ -837,17 +914,6 @@
         }
       ],
       "Nature-Based Solutions & Restoration": [
-        {
-          "title": "New Manx scheme could pay landowners to help nature",
-          "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T07:17:44+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
-          "other_news": true
-        },
         {
           "title": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
           "link": "https://theconversation.com/how-long-does-it-take-for-a-tree-to-become-native-nature-restoration-in-devon-pushes-boundaries-296761",
@@ -930,14 +996,14 @@
           "other_news": true
         },
         {
-          "title": "Rise in rare bird sightings part of climate change",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T07:08:19+00:00",
+          "title": "What is the state of wildlife and nature in the West?",
+          "link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T06:20:43+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9241/live/dcdf0e20-fd51-11f1-846a-eb263a05727a.jpg",
+          "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2339/live/fb95ca70-f3c9-11f1-b69c-7967aa6eaa8e.png",
           "other_news": true
         },
         {
@@ -1128,17 +1194,6 @@
           "other_news": true
         },
         {
-          "title": "Why grid-scale battery storage locations explode and burn",
-          "link": "https://theconversation.com/why-grid-scale-battery-storage-locations-explode-and-burn-295696",
-          "published": "2026-11-30T13:37:33+00:00",
-          "source": "The Conversation US",
-          "type": "news",
-          "language": "en",
-          "summary": "Without meaningful oversight or transparency, the dangers of high-energy chemical fires remain as large-scale batteries are installed across the US.",
-          "image": null,
-          "other_news": true
-        },
-        {
           "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
           "link": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
           "published": "2026-12-18T12:10:52+00:00",
@@ -1202,6 +1257,28 @@
           "language": "en",
           "summary": "With salmon populations in 95% of England's main salmon rivers at risk, the Environment Agency has set 2037 as its deadline to turn the decline around",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+          "published": "2026-12-30T15:00:03+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentie",
+          "image": "https://img.lemde.fr/2026/12/24/559/0/3488/1744/644/322/60/0/ab51800_upload-1-0bcbssupmx1g-afp-20250529-48k93zh-v2-highres-egyptenergyrenewableswind.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+          "published": "2026-12-30T11:01:01+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillem",
+          "image": "https://img.lemde.fr/2026/12/30/244/0/1800/900/644/322/60/0/3262807_upload-1-kplb5qqhqogn-afp-20250722-67fu763-v1-midres-franceclothingtextilerecycling.jpg",
           "other_news": true
         },
         {
@@ -1378,17 +1455,6 @@
           "language": "en",
           "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile v",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23005414/n.-pexels-anntarazevich-5991456-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Conservation storytelling: lessons from the field",
-          "link": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
-          "published": "2026-12-28T10:20:19+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenti",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28101955/Izzy_Sasada_BehindScenes-338x512.jpg",
           "other_news": true
         }
       ]

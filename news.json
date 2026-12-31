@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:01:10.358855+00:00",
+  "generated_at": "2026-12-31T14:33:31.560697+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -77,17 +77,6 @@
           "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the oceanWalking vast stretches of Port",
           "image": "https://i.guim.co.uk/img/media/d5b32f0dc60bc58b5301389d26e6bc6620f2be0e/0_1_2549_2039/master/2549.jpg?width=140&quality=85&auto=format&fit=max&s=29b4af64a3052ee1ef5e6504ff16b97a",
           "other_news": false
-        },
-        {
-          "title": "Judge rules Thames Water deliberately underinvested before sewage spills killed thousands of fish",
-          "link": "https://oceanographicmagazine.com/news/judge-rules-thames-water-deliberately-underinvested-before-sewage-spills-killed-thousands-of-fish/",
-          "published": "2026-12-21T13:34:21+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "A court has rejected Thames Water's attempt to blame the regulator for years of sewage pollution, finding that it chose not to maintain failing pipes",
-          "image": null,
-          "other_news": false
         }
       ],
       "Marine Biodiversity & Conservation": [
@@ -143,6 +132,17 @@
           "type": "news",
           "language": "en",
           "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be&#8230;\nThe post Sea level rise:",
+          "image": null,
+          "other_news": false
+        },
+        {
+          "title": "El Niño heat wipes out San Diego’s giant kelp forests",
+          "link": "https://oceanographicmagazine.com/news/el-nino-heat-wipes-out-san-diegos-giant-kelp-forests-2/",
+          "published": "2026-12-31T09:00:11+00:00",
+          "source": "Oceanographic",
+          "type": "news",
+          "language": "en",
+          "summary": "The largest kelp habitat on the US West Coast lost almost all of its surface canopy this autumn as record ocean temperatures took hold, and sea urchin",
           "image": null,
           "other_news": false
         },
@@ -235,28 +235,6 @@
           "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, cat",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27215235/Daniella-Fernandez-Realin-2656-768x512.jpg",
           "other_news": false
-        },
-        {
-          "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
-          "link": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
-          "published": "2026-12-29T13:08:51+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "There may be just a few dozen fishing cats left in Cambodia, according to a study recently published in the journal Oryx. Researchers carried out came",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
-          "other_news": false
-        },
-        {
-          "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
-          "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
-          "published": "2026-12-29T12:06:25+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Bra",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29082444/Sao-Cristovao-beach-1-768x512.jpg",
-          "other_news": false
         }
       ],
       "Species Migration & Habitat Change": [
@@ -284,6 +262,17 @@
         }
       ],
       "Other Marine News": [
+        {
+          "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+          "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+          "published": "2026-12-31T10:00:48+00:00",
+          "source": "The Guardian Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world",
+          "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&quality=85&auto=format&fit=max&s=71cbf2ee9e0e4ea786aa749eb58340b4",
+          "other_news": false
+        },
         {
           "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
@@ -406,17 +395,6 @@
           "other_news": false
         },
         {
-          "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
-          "link": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
-          "published": "2026-12-02T19:18:29+00:00",
-          "source": "The Guardian Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourgeGet our b",
-          "image": "https://i.guim.co.uk/img/media/d22ff260f7145250cb875b278929b31b370e2dec/974_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0e32793f64f486f4e8dafb83b4d37f27",
-          "other_news": false
-        },
-        {
           "title": "England's record-breaking coastal path facing rerouting in battle with sea",
           "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T00:10:50+00:00",
@@ -424,7 +402,7 @@
           "type": "news",
           "language": "en",
           "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg",
           "other_news": false
         },
         {
@@ -458,6 +436,17 @@
           "language": "en",
           "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
+          "other_news": false
+        },
+        {
+          "title": "How heatwaves are causing mass fish deaths",
+          "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T06:10:39+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
           "other_news": false
         },
         {
@@ -692,17 +681,6 @@
           "other_news": false
         },
         {
-          "title": "Harmful algal blooms are moving north, satellite study finds",
-          "link": "https://oceanographicmagazine.com/news/harmful-algal-blooms-are-moving-north-satellite-study-finds/",
-          "published": "2026-12-21T16:00:53+00:00",
-          "source": "Oceanographic",
-          "type": "news",
-          "language": "en",
-          "summary": "Twenty years of satellite images show toxic blooms shifting towards cooler northern coasts rather than becoming more common worldwide\nThe post Harmful",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
           "published": "2026-12-31T06:00:18+01:00",
@@ -710,7 +688,7 @@
           "type": "news",
           "language": "fr",
           "summary": "Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océ",
-          "image": "https://img.lemde.fr/2025/06/02/0/0/8256/4128/644/322/60/0/56f607e_ftp-import-images-1-hq46yjvvii0y-5078672-01-06.jpg",
+          "image": "https://img.lemde.fr/2026/12/31/209/0/1354/677/644/322/60/0/468344b_upload-1-knqwkhibpooy-capture-d-e-cran-2026-12-31-a-09-44-45.png",
           "other_news": false
         },
         {
@@ -780,6 +758,17 @@
           "other_news": false
         },
         {
+          "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
+          "link": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
+          "published": "2026-12-31T09:23:05+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This t",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30102243/20-1-768x512.jpg",
+          "other_news": false
+        },
+        {
           "title": "Why ‘storm’ is Japan’s kanji of the year",
           "link": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
           "published": "2026-12-30T06:10:55+00:00",
@@ -814,21 +803,7 @@
         }
       ]
     },
-    "To Watch / Read / Listen": {
-      "Nature-Based Solutions & Restoration": [
-        {
-          "title": "Watch Mongabay’s top videos of 2026",
-          "link": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
-          "published": "2026-12-29T08:30:31+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tel",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/15034603/Mongabay_Thumbnail_VuduBenin_Featured-768x512.jpg",
-          "other_news": false
-        }
-      ]
-    },
+    "To Watch / Read / Listen": {},
     "Other News": {
       "Plastic & Ocean Pollution": [
         {
@@ -850,17 +825,6 @@
           "type": "news",
           "language": "fr",
           "summary": "En France, le chauffage au bois est le premier émetteur de particules fines PM2.5, le polluant de l’air le plus meurtrier. Mais les feux de cheminée s",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Malgré six millions de morts par an, les campagnes de prévention contre la pollution de l’air se heurtent à la réaction humaine du déni",
-          "link": "https://theconversation.com/malgre-six-millions-de-morts-par-an-les-campagnes-de-prevention-contre-la-pollution-de-lair-se-heurtent-a-la-reaction-humaine-du-deni-293604",
-          "published": "2026-12-05T08:40:43+00:00",
-          "source": "The Conversation FR",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une étude menée en Inde souligne que le renforcement du pouvoir d’agir améliore la mémorisation des informations concernant la pollution de l’air.",
           "image": null,
           "other_news": true
         },
@@ -953,17 +917,6 @@
           "summary": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-know",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30083044/54129929696_d53afc9a0a_malayan-tapir-768x512.jpg",
           "other_news": true
-        },
-        {
-          "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
-          "link": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
-          "published": "2026-12-29T06:17:55+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Founder&#8217;s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03093042/Osun-Sacred-Forest-768x512.jpg",
-          "other_news": true
         }
       ],
       "Sustainable Fisheries": [
@@ -989,6 +942,19 @@
           "language": "en",
           "summary": "Official definitions of nativeness in the UK are built on a fixed point in time thousands of years in the past.",
           "image": null,
+          "other_news": true
+        }
+      ],
+      "Species Migration & Habitat Change": [
+        {
+          "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
+          "link": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
+          "published": "2026-12-31T11:23:42+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Every winter, the oyamel fir forests of Central Mexico undergo a surreal transformation. Brilliant orange monarch butterflies fly south and envelop th",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30231614/7-BANNER-IMAGE-1280px-Roosting_Monarch_Butterflies_37043659021-768x512.jpg",
           "other_news": true
         }
       ],
@@ -1051,6 +1017,17 @@
           "other_news": true
         },
         {
+          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+          "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T12:34:04+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2794/live/055fd330-0508-11f2-b462-6bbda1ac84cb.jpg",
+          "other_news": true
+        },
+        {
           "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
           "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-30T21:31:57+00:00",
@@ -1081,6 +1058,17 @@
           "language": "en",
           "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
+          "link": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683",
+          "published": "2026-12-31T10:20:38+00:00",
+          "source": "The Conversation FR",
+          "type": "news",
+          "language": "fr",
+          "summary": "Quatre résolutions climatiques qui peuvent tenir toute l’année, et trois qui échouent presque à coup sûr : le secret n’est pas d’être plus vertueux, m",
+          "image": null,
           "other_news": true
         },
         {
@@ -1326,6 +1314,17 @@
           "other_news": true
         },
         {
+          "title": "« L'Europe célèbre les oiseaux sur ses billets mais fragilise les politiques qui les protègent »",
+          "link": "https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les",
+          "published": "2026-12-31T13:56:15+00:00",
+          "source": "Reporterre",
+          "type": "news",
+          "language": "fr",
+          "summary": "Au grand dam de l'extrême droite, les oiseaux du Vieux Continent ont été choisis comme mascotte de nouveaux billets en euros. Re",
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/oiseaux-74f46.jpg?1798725378",
+          "other_news": true
+        },
+        {
           "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
           "link": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
           "published": "2026-12-21T06:00:00+00:00",
@@ -1414,28 +1413,6 @@
           "other_news": true
         },
         {
-          "title": "15 ans de dissimulation : une étude révèle les dangers d'un pesticide pour le développement du cerveau",
-          "link": "https://reporterre.net/15-ans-de-dissimulation-une-etude-revele-les-dangers-d-un-pesticide-pour-le-developpement",
-          "published": "2026-12-14T14:33:13+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Selon une étude publiée dans la revue Environmental Health et relayée par Le Monde, le fabricant japonais ISK Biosciences aurait",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dscf4074-e0e09.jpg?1798648750",
-          "other_news": true
-        },
-        {
-          "title": "« Ils ont fait changer les serrures » : une association d'écologie populaire évincée par une ville de gauche",
-          "link": "https://reporterre.net/Ils-ont-fait-changer-les-serrures-une-association-d-ecologie-populaire-evincee-par-une",
-          "published": "2026-12-14T13:19:52+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "En conflit avec le maire Karim Bouamrane, l'association Banlieues Climat a perdu ses locaux en Seine-Saint-Denis. Un rassembleme",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/20_-_-2-e3b96.jpg?1798648750",
-          "other_news": true
-        },
-        {
           "title": "England sets a 10-year plan to save its vanishing wild salmon",
           "link": "https://oceanographicmagazine.com/news/england-sets-a-10-year-plan-to-save-its-vanishing-wild-salmon/",
           "published": "2026-12-23T12:00:12+00:00",
@@ -1444,6 +1421,17 @@
           "language": "en",
           "summary": "With salmon populations in 95% of England's main salmon rivers at risk, the Environment Agency has set 2037 as its deadline to turn the decline around",
           "image": null,
+          "other_news": true
+        },
+        {
+          "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
+          "published": "2026-12-31T12:00:20+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. U",
+          "image": "https://img.lemde.fr/2026/12/28/177/0/5354/2677/644/322/60/0/d7145f9_ftp-1-ygtns4xoaawb-afp-e3jb9m4.jpg",
           "other_news": true
         },
         {
@@ -1491,28 +1479,6 @@
           "other_news": true
         },
         {
-          "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-          "published": "2026-12-29T06:00:38+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques d",
-          "image": "https://img.lemde.fr/2026/12/09/752/0/8640/4320/644/322/60/0/e9bc4fb_ftp-1-haiisalzh4v8-a2c0e7bad4124787bd6d7424783a9c95-1-a4234998ae8d45a68f634320b58f7932.jpg",
-          "other_news": true
-        },
-        {
-          "title": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
-          "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
-          "published": "2026-12-29T06:00:15+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
-          "image": "https://img.lemde.fr/2026/12/18/215/0/3543/1771/644/322/60/0/4bd4232_upload-1-ngz0llgnykjd-b0014943-3543pix-print.jpg",
-          "other_news": true
-        },
-        {
           "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
           "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
           "published": "2026-12-25T06:30:00+00:00",
@@ -1557,14 +1523,25 @@
           "other_news": true
         },
         {
-          "title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
-          "link": "https://theconversation.com/china-is-leading-the-way-on-electric-trucks-reducing-its-reliance-on-diesel-what-can-we-learn-293940",
-          "published": "2026-12-27T18:43:11+00:00",
-          "source": "The Conversation",
+          "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+          "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+          "published": "2026-12-31T12:28:31+00:00",
+          "source": "Mongabay Marine",
           "type": "news",
           "language": "en",
-          "summary": "Electrifying road freight has long made environmental sense. The Iran war makes the economic case harder to ignore.",
-          "image": null,
+          "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known,",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30164023/Caribou_forestier_2017_Parc_National_des_Grands_Jardins_47.6833%C2%B0N_70.85%C2%B0W_270-768x512.jpeg",
+          "other_news": true
+        },
+        {
+          "title": "The local costs of mining in 2026",
+          "link": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
+          "published": "2026-12-31T07:06:58+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The global energy transition from fossil fuels to renewable energy requires rare earth minerals often found in areas where marginalized communities li",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/06180359/Territorio-de-Corani-camino-al-nevado-Quelccaya-al-fondo-se-parte-del-nevado-y-las-alpacas-asimismo-un-equipo-de-investigacion-que-van-rumbo-al-glaciar.--768x512.jpg",
           "other_news": true
         },
         {
@@ -1620,28 +1597,6 @@
           "language": "en",
           "summary": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “gam",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17201349/RS73878_bolivia_soy_190463-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
-          "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
-          "published": "2026-12-29T14:27:34+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and re",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29003324/98_EUDR_04_beige-768x512.jpg",
-          "other_news": true
-        },
-        {
-          "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
-          "link": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
-          "published": "2026-12-29T10:58:53+00:00",
-          "source": "Mongabay Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24014516/IMG_6857-768x512.jpg",
           "other_news": true
         }
       ]

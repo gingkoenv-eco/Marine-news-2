@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:22:12.230285+00:00",
+  "generated_at": "2026-12-31T19:49:59.468720+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -24,6 +24,19 @@
           "type": "news",
           "language": "en",
           "summary": "The Arctic Report Card has been tracking changes in a region vital to the health of the entire planet for over 20 years. The US government tried to ca",
+          "image": null,
+          "other_news": false
+        }
+      ],
+      "Species Migration & Habitat Change": [
+        {
+          "title": "Cabinet papers 2006: the super tax cuts, migration changes and media shake-ups that shaped the next two decades",
+          "link": "https://theconversation.com/cabinet-papers-2006-the-super-tax-cuts-migration-changes-and-media-shake-ups-that-shaped-the-next-two-decades-296047",
+          "published": "2026-12-31T19:08:27+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "In 2006, the Howard government made changes to superannuation that Australia is still paying for today.",
           "image": null,
           "other_news": false
         }
@@ -258,6 +271,17 @@
           "language": "en",
           "summary": "New research on Broome’s pearl industry offers a different perspective on Jewish migration, as well as Australia’s role in the global gem trade.",
           "image": null,
+          "other_news": false
+        },
+        {
+          "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+          "link": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+          "published": "2026-12-31T15:54:23+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, nat",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31154647/IMG_6559-2-768x512.jpg",
           "other_news": false
         }
       ],
@@ -594,7 +618,7 @@
         },
         {
           "title": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
-          "link": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+          "link": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-etang-de-Thau-interdites-a-la-recolte-et-a",
           "published": "2026-12-30T17:25:51+00:00",
           "source": "Reporterre",
           "type": "news",
@@ -851,17 +875,6 @@
           "other_news": true
         },
         {
-          "title": "« On a eu raison de douter » : ces femmes enceintes et nourrissons affectés par une pollution de l'eau du robinet",
-          "link": "https://reporterre.net/On-a-eu-raison-de-douter-ces-femmes-enceintes-et-nourrissons-affectes-par-une-pollution",
-          "published": "2026-12-15T15:26:22+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Une pollution de l'eau potable par les nitrates affecte particulièrement les femmes enceintes et les bébés de moins de 6 mois. E",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bebe_eau-13bd9.jpg?1798648749",
-          "other_news": true
-        },
-        {
           "title": "Are Paints Plastic?",
           "link": "https://oceanconservancy.org/blog/2026/12/15/paints-plastics/",
           "published": "2026-12-15T16:40:04+00:00",
@@ -1013,7 +1026,7 @@
           "type": "news",
           "language": "en",
           "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2794/live/055fd330-0508-11f2-b462-6bbda1ac84cb.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
           "other_news": true
         },
         {
@@ -1025,17 +1038,6 @@
           "language": "en",
           "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
-          "other_news": true
-        },
-        {
-          "title": "What is the state of wildlife and nature in the West?",
-          "link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T06:20:43+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2339/live/fb95ca70-f3c9-11f1-b69c-7967aa6eaa8e.png",
           "other_news": true
         },
         {
@@ -1303,17 +1305,6 @@
           "other_news": true
         },
         {
-          "title": "« L'Europe célèbre les oiseaux sur ses billets mais fragilise les politiques qui les protègent »",
-          "link": "https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les",
-          "published": "2026-12-31T13:56:15+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Au grand dam de l'extrême droite, les oiseaux du Vieux Continent ont été choisis comme mascotte de nouveaux billets en euros. Re",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/oiseaux-74f46.jpg?1798725378",
-          "other_news": true
-        },
-        {
           "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
           "link": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
           "published": "2026-12-21T06:00:00+00:00",
@@ -1388,17 +1379,6 @@
           "language": "fr",
           "summary": "Les émissions de gaz à effet de serre du secteur industriel ont diminué de 5,2 % en 2025 en France, selon un rapport du Réseau A",
           "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260325__a4pa4qj__v1__highres__francerefineryindustryoil-c51c1.jpg?1798648749",
-          "other_news": true
-        },
-        {
-          "title": "69 millions d'euros de coupes dans les agences de l'environnement",
-          "link": "https://reporterre.net/69-millions-d-euros-de-coupes-dans-les-agences-de-l-environnement",
-          "published": "2026-12-15T13:23:44+00:00",
-          "source": "Reporterre",
-          "type": "news",
-          "language": "fr",
-          "summary": "Et 69 millions d'euros en moins pour l'écologie ! Dans l'ultime version du projet de loi de finances pour 2027, plusieurs opérat",
-          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260723__c2zt7nq__v1__highres__franceenvironmentecosystem-ae1af.jpg?1798648749",
           "other_news": true
         },
         {
@@ -1479,6 +1459,17 @@
           "other_news": true
         },
         {
+          "title": "Meet Kelvin – the thousand-kilometre wave you’ve never heard of",
+          "link": "https://theconversation.com/meet-kelvin-the-thousand-kilometre-wave-youve-never-heard-of-298362",
+          "published": "2026-12-31T19:10:12+00:00",
+          "source": "The Conversation",
+          "type": "news",
+          "language": "en",
+          "summary": "With one of the strongest El Niños on record expected this summer, Kelvin waves are already making headlines.",
+          "image": null,
+          "other_news": true
+        },
+        {
           "title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
           "link": "https://theconversation.com/shared-paths-can-get-busy-in-summer-how-cyclists-and-pedestrians-can-safely-co-exist-296827",
           "published": "2026-12-30T18:40:01+00:00",
@@ -1497,17 +1488,6 @@
           "type": "news",
           "language": "en",
           "summary": "Millions of people around the world rely on small loans issued by microfinance institutions. Climate change is putting these lenders under pressure.",
-          "image": null,
-          "other_news": true
-        },
-        {
-          "title": "Corncob waste can produce valuable industrial chemicals: how we turned trash to treasure",
-          "link": "https://theconversation.com/corncob-waste-can-produce-valuable-industrial-chemicals-how-we-turned-trash-to-treasure-291859",
-          "published": "2026-12-28T06:34:29+00:00",
-          "source": "The Conversation",
-          "type": "news",
-          "language": "en",
-          "summary": "Using corncobs to produce xylanase will reduce its nuisance in the environment and make xylanase production cheaper.",
           "image": null,
           "other_news": true
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:58:19.966943+00:00",
+  "generated_at": "2027-01-01T15:52:18.980194+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -951,6 +951,17 @@
           "other_news": true
         },
         {
+          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+          "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T15:42:07+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+          "other_news": true
+        },
+        {
           "title": "Storm Eric brings snow and ice warnings for parts of UK",
           "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
           "published": "2027-01-01T12:47:33+00:00",
@@ -959,17 +970,6 @@
           "language": "en",
           "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-          "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T09:03:55+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
           "other_news": true
         },
         {

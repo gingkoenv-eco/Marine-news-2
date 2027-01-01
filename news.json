@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:52:18.980194+00:00",
+  "generated_at": "2027-01-01T19:51:26.207788+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -626,6 +626,17 @@
           "other_news": false
         },
         {
+          "title": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+          "link": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
+          "published": "2027-01-01T16:49:59+01:00",
+          "source": "Le Monde Planète",
+          "type": "news",
+          "language": "fr",
+          "summary": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
+          "image": "https://img.lemde.fr/2027/01/01/399/0/7114/3557/644/322/60/0/9dbf4d3_ftp-1-oay7xfpbkaan-afp-e3rz6cq.jpg",
+          "other_news": false
+        },
+        {
           "title": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
           "link": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
           "published": "2026-12-31T06:00:18+01:00",
@@ -722,6 +733,17 @@
           "language": "en",
           "summary": "This story is one in a three-part series on deep-sea discoveries off Canada&#8217;s west coast. Read the other stories about an ancient reef threatene",
           "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
+          "other_news": false
+        },
+        {
+          "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+          "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+          "published": "2026-12-30T06:10:31+00:00",
+          "source": "Mongabay Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "This story is one in a three-part series on deep-sea discoveries off Canada&#8217;s west coast. Read the other stories about an ancient reef threatene",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29100149/6_Behind-the-scenes_2024-expedition_credit-overlaid_29-768x512.jpg",
           "other_news": false
         }
       ]
@@ -951,6 +973,28 @@
           "other_news": true
         },
         {
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T19:31:21+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
+          "other_news": true
+        },
+        {
+          "title": "Powerful storm threatens second tornado near Los Angeles",
+          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T16:37:30+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+          "other_news": true
+        },
+        {
           "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
           "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
           "published": "2027-01-01T15:42:07+00:00",
@@ -959,28 +1003,6 @@
           "language": "en",
           "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Storm Eric brings snow and ice warnings for parts of UK",
-          "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T12:47:33+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T02:52:11+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
           "other_news": true
         },
         {
@@ -1377,17 +1399,6 @@
           "language": "fr",
           "summary": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. U",
           "image": "https://img.lemde.fr/2026/12/28/177/0/5354/2677/644/322/60/0/d7145f9_ftp-1-ygtns4xoaawb-afp-e3jb9m4.jpg",
-          "other_news": true
-        },
-        {
-          "title": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
-          "published": "2026-12-30T18:30:08+01:00",
-          "source": "Le Monde Planète",
-          "type": "news",
-          "language": "fr",
-          "summary": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les",
-          "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/f653c09_upload-1-rpl9hbdqijm1-frame-1484.jpg",
           "other_news": true
         },
         {

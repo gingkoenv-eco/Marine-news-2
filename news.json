@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:53:23.990708+00:00",
+  "generated_at": "2027-01-02T06:01:05.262146+00:00",
   "categories": {
     "Politics & Policy": {
       "Marine Biodiversity & Conservation": [
@@ -384,17 +384,6 @@
           "other_news": false
         },
         {
-          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-          "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T00:10:50+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg",
-          "other_news": false
-        },
-        {
           "title": "How heatwaves are causing mass fish deaths",
           "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T06:10:39+00:00",
@@ -403,6 +392,17 @@
           "language": "en",
           "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
+          "other_news": false
+        },
+        {
+          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T00:10:50+00:00",
+          "source": "BBC Ocean & Marine",
+          "type": "news",
+          "language": "en",
+          "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg",
           "other_news": false
         },
         {
@@ -692,17 +692,6 @@
           "other_news": false
         },
         {
-          "title": "Defending Our Ocean and Air from Toxic Fumes",
-          "link": "https://oceanconservancy.org/blog/2026/12/02/defending-ocean-air-from-toxic-fumes/",
-          "published": "2026-12-02T21:06:56+00:00",
-          "source": "Ocean Conservancy",
-          "type": "news",
-          "language": "en",
-          "summary": "California’s environmental standards are under attack, and people throughout the country could be paying the price with their health, and with their w",
-          "image": null,
-          "other_news": false
-        },
-        {
           "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
           "link": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
           "published": "2026-12-31T09:23:05+00:00",
@@ -975,23 +964,23 @@
         {
           "title": "Storm Eric brings snow and ice for parts of the UK",
           "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T19:31:21+00:00",
+          "published": "2027-01-02T03:28:08+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
+          "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
           "other_news": true
         },
         {
-          "title": "Powerful storm threatens second tornado near Los Angeles",
-          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T16:37:30+00:00",
+          "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+          "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T01:17:07+00:00",
           "source": "BBC Ocean & Marine",
           "type": "news",
           "language": "en",
-          "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+          "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
           "other_news": true
         },
         {
@@ -1003,17 +992,6 @@
           "language": "en",
           "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-          "other_news": true
-        },
-        {
-          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-          "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T21:31:57+00:00",
-          "source": "BBC Ocean & Marine",
-          "type": "news",
-          "language": "en",
-          "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
           "other_news": true
         },
         {
